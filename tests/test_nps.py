@@ -21,6 +21,8 @@ LOADERS_AND_PLOTS = [
     (data.newcomer_first_repo, plots.newcomer_first_repo),
     (data.newcomer_retention, plots.newcomer_retention),
     (data.python_support, plots.python_support),
+    (data.conda_forge_by_year, plots.conda_forge_by_year),
+    (data.conda_forge_currency, plots.conda_forge_currency),
     (data.plugin_status, plots.plugin_status),
     (data.plugin_status, lambda df: plots.plugin_status(df, share=True)),
     (data.pypi_downloads_by_system, plots.pypi_downloads_desktop),
@@ -142,6 +144,35 @@ def test_save_writes_one_file_per_theme(tmp_path):
     light = (tmp_path / "contributors-light.svg").read_text(encoding="utf-8")
     palette = nps.theme.load_brand()["color"]["palette"]
     assert palette["ground-dark"] in dark and palette["ground-light"] in light
+
+
+def test_conda_forge_counts_add_up():
+    totals = data.conda_forge_totals()
+    by_year = data.conda_forge_by_year().groupby("kind")["plugins"].sum()
+    assert by_year.sum() == totals["plugins"]
+    assert by_year["on conda-forge"] == totals["on_conda"] >= totals["migration_only"]
+    currency = data.conda_forge_currency().groupby("group", sort=False)["plugins"].sum()
+    assert currency.iloc[0] == totals["on_conda"] >= currency.iloc[1]
+
+
+def test_conda_forge_grace_period(tmp_path):
+    """A plugin is behind only once the first release it missed is over 10 days old."""
+    pd.DataFrame(
+        {
+            "name": ["a", "b", "c", "d"],
+            "first_release": "2022-01-01",
+            "pypi_release": "2026-01-01",
+            "feedstock": ["a", "b", "c", None],
+            "conda_first_release": ["2022-02-01"] * 3 + [None],
+            "behind_since": [None, "2026-01-01", "2025-12-31", None],
+            "maintainers": ["jaimergp goanpeca", "jaimergp someone", "JaimeRGP", None],
+            "teams": [None, None, "conda-forge/napari", None],
+            "as_of": "2026-01-11",
+        }
+    ).to_csv(tmp_path / "plugin_conda_forge.csv", index=False)
+    everyone = data.conda_forge_currency(tmp_path).head(2).set_index("state")["plugins"]
+    assert everyone.to_dict() == {"current": 2, "behind": 1}
+    assert data.conda_forge_totals(tmp_path) == {"plugins": 4, "on_conda": 3, "migration_only": 1}
 
 
 def test_template_usage_counts_every_new_plugin():

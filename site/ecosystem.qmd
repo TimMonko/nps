@@ -53,6 +53,33 @@ PyPI description.
 show(plots.template_usage_by_year(data.template_usage_by_year()))
 ```
 
+## conda-forge
+
+```{python}
+conda = data.conda_forge_totals()
+```
+
+`{python} conda["on_conda"]` of the `{python} conda["plugins"]` plugins are on
+[conda-forge](https://conda-forge.org). Most were packaged in 2022 and 2023 by
+two people, for the plugins that existed then. Plugins by the year of their first
+PyPI release:
+
+```{python}
+#| renderings: [light, dark]
+show(plots.conda_forge_by_year(data.conda_forge_by_year()))
+```
+
+Those on conda-forge, by whether they have the newest stable PyPI release (with
+`{python} data.CONDA_GRACE_DAYS` days to catch up):
+
+```{python}
+#| renderings: [light, dark]
+show(plots.conda_forge_currency(data.conda_forge_currency()))
+```
+
+`{python} conda["migration_only"]` of the `{python} conda["on_conda"]` feedstocks
+have no maintainer beyond the two people who did the original packaging.
+
 ## Python versions
 
 The Python versions each plugin lists in its package classifiers, from its

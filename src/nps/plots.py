@@ -354,6 +354,60 @@ def new_plugins_by_year(df: pd.DataFrame) -> alt.LayerChart:
     return alt.layer(bars, total).resolve_scale(y="independent")
 
 
+def conda_forge_by_year(df: pd.DataFrame) -> alt.LayerChart:
+    """New plugins per year, stacked by whether they are on conda-forge today.
+
+    ``df`` is ``nps.data.conda_forge_by_year()``.
+    """
+    from nps.data import CONDA_KINDS
+
+    bars = (
+        alt.Chart(df)
+        .transform_calculate(stack_order=f"indexof({CONDA_KINDS}, datum.kind)")
+        .mark_bar()
+        .encode(
+            x=alt.X("year:O", axis=_year_axis(df)),
+            y=alt.Y("plugins:Q", title="new plugins per year", stack="zero"),
+            color=alt.Color("kind:N", sort=CONDA_KINDS, scale=alt.Scale(domain=CONDA_KINDS)),
+            order=alt.Order("stack_order:Q"),
+            tooltip=[
+                alt.Tooltip("year:O", title="First release"),
+                alt.Tooltip("kind:N", title="Today"),
+                alt.Tooltip("plugins:Q", title="Plugins"),
+                alt.Tooltip("share:Q", title="Share of the year", format=".0%"),
+            ],
+        )
+    )
+    return _layer(bars, _so_far_note(df, "plugins"))
+
+
+def conda_forge_currency(df: pd.DataFrame) -> alt.Chart:
+    """Share of conda-forge plugins with the newest PyPI release, all and recent ones.
+
+    ``df`` is ``nps.data.conda_forge_currency()``.
+    """
+    groups = list(dict.fromkeys(df["group"]))
+    states = ["current", "behind"]
+    return (
+        alt.Chart(df)
+        .transform_calculate(stack_order=f"indexof({states}, datum.state)")
+        .mark_bar()
+        .encode(
+            y=alt.Y("group:N", sort=groups, title=None),
+            x=alt.X("share:Q", title="plugins on conda-forge", stack="zero", axis=alt.Axis(format="%")),
+            color=alt.Color("state:N", sort=states, scale=alt.Scale(domain=states)),
+            order=alt.Order("stack_order:Q"),
+            tooltip=[
+                alt.Tooltip("group:N", title="Plugins"),
+                alt.Tooltip("state:N", title="On conda-forge"),
+                alt.Tooltip("plugins:Q", title="Count"),
+                alt.Tooltip("share:Q", title="Share", format=".0%"),
+            ],
+        )
+        .properties(height=alt.Step(48))
+    )
+
+
 def plugin_maintenance(df: pd.DataFrame, trailing_months: int = 6) -> alt.LayerChart:
     """All plugins released so far, and those with a release in the trailing window.
 

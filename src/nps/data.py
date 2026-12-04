@@ -251,6 +251,77 @@ def new_plugins_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
     return out
 
 
+CONDA_KINDS = ["on conda-forge", "not on conda-forge"]
+CONDA_GRACE_DAYS = 10  # a PyPI release this recent doesn't count as missed yet
+# packaged most plugins for conda-forge in 2022 and 2023
+CONDA_MIGRATION = {"goanpeca", "jaimergp"}
+
+
+def _conda_forge(data_dir: Path | str | None) -> pd.DataFrame:
+    """``plugin_conda_forge.csv`` plus ``on_conda``, ``current`` and ``active`` (bool)."""
+    dates = ["first_release", "pypi_release", "conda_first_release", "behind_since", "as_of"]
+    df = pd.read_csv(_path("plugin_conda_forge.csv", data_dir), parse_dates=dates)
+    df["on_conda"] = df["feedstock"].notna()
+    days_behind = (df["as_of"] - df["behind_since"]).dt.days
+    df["current"] = df["on_conda"] & ~(days_behind > CONDA_GRACE_DAYS)
+    df["active"] = df["pypi_release"] >= df["as_of"] - pd.DateOffset(years=1)
+    return df
+
+
+def conda_forge_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
+    """Plugins by the year of their first PyPI release, split by being on conda-forge now.
+
+    Columns: ``year`` (int), ``kind`` (a ``CONDA_KINDS`` value), ``plugins``
+    (int), ``share`` (of that year's plugins), ``ytd`` (bool).
+    """
+    df = _conda_forge(data_dir)
+    kind = df["on_conda"].map({True: CONDA_KINDS[0], False: CONDA_KINDS[1]})
+    counts = pd.crosstab(df["first_release"].dt.year.rename("year"), kind)
+    years = range(counts.index.min(), df["as_of"].dt.year.max() + 1)
+    counts = counts.reindex(index=years, columns=CONDA_KINDS, fill_value=0)
+    out = counts.rename_axis(index="year", columns="kind").stack().rename("plugins").reset_index()
+    out["share"] = (out["plugins"] / out.groupby("year")["plugins"].transform("sum")).fillna(0.0)
+    out["ytd"] = out["year"] == df["as_of"].dt.year.max()
+    return out
+
+
+def conda_forge_currency(data_dir: Path | str | None = None) -> pd.DataFrame:
+    """Plugins on conda-forge that have the newest PyPI release, and those that don't.
+
+    "Current" is the newest stable, non-yanked PyPI release, or one that was
+    the newest until at most ``CONDA_GRACE_DAYS`` ago. Columns: ``group`` (all,
+    or those with a stable PyPI release in the last year), ``state`` ("current"
+    or "behind"), ``plugins`` (int), ``share`` (of the group).
+    """
+    df = _conda_forge(data_dir)
+    df = df[df["on_conda"]]
+    rows = []
+    for label, part in {"all": df, "released in the last year": df[df["active"]]}.items():
+        current = int(part["current"].sum())
+        for state, n in {"current": current, "behind": len(part) - current}.items():
+            rows.append(
+                {"group": f"{label} ({len(part)})", "state": state, "plugins": n, "share": n / len(part)}
+            )
+    return pd.DataFrame(rows)
+
+
+def conda_forge_totals(data_dir: Path | str | None = None) -> dict[str, int]:
+    """Counts for text: ``plugins``, ``on_conda`` and ``migration_only``.
+
+    ``migration_only`` are feedstocks whose recipe lists nobody besides the two
+    people who did most of the original packaging (``CONDA_MIGRATION``).
+    """
+    df = _conda_forge(data_dir)
+    on_conda = df[df["on_conda"]]
+    people = on_conda["maintainers"].fillna("").str.lower().str.split().map(set)
+    migration_only = on_conda["teams"].isna() & people.map(lambda p: p <= CONDA_MIGRATION)
+    return {
+        "plugins": len(df),
+        "on_conda": len(on_conda),
+        "migration_only": int(migration_only.sum()),
+    }
+
+
 def plugin_maintenance(data_dir: Path | str | None = None) -> pd.DataFrame:
     """Plugins released so far and plugins with a recent release, per month.
 
