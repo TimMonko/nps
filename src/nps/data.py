@@ -251,14 +251,16 @@ def new_plugins_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
     return out
 
 
-CONDA_KINDS = ["on conda-forge", "not on conda-forge"]
+CONDA_KINDS = ["added by others", "added in bulk by one person", "not on conda-forge"]
+CONDA_FIRST_YEAR = 2020  # plugins older than this are counted in this year
+CONDA_BULK = "goanpeca"  # submitted most recipes, nearly all in 2022 and 2023
 CONDA_STATES = {
     "updated": "updated since",
     "behind": "behind PyPI",
     "unchanged": "no new release since",
 }
 CONDA_GRACE_DAYS = 10  # a PyPI release this recent doesn't count as missed yet
-# packaged most plugins for conda-forge in 2022 and 2023
+# submitted most recipes, and has maintained them since
 CONDA_MIGRATION = {"goanpeca", "jaimergp"}
 
 
@@ -274,14 +276,18 @@ def _conda_forge(data_dir: Path | str | None) -> pd.DataFrame:
 
 
 def conda_forge_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
-    """Plugins by the year of their first PyPI release, split by being on conda-forge now.
+    """Plugins by the year of their first PyPI release, and how they got on conda-forge.
 
-    Columns: ``year`` (int), ``kind`` (a ``CONDA_KINDS`` value), ``plugins``
-    (int), ``share`` (of that year's plugins), ``ytd`` (bool).
+    Columns: ``year`` (int, ``CONDA_FIRST_YEAR`` for that year and earlier),
+    ``kind`` (a ``CONDA_KINDS`` value), ``plugins`` (int), ``share`` (of that
+    year's plugins), ``ytd`` (bool).
     """
     df = _conda_forge(data_dir)
-    kind = df["on_conda"].map({True: CONDA_KINDS[0], False: CONDA_KINDS[1]})
-    counts = pd.crosstab(df["first_release"].dt.year.rename("year"), kind)
+    others, bulk, absent = CONDA_KINDS
+    kind = pd.Series(others, index=df.index).mask(df["submitted_by"] == CONDA_BULK, bulk)
+    kind = kind.where(df["on_conda"], absent)
+    year = df["first_release"].dt.year.clip(lower=CONDA_FIRST_YEAR).rename("year")
+    counts = pd.crosstab(year, kind)
     years = range(counts.index.min(), df["as_of"].dt.year.max() + 1)
     counts = counts.reindex(index=years, columns=CONDA_KINDS, fill_value=0)
     out = counts.rename_axis(index="year", columns="kind").stack().rename("plugins").reset_index()
@@ -307,7 +313,7 @@ def conda_forge_currency(data_dir: Path | str | None = None) -> pd.DataFrame:
     unchanged = df["current"] & (df["pypi_release"] <= df["conda_first_release"])
     state = pd.Series("behind", index=df.index).mask(df["current"], "updated").mask(unchanged, "unchanged")
     rows = []
-    for label, part in {"all": df, "released in the last year": df[df["active"]]}.items():
+    for label, part in {"all": df, "PyPI release in the last year": df[df["active"]]}.items():
         counts = state[part.index].value_counts()
         for key, name in CONDA_STATES.items():
             n = int(counts.get(key, 0))

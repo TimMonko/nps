@@ -355,24 +355,31 @@ def new_plugins_by_year(df: pd.DataFrame) -> alt.LayerChart:
 
 
 def conda_forge_by_year(df: pd.DataFrame) -> alt.LayerChart:
-    """New plugins per year, stacked by whether they are on conda-forge today.
+    """Plugins by first PyPI release, stacked by who added them to conda-forge, if anyone.
 
-    ``df`` is ``nps.data.conda_forge_by_year()``.
+    ``df`` is ``nps.data.conda_forge_by_year()``. Its first bar also holds all
+    earlier years.
     """
-    from nps.data import CONDA_KINDS
+    from nps.data import CONDA_FIRST_YEAR, CONDA_KINDS
 
+    ytd = int(df["year"].max())
+    year_label = (
+        f"datum.value == {CONDA_FIRST_YEAR} ? '\u2264 {CONDA_FIRST_YEAR}'"
+        f" : datum.value == {ytd} ? '{ytd} YTD' : datum.value"
+    )
     bars = (
         alt.Chart(df)
         .transform_calculate(stack_order=f"indexof({CONDA_KINDS}, datum.kind)")
         .mark_bar()
         .encode(
-            x=alt.X("year:O", axis=_year_axis(df)),
-            y=alt.Y("plugins:Q", title="new plugins per year", stack="zero"),
-            color=alt.Color("kind:N", sort=CONDA_KINDS, scale=alt.Scale(domain=CONDA_KINDS)),
+            x=alt.X("year:O", axis=alt.Axis(title="first PyPI release", labelExpr=year_label)),
+            y=alt.Y("plugins:Q", title="plugins", stack="zero"),
+            # ordinal: the theme colours the last kind as context
+            color=alt.Color("kind:O", sort=CONDA_KINDS, scale=alt.Scale(domain=CONDA_KINDS)),
             order=alt.Order("stack_order:Q"),
             tooltip=[
                 alt.Tooltip("year:O", title="First release"),
-                alt.Tooltip("kind:N", title="Today"),
+                alt.Tooltip("kind:N", title="conda-forge"),
                 alt.Tooltip("plugins:Q", title="Plugins"),
                 alt.Tooltip("share:Q", title="Share of the year", format=".0%"),
             ],

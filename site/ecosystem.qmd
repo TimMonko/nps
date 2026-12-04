@@ -59,12 +59,24 @@ show(plots.template_usage_by_year(data.template_usage_by_year()))
 conda = data.conda_forge_totals()
 since = data.conda_forge_currency().head(3).set_index("state")["plugins"]
 updated, behind, unchanged = since[list(data.CONDA_STATES.values())]
+added = data.conda_forge_by_year()
+added["period"] = added["year"].lt(2024).map({True: "before", False: "after"})
+added = added.pivot_table(index="period", columns="kind", values="plugins", aggfunc="sum")
+others, bulk, _ = data.CONDA_KINDS
+totals = added.sum(axis=1)
 ```
 
 `{python} conda["on_conda"]` of the `{python} conda["plugins"]` plugins are on
-[conda-forge](https://conda-forge.org). Most were packaged in 2022 and 2023 by
-two people, for the plugins that existed then. Plugins by the year of their first
-PyPI release:
+[conda-forge](https://conda-forge.org). One person submitted
+`{python} int(added[bulk].sum())` of them, nearly all in 2022 and 2023. Everyone else
+has added `{python} int(added[others].sum())`:
+`{python} int(added.loc["before", others])` of the `{python} int(totals["before"])` plugins
+first released before 2024
+(`{python} f"{added.loc['before', others] / totals['before']:.0%}"`), and
+`{python} int(added.loc["after", others])` of the `{python} int(totals["after"])` since
+(`{python} f"{added.loc['after', others] / totals['after']:.0%}"`). Plugins that were
+packaged in bulk didn't need their authors to do it, so the earlier share could have
+been higher.
 
 ```{python}
 #| renderings: [light, dark]
@@ -82,8 +94,9 @@ conda-forge (with `{python} data.CONDA_GRACE_DAYS` days to catch up) and
 show(plots.conda_forge_currency(data.conda_forge_currency()))
 ```
 
-`{python} conda["migration_only"]` of the `{python} conda["on_conda"]` feedstocks
-have no maintainer beyond the two people who did the original packaging.
+`{python} conda["migration_only"]` of the `{python} conda["on_conda"]` feedstocks have
+no maintainer beyond the person who submitted most of them and the one who has looked
+after them since.
 
 ## Python versions
 

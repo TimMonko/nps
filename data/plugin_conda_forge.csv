@@ -1,716 +1,716 @@
-name,first_release,pypi_version,pypi_release,feedstock,conda_version,conda_first_release,releases_behind,behind_since,maintainers,teams,as_of
-acquifer-napari,2023-07-07,0.0.2,2024-02-27,acquifer-napari,0.0.1,2023-08-03,1,2024-02-27,jaimergp LauLauThom,,2026-12-04
-affinder,2021-02-04,0.5.0,2025-07-20,affinder,0.5.0,2022-01-28,0,,goanpeca jaimergp jni,,2026-12-04
-aiod-napari,2026-06-29,0.2.2,2026-09-17,,,,,,,,2026-12-04
-allencell-segmenter-ml,2024-09-20,1.0.0,2025-05-29,,,,,,,,2026-12-04
-AlveolEye,2024-05-22,0.1.8,2026-06-09,alveoleye,0.1.8,2026-01-16,0,,Joseph-Hirsh nimne shawshir srhirsh,,2026-12-04
-anchor-droplet-chip,2023-03-13,0.5.0,2025-12-28,anchor-droplet-chip,0.4.4,2023-12-04,2,2024-07-19,goanpeca jaimergp,,2026-12-04
-annotrack,2023-12-01,0.0.3,2024-03-19,,,,,,,,2026-12-04
-AppleT3,2025-04-19,0.1.dev1,2025-04-19,,,,,,,,2026-12-04
-arcos-gui,2022-02-24,0.1.5,2025-04-01,arcos-gui,0.1.3,2022-07-07,2,2024-09-12,bgraedel goanpeca jaimergp,,2026-12-04
-arcosPx-napari,2025-03-27,0.1.4,2025-09-23,,,,,,,,2026-12-04
-avidaq,2022-07-21,0.0.5,2022-08-25,avidaq,0.0.5,2022-08-19,0,,goanpeca jaimergp,,2026-12-04
-AxonDeepSeg,2017-12-09,5.5.0,2026-04-14,,,,,,,,2026-12-04
-baclct,2026-09-15,0.4.1,2026-09-15,,,,,,,,2026-12-04
-bbii-decon,2021-12-13,0.0.1,2021-12-13,bbii-decon,0.0.1,2022-02-11,0,,goanpeca jaimergp,,2026-12-04
-beetlesafari,2021-06-04,0.4.0,2022-06-21,beetlesafari,0.3.2,2022-06-13,1,2022-06-21,goanpeca haesleinhuepf jaimergp,,2026-12-04
-bio_oct,2026-06-30,0.4.2,2026-10-05,,,,,,,,2026-12-04
-biopb-mcp,2026-05-29,0.7.2,2026-06-13,,,,,,,,2026-12-04
-biopb-napari-widget,2026-09-24,0.2.1,2026-10-12,,,,,,,,2026-12-04
-blik,2021-06-15,0.9.2,2025-05-16,blik,0.6.1,2022-07-11,18,2023-11-30,goanpeca jaimergp,,2026-12-04
-brainglobe-napari-io,2021-03-12,0.5.1,2026-10-13,brainglobe-napari-io,0.5.1,2022-02-13,0,,adamltyson alessandrofelder jaimergp,,2026-12-04
-brainglobe-registration,2025-01-27,0.0.7,2026-10-13,,,,,,,,2026-12-04
-brainglobe-segmentation,2023-11-06,1.3.4,2026-10-13,brainglobe-segmentation,1.3.4,2023-11-18,0,,adamltyson alessandrofelder,,2026-12-04
-brainglobe-stitch,2024-10-16,0.0.1,2024-10-16,,,,,,,,2026-12-04
-brainglobe-utils,2023-06-23,0.11.3,2026-10-13,brainglobe-utils,0.11.3,2023-07-07,0,,adamltyson alessandrofelder,,2026-12-04
-brainreg,2020-05-26,1.0.17,2026-10-13,brainreg,1.0.17,2023-03-01,0,,adamltyson alessandrofelder,,2026-12-04
-brainrender-napari,2023-10-13,0.2.1,2026-10-13,brainrender-napari,0.2.1,2023-11-18,0,,adamltyson alessandrofelder IgorTatarnikov jaimergp,,2026-12-04
-brainways,2023-05-26,0.1.16.3,2025-08-28,,,,,,,,2026-12-04
-brendan-beads,2025-05-20,0.2,2025-06-13,,,,,,,,2026-12-04
-brillouin-imaging,2025-08-13,0.4.1,2026-09-15,,,,,,,,2026-12-04
-btrack,2020-05-27,0.7.0,2025-09-29,btrack,0.4.6,2022-04-01,16,2022-12-05,goanpeca jaimergp,,2026-12-04
-careamics-napari,2024-10-20,0.3.0,2026-07-06,careamics-napari,0.1.0,2024-12-05,2,2026-06-02,jdeschamps,,2026-12-04
-carltonlab-napari-tools,2026-09-28,0.1.0a1,2026-09-28,,,,,,,,2026-12-04
-cell-AAP,2024-05-28,1.0.7,2026-01-08,,,,,,,,2026-12-04
-cellcanvas,2024-03-10,0.0.1,2024-03-10,,,,,,,,2026-12-04
-cellfinder,2020-01-17,1.11.0,2026-10-16,cellfinder,1.11.0,2025-02-06,0,,adamltyson alessandrofelder IgorTatarnikov,,2026-12-04
-cellpose-counter,2024-11-21,0.1.8,2024-12-10,,,,,,,,2026-12-04
-cellpose-napari,2021-04-26,0.2.0,2024-08-26,cellpose-napari,0.2.0,2022-02-14,0,,carsen-stringer jaimergp,,2026-12-04
-cochlea-synapseg,2024-11-07,0.1.2,2026-04-01,,,,,,,,2026-12-04
-confusius,2026-02-11,0.10.0,2026-11-28,,,,,,,,2026-12-04
-cryocanvas,2024-02-02,0.0.1,2024-02-02,,,,,,,,2026-12-04
-cryovit-napari,2025-09-23,0.1.0,2025-09-23,,,,,,,,2026-12-04
-cut-detector,2023-10-17,1.8.2,2026-08-19,,,,,,,,2026-12-04
-cylindra,2024-05-01,1.3.2,2026-11-29,,,,,,,,2026-12-04
-darth-d,2023-10-26,0.4.0,2023-11-21,darth-d,0.4.0,2023-12-04,0,,goanpeca haesleinhuepf jaimergp,,2026-12-04
-deepblur-napari,2026-11-18,0.1.0,2026-11-18,,,,,,,,2026-12-04
-deepphenotree,2026-02-09,1.0.8,2026-04-17,,,,,,,,2026-12-04
-devbio-napari,2021-06-08,0.11.0,2024-10-18,devbio-napari,0.11.0,2022-04-06,0,,haesleinhuepf jaimergp,,2026-12-04
-disease-classifier,2022-06-07,0.0.1,2022-06-07,,,,,,,,2026-12-04
-divisualisation,2026-07-23,0.1.0,2026-07-23,,,,,,,,2026-12-04
-domb-napari,2023-11-22,0.6.0,2026-09-02,domb-napari,0.2.0,2024-07-11,8,2024-07-23,jaimergp wisstock,,2026-12-04
-effusive,2026-09-28,0.1.2,2026-10-07,,,,,,,,2026-12-04
-elastix-napari,2021-03-24,0.3.0,2025-12-15,,,,,,,,2026-12-04
-ellipse-nuclei-segmentation,2026-04-13,0.1.4,2026-04-16,,,,,,,,2026-12-04
-emcfsys,2026-03-31,0.5.1,2026-09-29,,,,,,,,2026-12-04
-empanada-napari,2022-03-04,1.2.5,2026-11-06,empanada-napari,0.2.3,2023-04-17,8,2024-03-01,jaimergp,,2026-12-04
-epicure,2024-10-18,1.6.9,2026-11-30,,,,,,,,2026-12-04
-epitools,2023-05-04,0.1.2,2026-03-04,epitools,0.0.13,2023-08-03,2,2026-01-12,giuliapaci goanpeca jaimergp Pablo1990,,2026-12-04
-faser,2022-05-23,2.6.0,2026-09-13,,,,,,,,2026-12-04
-featureforest,2024-10-10,0.1.2,2025-07-28,,,,,,,,2026-12-04
-filament-toolbox,2026-05-17,1.0.4,2026-05-23,,,,,,,,2026-12-04
-fish-scan,2024-08-14,1.1.0,2024-11-12,,,,,,,,2026-12-04
-fishfeats,2025-08-19,1.4.16,2026-12-01,,,,,,,,2026-12-04
-fitellipsoid,2025-04-08,0.0.6,2025-04-11,,,,,,,,2026-12-04
-flimkit-napari,2026-11-01,0.1.0,2026-11-01,,,,,,,,2026-12-04
-focus-3d,2026-09-08,0.1.22,2026-09-29,,,,,,,,2026-12-04
-frontveg,2025-04-20,0.3.5,2025-06-04,,,,,,,,2026-12-04
-frontvegV2,2026-08-09,2.2.0,2026-09-10,,,,,,,,2026-12-04
-fspi-analysis,2025-05-18,0.2.4,2026-12-03,,,,,,,,2026-12-04
-generate-dense-patches,2023-09-12,0.0.2,2023-09-12,generate-dense-patches,0.0.2,2023-10-28,0,,goanpeca jaimergp,,2026-12-04
-gfap-segmenter,2026-01-08,1.0.0,2026-01-08,,,,,,,,2026-12-04
-grabber-ift,2021-12-12,0.2.2,2021-12-14,grabber-ift,0.2.2,2022-02-02,0,,goanpeca jaimergp JoOkuma,,2026-12-04
-guanine-crystal-analysis,2022-07-26,0.0.2,2023-05-30,guanine-crystal-analysis,0.0.2,2022-08-18,0,,goanpeca haesleinhuepf marabuuu,,2026-12-04
-HaemoLynx,2026-08-10,0.2.0,2026-11-05,,,,,,,,2026-12-04
-hesperos,2022-05-30,0.2.1,2023-06-27,hesperos,0.2.1,2022-07-07,0,,goanpeca jaimergp,,2026-12-04
-hipocount-napari,2024-02-05,0.0.1,2024-07-23,,,,,,,,2026-12-04
-iacs-ipac-reader,2022-01-21,0.0.13,2022-04-12,iacs-ipac-reader,0.0.13,2022-02-11,0,,goanpeca jaimergp,,2026-12-04
-ilastik-napari,2023-02-28,0.3.1,2025-08-12,ilastik-napari,0.2.2,2023-04-17,3,2023-06-09,jaimergp,,2026-12-04
-Image-Composer,2022-01-10,0.0.19,2022-01-12,image-composer,0.0.19,2022-02-10,0,,goanpeca jaimergp,,2026-12-04
-Image-Part-Selecter,2022-01-12,0.0.7,2022-01-12,image-part-selecter,0.0.7,2022-02-11,0,,goanpeca jaimergp,,2026-12-04
-imaxt-multiscale-plugin,2022-07-27,0.3.1,2023-05-31,imaxt-multiscale-plugin,0.3.1,2023-04-17,0,,eddienko goanpeca jaimergp,,2026-12-04
-in-silico-fate-mapping,2023-02-27,0.1.3.1,2025-11-06,in-silico-fate-mapping,0.1.3,2023-08-01,1,2025-11-06,goanpeca jaimergp JoOkuma,,2026-12-04
-iterseg,2023-12-01,0.3.0,2024-03-24,,,,,,,,2026-12-04
-koopa-viz,2022-09-29,0.0.7,2026-05-10,koopa-viz,0.0.5,2022-10-25,2,2026-01-22,goanpeca jaimergp,,2026-12-04
-Label-Creator,2022-01-12,0.0.9,2022-01-21,label-creator,0.0.9,2022-02-11,0,,goanpeca jaimergp,,2026-12-04
-Large-Image-Viewer,2023-08-08,1.1.0,2023-08-21,large-image-viewer,1.1.0,2023-11-18,0,,goanpeca jaimergp,,2026-12-04
-lasso-3d,2025-01-09,0.0.1,2025-01-09,,,,,,,,2026-12-04
-Layer-Data-Replace,2022-01-13,0.0.5,2022-01-13,layer-data-replace,0.0.5,2022-02-11,0,,goanpeca jaimergp,,2026-12-04
-LSFM-destripe-napari,2024-12-12,0.3.0,2025-07-02,,,,,,,,2026-12-04
-LSFM-fusion-napari,2024-12-13,0.2.0,2025-07-02,,,,,,,,2026-12-04
-manini,2023-11-04,0.0.11,2024-09-18,,,,,,,,2026-12-04
-micro-sam,2026-06-04,2.0.2,2026-12-02,micro_sam,2.0.2,2023-07-25,0,,anwai98 constantinpape,,2026-12-04
-microglia-analyzer,2026-05-11,2.1.1,2026-05-11,,,,,,,,2026-12-04
-microscope-napari,2024-06-21,0.0.5,2024-10-15,,,,,,,,2026-12-04
-midi-app-controller,2024-06-05,0.1.1,2024-11-13,,,,,,,,2026-12-04
-mikro-napari,2021-09-30,0.1.63,2024-01-23,,,,,,,,2026-12-04
-misic-napari,2021-12-07,0.2.3,2022-12-15,misic-napari,0.2.3,2022-02-11,0,,jaimergp,,2026-12-04
-mitoclass,2025-07-30,1.0.3,2025-09-17,,,,,,,,2026-12-04
-mmv-h4cells,2024-10-24,1.1.0,2024-10-24,,,,,,,,2026-12-04
-mmv-h4tracks,2024-03-22,1.3.0,2026-03-27,,,,,,,,2026-12-04
-MMV-playground,2025-01-30,0.1.4,2025-01-31,,,,,,,,2026-12-04
-mmv-regionseg,2025-03-21,0.4.0,2025-10-02,,,,,,,,2026-12-04
-mobiofox,2025-07-21,0.1.0,2025-07-21,,,,,,,,2026-12-04
-morphodeep,2025-12-08,0.1,2026-10-16,,,,,,,,2026-12-04
-morphometrics,2022-03-17,0.0.8,2023-02-02,morphometrics,0.0.8,2022-07-05,0,,goanpeca jaimergp kevinyamauchi,,2026-12-04
-morphometrics-engine,2022-10-23,0.0.1,2022-10-23,morphometrics-engine,0.0.1,2022-12-30,0,,goanpeca haesleinhuepf jaimergp kevinyamauchi,,2026-12-04
-motile-plugin,2024-05-23,2.0.1,2024-11-04,,,,,,,,2026-12-04
-motile-tracker,2024-12-18,5.0.1,2026-07-27,,,,,,,,2026-12-04
-mousechd-napari,2023-11-18,0.0.4,2025-01-16,,,,,,,,2026-12-04
-movement,2020-04-02,0.18.0,2026-11-12,movement,0.18.0,2024-07-31,0,,adamltyson lochhh niksirbi sfmig,,2026-12-04
-MSI-Explorer,2023-07-20,1.0.1,2024-03-13,,,,,,,,2026-12-04
-multireg,2023-06-09,0.0.19,2026-02-20,,,,,,,,2026-12-04
-muvis-align,2026-12-01,0.7.3,2026-12-03,,,,,,,,2026-12-04
-myopari,2026-07-29,0.1.7,2026-11-17,,,,,,,,2026-12-04
-nagini3d-napari,2025-12-08,0.2.1,2026-03-26,,,,,,,,2026-12-04
-napam,2024-04-26,0.1.4,2025-02-10,,,,,,,,2026-12-04
-napari,2018-07-30,0.10.0,2026-10-30,napari,0.10.0,2020-02-27,0,,brisvag Czaki DragaDoncila jaimergp jni kephale TimMonko,,2026-12-04
-napari-3d-counter,2023-10-18,0.6.2,2026-11-02,napari-3d-counter,0.6.1,2023-10-29,1,2026-11-02,jaimergp pnewstein,,2026-12-04
-napari-3d-label-eraser,2025-12-09,0.1.3,2025-12-10,,,,,,,,2026-12-04
-napari-3d-ortho-viewer,2021-12-03,0.1.5,2023-11-21,napari-3d-ortho-viewer,0.1.5,2022-02-04,0,,gatoniel jaimergp,,2026-12-04
-napari-3D-registration,2025-07-08,0.2.1,2025-07-08,,,,,,,,2026-12-04
-napari-3dtimereg,2024-04-05,0.0.13,2026-03-18,,,,,,,,2026-12-04
-napari-accelerated-pixel-and-object-classification,2021-10-02,0.14.1,2023-11-04,napari-accelerated-pixel-and-object-classification,0.14.1,2022-03-31,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-affinities,2022-06-12,0.1.3,2022-11-27,napari-affinities,0.1.3,2022-11-30,0,,pattonw,,2026-12-04
-napari-afmreader,2025-06-07,0.0.3,2026-11-24,,,,,,,,2026-12-04
-napari-afmslicer,2026-10-26,0.0.1,2026-10-26,,,,,,,,2026-12-04
-napari-aft,2026-11-30,0.1.1,2026-12-02,,,,,,,,2026-12-04
-napari-ai-lab,2026-08-07,0.1.0a22,2026-12-03,,,,,,,,2026-12-04
-napari-aicsimageio,2020-03-26,0.7.2,2022-08-22,napari-aicsimageio,0.7.2,2022-02-04,0,,evamaxfield jaimergp tlambert03,,2026-12-04
-napari-aideveloper,2022-05-20,0.0.4,2022-06-17,napari-aideveloper,0.0.4,2023-11-18,0,,jaimergp,,2026-12-04
-napari-align-annotator,2026-09-24,0.1.0,2026-09-24,,,,,,,,2026-12-04
-napari-allencell-annotator,2022-07-27,2.0.1,2024-08-21,napari-allencell-annotator,1.0.7,2022-08-19,2,2024-08-20,jaimergp,,2026-12-04
-napari-allencell-segmenter,2021-06-24,2.1.13,2025-11-18,napari-allencell-segmenter,2.1.12,2022-02-13,1,2025-11-18,jaimergp yrkim98,,2026-12-04
-napari-amdtrk,2023-04-08,1.1.0,2023-05-06,napari-amdtrk,1.1.0,2023-04-18,0,,jaimergp,,2026-12-04
-napari-animated-gif-io,2021-12-03,0.1.2,2022-04-15,napari-animated-gif-io,0.1.2,2022-02-04,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-animation,2021-04-23,0.0.10,2026-04-13,napari-animation,0.0.9,2021-09-21,1,2026-04-13,alisterburt jaimergp jni sofroniewn,,2026-12-04
-napari-annotate,2022-11-03,0.0.2,2023-06-05,napari-annotate,0.0.2,2023-04-11,0,,jaimergp,,2026-12-04
-napari-annotation-project,2023-11-01,0.2.0,2025-04-08,napari-annotation-project,0.2.0,2023-11-18,0,,guiwitz jaimergp,,2026-12-04
-napari-annotator,2022-03-07,0.1.1,2025-01-03,napari-annotator,0.1.1,2022-07-11,0,,jaimergp loicsauteur,,2026-12-04
-napari-annotatorj,2022-05-26,0.0.8,2023-12-14,napari-annotatorj,0.0.7,2022-06-08,1,2023-12-14,jaimergp spreka,,2026-12-04
-napari-aphid,2023-01-13,1.1.7,2023-06-30,napari-aphid,1.1.7,2023-04-11,0,,hereariim jaimergp,,2026-12-04
-napari-apple,2022-06-23,0.0.8,2024-04-24,,,,,,,,2026-12-04
-napari-apply-transforms,2026-10-27,0.1.1,2026-10-27,,,,,,,,2026-12-04
-napari-apr-viewer,2021-11-30,1.0.1,2023-11-08,,,,,,,,2026-12-04
-napari-arboretum,2021-05-11,0.2.0,2025-09-29,napari-arboretum,0.1.2,2022-02-10,1,2025-09-29,jaimergp quantumjot,,2026-12-04
-napari-argos-archive-reader,2024-01-03,0.0.7,2024-01-23,,,,,,,,2026-12-04
-napari-assistant,2022-03-05,0.6.0,2025-05-02,napari-assistant,0.6.0,2022-03-09,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-atlas-cci,2026-07-24,1.2.0,2026-11-27,,,,,,,,2026-12-04
-napari-atlas-stitch,2026-04-28,1.2.0,2026-04-29,,,,,,,,2026-12-04
-napari-automatic-range,2025-07-15,0.1.4,2025-07-17,,,,,,,,2026-12-04
-napari-bacseg,2023-02-24,1.1.2,2024-11-13,,,,,,,,2026-12-04
-napari-bacteria-density,2026-03-04,1.0.0,2026-03-04,,,,,,,,2026-12-04
-napari-basicpy,2022-01-20,1.0.0,2026-03-20,,,,,,,,2026-12-04
-napari-bbox,2023-03-24,0.2.0,2026-11-12,napari-bbox,0.0.3,2023-04-12,9,2024-01-17,bauerdavid jaimergp,,2026-12-04
-napari-bbox-fix,2026-02-03,0.0.9,2026-02-03,,,,,,,,2026-12-04
-napari-bee-annotator,2024-01-09,0.0.1,2024-01-09,,,,,,,,2026-12-04
-napari-bfio,2023-08-18,0.0.4,2023-09-25,napari-bfio,0.0.4,2023-10-28,0,,jaimergp sameeul,,2026-12-04
-napari-bigfish,2023-04-07,0.8,2025-07-23,napari-bigfish,0.4,2023-04-17,2,2025-01-16,jaimergp,,2026-12-04
-napari-bigwarp,2022-01-26,0.0.1,2022-01-26,napari-bigwarp,0.0.1,2022-07-06,0,,jaimergp,,2026-12-04
-napari-bil-data-viewer,2022-01-24,0.6.0,2024-02-28,napari-bil-data-viewer,0.1.2,2022-02-10,10,2023-02-21,jaimergp,,2026-12-04
-napari-bio-sample-data,2022-07-12,0.0.4,2022-07-13,napari-bio-sample-data,0.0.4,2022-10-23,0,,jaimergp,,2026-12-04
-napari-bioformats,2021-06-25,0.3.0.post0,2026-03-13,napari-bioformats,0.3.0.post0,2021-07-09,0,,psobolewskiPhD tlambert03,,2026-12-04
-napari-bioimageio,2022-07-05,0.1.3,2022-07-07,napari-bioimageio,0.1.3,2022-07-11,0,,jaimergp oeway,,2026-12-04
-napari-bioio-reader,2025-07-04,0.3.0,2026-03-09,,,,,,,,2026-12-04
-napari-biomag-annotator,2024-01-11,0.0.3,2024-01-11,,,,,,,,2026-12-04
-napari-biopb,2025-02-02,0.4.1,2026-05-28,,,,,,,,2026-12-04
-napari-bleach-correct,2022-09-22,0.0.1,2022-09-22,napari-bleach-correct,0.0.1,2023-03-30,0,,jaimergp marx-alex,,2026-12-04
-napari-blender,2024-07-03,1.0.1,2024-07-03,,,,,,,,2026-12-04
-napari-blender-bridge,2023-04-07,0.2.0,2023-04-10,napari-blender-bridge,0.2.0,2023-04-17,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-blob-detection,2022-04-22,0.0.2,2022-04-22,napari-blob-detection,0.0.2,2022-06-13,0,,andy-sweet jaimergp,,2026-12-04
-napari-blosc2,2024-07-11,0.0.2,2024-07-11,,,,,,,,2026-12-04
-napari-blossom,2022-06-20,0.1.6,2024-04-24,napari-blossom,0.1.5,2022-07-07,1,2024-04-24,hereariim jaimergp,,2026-12-04
-napari-bluesky,2024-11-29,0.0.2,2024-11-29,,,,,,,,2026-12-04
-napari-boardgame-maker,2023-08-13,0.0.2,2023-08-13,napari-boardgame-maker,0.0.2,2023-10-27,0,,jaimergp,,2026-12-04
-napari-boids,2022-08-08,0.0.1,2022-08-08,napari-boids,0.0.1,2023-04-11,0,,jaimergp leoguignard,,2026-12-04
-napari-bootstrapper,2025-05-23,1.0.2,2026-11-17,,,,,,,,2026-12-04
-napari-boxmanager,2022-09-26,0.4.14,2024-10-30,napari-boxmanager,0.4.8,2023-04-11,6,2023-12-18,jaimergp mstabrin,,2026-12-04
-napari-brainbow-diagnose,2023-01-25,0.2.0,2025-02-04,napari-brainbow-diagnose,0.1.3,2023-04-18,1,2025-02-04,jaimergp,,2026-12-04
-napari-brightness-contrast,2021-08-07,0.1.8,2022-09-25,napari-brightness-contrast,0.1.8,2022-02-04,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-bruce,2026-01-05,0.6.5,2026-10-28,,,,,,,,2026-12-04
-napari-brushsettings,2021-08-30,0.0.2,2021-08-30,napari-brushsettings,0.0.2,2022-02-10,0,,jaimergp,,2026-12-04
-napari-bud-cell-segmenter,2022-11-14,0.1.4,2022-12-16,napari-bud-cell-segmenter,0.1.4,2023-11-18,0,,jaimergp,,2026-12-04
-napari-buds,2022-08-16,0.1.6,2023-03-17,napari-buds,0.1.6,2023-04-11,0,,jaimergp,,2026-12-04
-napari-calibration,2022-08-23,0.0.14,2022-08-29,,,,,,,,2026-12-04
-napari-camera,2025-03-26,0.0.3,2025-03-27,,,,,,,,2026-12-04
-napari-caphid,2023-07-30,0.0.1,2023-07-30,napari-caphid,0.0.1,2023-10-29,0,,hereariim jaimergp,,2026-12-04
-napari-catppuccin,2026-10-26,0.1.0,2026-10-26,,,,,,,,2026-12-04
-napari-cci-annotator,2025-05-26,0.7.1,2025-11-11,,,,,,,,2026-12-04
-napari-cci-annotator2,2026-05-27,0.7.14,2026-10-15,,,,,,,,2026-12-04
-napari-ccp4map,2021-10-04,1.0,2021-10-04,napari-ccp4map,1.0,2022-01-31,0,,biberger jaimergp,,2026-12-04
-napari-cell-centroid-annotator,2023-03-23,0.0.1,2023-03-23,napari-cell-centroid-annotator,0.0.1,2023-04-12,0,,jaimergp,,2026-12-04
-napari-cell-gater,2025-07-14,0.5.2,2026-09-15,,,,,,,,2026-12-04
-napari-cellposesam,2026-10-15,0.3.2,2026-11-03,,,,,,,,2026-12-04
-napari-cellseg3d,2022-06-25,0.2.6,2026-12-03,napari-cellseg3d,0.2.6,2022-07-11,0,,C-Achard jaimergp,,2026-12-04
-napari-chat-assistant,2026-03-25,3.0.0,2026-12-02,,,,,,,,2026-12-04
-napari-chatgpt,2023-05-03,2026.2.9,2026-02-10,,,,,,,,2026-12-04
-napari-checkerboard,2021-05-11,0.0.3,2021-05-31,,,,,,,,2026-12-04
-napari-chunked-regionprops,2026-07-02,0.15.1,2026-10-26,,,,,,,,2026-12-04
-napari-cilia-assistant,2026-05-08,1.1.0,2026-05-10,,,,,,,,2026-12-04
-napari-clemreg,2021-06-01,0.2.1,2024-12-26,,,,,,,,2026-12-04
-napari-clipboard,2023-08-28,0.0.1,2023-08-28,napari-clipboard,0.0.1,2023-10-29,0,,jaimergp,,2026-12-04
-napari-clipping-planes-controls,2026-04-08,0.0.1,2026-04-08,,,,,,,,2026-12-04
-napari-clusters-plotter,2021-11-15,0.11.0,2026-10-01,napari-clusters-plotter,0.8.1,2022-02-17,3,2025-06-17,haesleinhuepf jaimergp jo-mueller lazigu zoccoler,,2026-12-04
-napari-colocalization,2026-04-30,0.4.0,2026-10-17,,,,,,,,2026-12-04
-napari-compressed-labels-io,2021-02-23,0.0.2,2021-03-03,napari-compressed-labels-io,0.0.2,2022-01-31,0,,DragaDoncila jaimergp,,2026-12-04
-napari-conference,2023-09-28,0.1.0,2023-09-28,,,,,,,,2026-12-04
-napari-conidie,2022-12-15,1.0.2,2024-04-29,napari-conidie,0.0.1,2023-04-11,3,2024-04-29,jaimergp,,2026-12-04
-napari-console,2021-01-21,0.1.5,2026-10-22,napari-console,0.1.5,2021-02-06,0,,czaki jni,conda-forge/napari,2026-12-04
-napari-convpaint,2023-11-01,1.3.0,2026-11-22,napari-convpaint,1.3.0,2023-12-04,0,,guiwitz jaimergp,,2026-12-04
-napari-cookiecut,2022-10-21,0.1.1,2022-10-24,,,,,,,,2026-12-04
-napari-copick,2025-07-27,1.11.1,2026-10-16,,,,,,,,2026-12-04
-napari-correct-drift,2023-04-26,0.4.1,2025-11-24,napari-correct-drift,0.4.0,2023-08-01,1,2025-11-24,jaimergp,,2026-12-04
-napari-cosmos-ts,2024-04-11,0.3.6,2024-11-13,,,,,,,,2026-12-04
-napari-cotrack,2026-05-01,0.1.7,2026-05-01,,,,,,,,2026-12-04
-napari-crop,2021-10-21,0.1.12,2026-01-22,napari-crop,0.1.9,2022-02-04,3,2025-12-05,haesleinhuepf jaimergp zoccoler,,2026-12-04
-napari-cryoet-data-portal,2023-08-14,0.5.0,2024-11-25,,,,,,,,2026-12-04
-napari-cryofibsem-imgproc,2024-09-20,0.0.7,2025-08-11,,,,,,,,2026-12-04
-napari-cryofibsem-monitor,2021-11-05,0.0.3,2022-11-12,napari-cryofibsem-monitor,0.0.3,2022-01-29,0,,jaimergp jojoelfe,,2026-12-04
-napari-cta,2026-08-13,0.1.0,2026-08-13,,,,,,,,2026-12-04
-napari-ctc-io,2024-06-04,0.2.1,2024-11-13,,,,,,,,2026-12-04
-napari-cu-cr-segmentation,2026-08-30,0.1.3,2026-08-30,,,,,,,,2026-12-04
-napari-cupy-image-processing,2021-10-22,0.4.1,2023-08-17,napari-cupy-image-processing,0.4.1,2022-02-11,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-cursor-tracker,2023-10-05,0.1.3,2023-10-25,napari-cursor-tracker,0.1.3,2023-10-29,0,,jaimergp,,2026-12-04
-napari-curtain,2021-11-07,0.1.1,2022-01-01,napari-curtain,0.1.1,2022-02-04,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-curviewer,2023-12-25,0.1.0,2023-12-25,,,,,,,,2026-12-04
-napari-czann-segment,2022-07-11,0.1.2,2026-09-08,napari-czann-segment,0.0.17,2022-08-18,9,2023-09-22,jaimergp sebi06,,2026-12-04
-napari-czi,2026-05-19,0.1.0,2026-05-19,,,,,,,,2026-12-04
-napari-czi-reader,2025-05-27,1.2.0,2025-05-30,,,,,,,,2026-12-04
-napari-czifile2,2021-02-02,0.2.7,2022-06-01,napari-czifile2,0.2.7,2022-01-31,0,,jaimergp jwindhager,,2026-12-04
-napari-czitools,2025-08-20,0.13.0,2026-11-06,,,,,,,,2026-12-04
-napari-data-inspection,2025-06-16,1.0.3,2025-12-22,,,,,,,,2026-12-04
-napari-data-preview,2023-02-17,0.0.3a0,2023-06-07,,,,,,,,2026-12-04
-napari-deepfinder,2022-07-25,0.0.2,2025-04-04,,,,,,,,2026-12-04
-napari-deeplabcut,2022-06-03,0.4.0,2026-09-29,napari-deeplabcut,0.2.1.7,2022-07-05,8,2026-03-05,jaimergp jeylau,,2026-12-04
-napari-deepmeta,2021-06-02,2.1,2022-07-07,napari-deepmeta,1.2,2022-02-14,2,2022-06-13,jaimergp,,2026-12-04
-napari-DeepSpot,2021-11-29,0.0.7,2021-11-30,napari-deepspot,0.0.7,2022-02-23,0,,ebouilhol jaimergp,,2026-12-04
-napari-demo-assistant,2026-05-16,1.5.0,2026-05-19,,,,,,,,2026-12-04
-napari-denoiseg,2022-10-31,0.0.1rc2,2022-11-01,,,,,,,,2026-12-04
-napari-dexp,2021-07-01,0.0.7,2022-06-23,napari-dexp,0.0.7,2022-04-01,0,,jaimergp JoOkuma,,2026-12-04
-napari-dinosim,2025-03-05,0.1.7,2026-10-31,,,,,,,,2026-12-04
-napari-dm4topng,2026-07-13,0.2.1,2026-08-14,,,,,,,,2026-12-04
-napari-dmc-brainmap,2025-02-18,0.2.3,2026-11-23,,,,,,,,2026-12-04
-napari-dv,2020-02-02,0.3.0,2022-03-19,napari-dv,0.3.0,2022-02-02,0,,jaimergp tlambert03,,2026-12-04
-napari-dvid,2021-06-09,0.2.0,2021-06-09,napari-dvid,0.2.0,2022-02-10,0,,jaimergp,,2026-12-04
-napari-dzi-zarr,2020-08-20,0.1.2,2021-04-06,napari-dzi-zarr,0.1.2,2022-01-30,0,,jaimergp manzt,,2026-12-04
-napari-easy-augment-batch-dl,2024-08-18,0.0.6,2025-04-11,,,,,,,,2026-12-04
-napari-easytrack,2026-01-07,0.1.7,2026-06-18,,,,,,,,2026-12-04
-napari-ehooke,2023-03-02,0.0.17,2025-01-29,,,,,,,,2026-12-04
-napari-elementary-numpy-operations,2022-01-12,0.0.5,2022-01-21,napari-elementary-numpy-operations,0.0.5,2022-02-10,0,,jaimergp,,2026-12-04
-napari-em-assistant,2026-05-05,0.2.3,2026-05-15,,,,,,,,2026-12-04
-napari-em-reader,2021-02-23,0.1.0,2021-02-23,napari-em-reader,0.1.0,2022-02-02,0,,brisvag jaimergp,,2026-12-04
-napari-EMD,2023-08-01,0.1.1,2023-08-08,napari-emd,0.1.1,2023-12-04,0,,jaimergp,,2026-12-04
-napari-epyseg,2025-02-12,0.0.14,2026-03-24,,,,,,,,2026-12-04
-napari-error-reporter,2022-02-13,0.3.1,2022-06-21,napari-error-reporter,0.3.1,2022-06-13,0,,jaimergp tlambert03,,2026-12-04
-napari-etminflux-data-viewer,2026-02-20,1.0.2,2026-02-22,,,,,,,,2026-12-04
-napari-etsam,2026-10-11,2.0.1,2026-10-23,,,,,,,,2026-12-04
-napari-event-monitor,2025-07-16,0.1.3,2025-07-16,,,,,,,,2026-12-04
-napari-exodeepfinder,2024-06-28,0.0.11,2024-10-23,,,,,,,,2026-12-04
-napari-fast4dreg,2024-07-03,0.2.7,2026-03-11,,,,,,,,2026-12-04
-napari-feature-classifier,2022-02-12,0.5.0,2026-11-12,napari-feature-classifier,0.4.2,2022-06-16,2,2026-06-01,jaimergp jluethi,,2026-12-04
-napari-feature-visualization,2024-07-25,0.1.0,2026-04-02,,,,,,,,2026-12-04
-napari-features,2021-06-17,0.1.4,2021-08-24,napari-features,0.1.4,2022-02-11,0,,jaimergp,,2026-12-04
-napari-features-selector,2023-03-28,0.0.4,2023-03-29,napari-features-selector,0.0.4,2023-04-12,0,,jaimergp kumar-sanjeeev,,2026-12-04
-napari-fenestra,2026-04-22,0.2.11,2026-04-23,,,,,,,,2026-12-04
-napari-figure,2023-06-02,0.1.1,2023-06-02,,,,,,,,2026-12-04
-napari-filament-annotator,2022-10-04,0.1.2,2022-10-06,napari-filament-annotator,0.1.2,2022-12-30,0,,amedyukhina jaimergp,,2026-12-04
-napari-filaments,2022-07-01,0.5.2,2026-09-22,napari-filaments,0.3.0,2022-07-11,3,2025-08-12,hanjinliu jaimergp,,2026-12-04
-napari-file-watcher,2023-01-16,0.1.1,2023-01-16,napari-file-watcher,0.1.1,2023-11-07,0,,jaimergp xcasas,,2026-12-04
-napari-file2folder,2024-10-28,1.0.2,2026-05-17,,,,,,,,2026-12-04
-napari-filter-labels-by-prop,2025-01-24,0.1.0,2025-03-04,,,,,,,,2026-12-04
-napari-findaureus,2024-04-20,1.0.0,2026-06-04,,,,,,,,2026-12-04
-napari-flicker,2026-10-30,1.2.0,2026-11-02,,,,,,,,2026-12-04
-napari-flim-phasor-plotter,2023-08-17,0.2.3,2026-02-23,,,,,,,,2026-12-04
-napari-flopa,2026-07-28,0.1.2,2026-11-03,,,,,,,,2026-12-04
-napari-flowreg,2025-08-22,0.1.0a4,2026-08-10,,,,,,,,2026-12-04
-napari-flowreg-formats,2026-08-08,0.1.0a1,2026-08-08,,,,,,,,2026-12-04
-napari-fluoresfm,2025-07-22,0.3.4,2026-01-02,,,,,,,,2026-12-04
-napari-foambryo,2026-10-17,0.2.0,2026-11-26,,,,,,,,2026-12-04
-napari-folder-browser,2021-10-03,0.1.4,2024-03-26,napari-folder-browser,0.1.3,2022-02-04,1,2024-03-26,haesleinhuepf jaimergp,,2026-12-04
-napari-fractal-tasks,2026-11-06,0.1.3,2026-11-06,,,,,,,,2026-12-04
-napari-ft,2026-01-19,0.1.2,2026-07-15,,,,,,,,2026-12-04
-napari-fungiform,2026-05-14,0.1.3,2026-06-10,,,,,,,,2026-12-04
-napari-geff,2025-07-23,0.0.4,2026-03-24,,,,,,,,2026-12-04
-napari-gemspa,2023-05-29,0.0.4,2023-08-04,napari-gemspa,0.0.4,2023-12-08,0,,jaimergp,,2026-12-04
-napari-generic-SIMulator,2022-06-30,0.1.3,2024-09-23,napari-generic-simulator,0.0.19,2022-08-18,14,2023-02-15,jaimergp,,2026-12-04
-napari-geojson,2021-12-27,0.1.6,2026-07-13,napari-geojson,0.1.6,2022-01-31,0,,psobolewskiPhD tdmorello,conda-forge/napari,2026-12-04
-napari-gribberish,2026-07-14,0.1.0,2026-07-14,,,,,,,,2026-12-04
-napari-grid-cropping,2024-10-08,0.0.2,2026-03-05,,,,,,,,2026-12-04
-napari-grid-curator,2026-03-03,0.1.3,2026-12-01,,,,,,,,2026-12-04
-napari-griottes,2023-03-09,0.4.1,2023-04-14,napari-griottes,0.4.1,2023-04-17,0,,jaimergp,,2026-12-04
-napari-gruvbox,2022-12-14,0.1.2,2026-01-14,napari-gruvbox,0.1.1,2023-04-05,1,2026-01-14,jaimergp,,2026-12-04
-napari-h5,2023-08-07,0.0.8,2024-02-19,napari-h5,0.0.8,2023-10-29,0,,jaimergp,,2026-12-04
-napari-hardware-monitor,2026-04-25,1.1.0,2026-04-26,,,,,,,,2026-12-04
-napari-harpy,2026-05-19,0.1.3,2026-07-31,,,,,,,,2026-12-04
-napari-hdf5-labels-io,2021-03-04,0.3.dev16,2021-11-30,napari-hdf5-labels-io,0.3.dev16,2022-02-23,0,,dlesmesl jaimergp pranjaldhole,,2026-12-04
-napari-he-dapi,2026-10-18,0.1.1,2026-10-18,,,,,,,,2026-12-04
-napari-hello,2023-04-16,0.1.0,2023-04-16,,,,,,,,2026-12-04
-napari-help,2022-07-28,0.1.0,2022-07-28,napari-help,0.1.0,2022-08-18,0,,brisvag jaimergp,,2026-12-04
-napari-hierarchical,2022-12-21,0.1.0,2022-12-21,napari-hierarchical,0.1.0,2023-04-17,0,,jaimergp jwindhager,,2026-12-04
-napari-himena,2025-04-08,0.0.1,2025-04-08,,,,,,,,2026-12-04
-napari-hippo,2024-01-31,0.2.0,2024-05-15,,,,,,,,2026-12-04
-napari-hough-circle-detector,2023-04-03,0.0.5,2023-09-06,napari-hough-circle-detector,0.0.5,2023-04-17,0,,jaimergp,,2026-12-04
-napari-hsi-analysis,2025-03-12,0.3.1,2025-06-23,,,,,,,,2026-12-04
-napari-hydra,2026-01-29,0.0.8,2026-05-21,,,,,,,,2026-12-04
-napari-IDS,2022-02-17,0.0.8,2022-02-23,,,,,,,,2026-12-04
-napari-image-stacker,2022-01-11,0.1.10,2022-02-04,napari-image-stacker,0.1.10,2022-02-04,0,,jaimergp RobAnKo,,2026-12-04
-napari-imagegrains,2025-06-26,1.0.0,2025-10-15,,,,,,,,2026-12-04
-napari-imagej,2023-05-24,0.2.0,2024-12-20,napari-imagej,0.2.0,2023-06-27,0,,ctrueden elevans gselzer hinerm,,2026-12-04
-napari-imaref,2026-10-23,1.1.1,2026-10-23,,,,,,,,2026-12-04
-napari-imaris-loader,2021-10-21,0.1.8,2022-04-13,napari-imaris-loader,0.1.8,2022-02-13,0,,jaimergp,,2026-12-04
-napari-imc,2021-01-19,0.6.6,2026-07-08,napari-imc,0.6.5,2022-02-02,1,2026-07-08,jaimergp jwindhager,,2026-12-04
-napari-imodmodel,2024-04-16,1.0.4,2026-06-03,,,,,,,,2026-12-04
-napari-imsmicrolink,2021-12-14,0.1.9,2023-02-10,napari-imsmicrolink,0.1.9,2022-02-07,0,,jaimergp nhpatterson,,2026-12-04
-napari-indices,2023-05-30,0.0.2,2023-05-31,napari-indices,0.0.2,2023-12-08,0,,jaimergp,,2026-12-04
-napari-input-visualizer,2022-10-10,0.0.2,2026-05-27,,,,,,,,2026-12-04
-napari-intensity-plotter,2024-10-20,0.1.6,2024-11-15,,,,,,,,2026-12-04
-napari-IP-workflow,2022-05-17,0.0.3,2022-05-18,napari-ip-workflow,0.0.3,2022-07-06,0,,jaimergp jayunruh,,2026-12-04
-napari-isbem,2026-06-09,0.2.2,2026-06-11,,,,,,,,2026-12-04
-napari-ISM,2022-05-26,1.0.7,2023-08-30,napari-ism,1.0.7,2022-06-16,0,,jaimergp,,2026-12-04
-napari-isolate-cell,2025-08-06,0.1.2,2025-08-15,,,,,,,,2026-12-04
-napari-iss-tdflim-reader,2026-04-26,0.2.0,2026-04-27,,,,,,,,2026-12-04
-napari-itk-io,2021-04-28,0.4.1,2024-11-13,napari-itk-io,0.4.1,2022-04-01,0,,jaimergp thewtex,,2026-12-04
-napari-J,2022-01-07,0.3,2023-03-03,napari-j,0.3,2022-02-11,0,,jaimergp,,2026-12-04
-napari-k2-WaveBreaker,2024-12-02,0.2.5,2024-12-03,,,,,,,,2026-12-04
-napari-kics,2022-05-02,0.0.3rc6,2022-05-22,napari-kics,0.0.3rc6,2022-07-06,0,,a-ludi jaimergp,,2026-12-04
-napari-kld,2024-07-31,1.1.0,2024-08-05,,,,,,,,2026-12-04
-napari-kldeconv,2025-08-04,0.1.0,2025-08-04,,,,,,,,2026-12-04
-napari-label-assistant,2026-11-19,7.0.5,2026-11-22,,,,,,,,2026-12-04
-napari-label-interpolator,2022-09-08,0.1.1,2024-01-24,napari-label-interpolator,0.1.0,2023-03-27,1,2024-01-24,brisvag jaimergp,,2026-12-04
-napari-label-manager,2025-07-10,0.1.4,2025-07-26,,,,,,,,2026-12-04
-napari-labelimg4classification,2021-12-02,0.1.1,2021-12-03,napari-labelimg4classification,0.1.1,2022-02-02,0,,hiroalchem jaimergp,,2026-12-04
-napari-labeling,2022-05-09,0.1.2,2022-05-10,napari-labeling,0.1.2,2022-07-07,0,,jaimergp tomburke-rse,,2026-12-04
-napari-labelling-assistant,2022-01-19,0.0.5,2022-01-24,napari-labelling-assistant,0.0.5,2022-01-28,0,,jaimergp pranjaldhole,,2026-12-04
-napari-labelprop,2023-06-19,1.0.0,2023-06-21,napari-labelprop,1.0.0,2023-11-18,0,,jaimergp nathandecaux,,2026-12-04
-napari-labels,2025-03-26,0.0.4,2025-03-28,,,,,,,,2026-12-04
-napari-labels-overlap,2021-11-30,0.0.3,2022-06-22,napari-labels-overlap,0.0.3,2022-02-11,0,,jaimergp,,2026-12-04
-napari-laber-manager,2025-07-07,0.0.8,2025-07-08,,,,,,,,2026-12-04
-napari-large-image-importer,2023-02-21,0.0.3,2025-12-12,napari-large-image-importer,0.0.3,2023-02-21,0,,hiroalchem,,2026-12-04
-napari-lattice,2022-07-19,2.2.3,2026-10-20,,,,,,,,2026-12-04
-napari-layer-details-display,2021-11-13,0.1.5,2023-02-15,napari-layer-details-display,0.1.5,2022-02-04,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-layer-divider,2025-07-29,0.0.3,2025-07-30,,,,,,,,2026-12-04
-napari-layer-statistics,2026-03-26,1.0.2,2026-09-02,,,,,,,,2026-12-04
-napari-layer-table,2022-04-20,0.0.13,2024-06-12,napari-layer-table,0.0.10,2022-07-07,2,2024-02-06,cudmore jaimergp,,2026-12-04
-napari-lazy-openslide,2020-07-14,0.3.0,2022-05-19,napari-lazy-openslide,0.3.0,2022-02-17,0,,jaimergp manzt,,2026-12-04
-napari-lazystack,2026-10-22,0.1.1,2026-10-22,,,,,,,,2026-12-04
-napari-LF,2022-07-21,0.1.7,2024-11-13,napari-lf,0.1.6,2023-11-18,1,2024-11-13,gschlafly jaimergp,,2026-12-04
-napari-listener,2023-03-21,0.1.0b1.post1,2023-03-21,,,,,,,,2026-12-04
-napari-live-flim,2022-11-09,0.1.1,2023-03-14,,,,,,,,2026-12-04
-napari-live-recording,2021-10-05,0.3.8,2024-03-16,napari-live-recording,0.3.6,2022-02-02,2,2024-03-16,jacopoabramo jaimergp,,2026-12-04
-napari-locan,2023-10-29,0.7.0,2025-03-17,napari-locan,0.6.0,2023-11-10,1,2025-03-17,sdoose,,2026-12-04
-napari-locpix,2023-01-16,0.0.8,2026-11-09,napari-locpix,0.0.3,2023-03-30,5,2024-02-07,jaimergp oubino,,2026-12-04
-napari-locpix2,2026-11-06,0.0.8,2026-11-06,,,,,,,,2026-12-04
-napari-lumic-cci,2026-11-19,0.1.0,2026-11-23,,,,,,,,2026-12-04
-napari-macrokit,2023-01-27,0.0.1,2023-01-27,napari-macrokit,0.0.1,2023-03-30,0,,hanjinliu jaimergp,,2026-12-04
-napari-macrophage,2026-06-05,0.1.0,2026-09-29,,,,,,,,2026-12-04
-napari-mAIcrobe,2025-08-01,1.3.0,2026-10-30,,,,,,,,2026-12-04
-napari-manual-labels-editor,2026-02-22,0.1.4,2026-02-28,,,,,,,,2026-12-04
-napari-manual-registration,2024-08-13,1.0.1,2026-05-17,,,,,,,,2026-12-04
-napari-manual-transforms,2022-04-28,0.0.3,2022-04-29,napari-manual-transforms,0.0.3,2022-07-11,0,,jaimergp tlambert03,,2026-12-04
-napari-mask-curator,2026-02-21,0.1.1,2026-02-21,,,,,,,,2026-12-04
-napari-mask-density,2025-04-11,0.1,2025-04-11,,,,,,,,2026-12-04
-napari-maskel,2026-08-19,1.3.1,2026-10-08,,,,,,,,2026-12-04
-napari-maskel-ibex-preprocessing,2026-10-19,0.2.1,2026-10-23,,,,,,,,2026-12-04
-napari-mass,2025-06-30,0.6.7,2025-06-30,,,,,,,,2026-12-04
-napari-mat-file-reader,2022-11-01,0.0.2,2022-11-01,napari-mat-file-reader,0.0.2,2023-04-11,0,,jaimergp rjlopez2,,2026-12-04
-napari-mat-images,2020-03-29,0.1.3,2021-06-30,napari-mat-images,0.1.3,2022-02-04,0,,hectormz jaimergp,,2026-12-04
-napari-math,2022-01-18,0.0.1b0,2022-03-29,napari-math,0.0.1b0,2022-01-28,0,,jaimergp,,2026-12-04
-napari-matplotlib,2022-05-02,3.0.2,2025-10-30,napari-matplotlib,3.0.2,2022-06-08,0,,dstansby jaimergp,,2026-12-04
-napari-mclabel,2023-07-09,1.0.1.dev0,2023-07-09,napari-mclabel,1.0.1.dev0,2023-08-02,0,,jaimergp jonasutz,,2026-12-04
-napari-mcp,2025-09-15,0.1.0,2026-03-25,,,,,,,,2026-12-04
-napari-medical-image-formats,2021-04-24,0.3.8,2022-01-11,napari-medical-image-formats,0.3.8,2022-02-13,0,,jaimergp,,2026-12-04
-napari-melt-pool-tracker,2023-11-02,0.1.3,2025-02-20,napari-melt-pool-tracker,0.1.1,2023-11-18,2,2024-05-28,faymanns jaimergp,,2026-12-04
-napari-memmap-tiff,2025-06-10,1.1.0,2025-06-11,,,,,,,,2026-12-04
-napari-merge-stardist-masks,2022-08-31,0.1.1,2023-08-08,napari-merge-stardist-masks,0.1.1,2023-12-04,0,,jaimergp,,2026-12-04
-napari-meshio,2023-03-07,0.0.2,2025-11-13,napari-meshio,0.0.2,2023-03-30,0,,GenevieveBuckley jaimergp,,2026-12-04
-napari-meta-tiff,2026-10-15,0.2.1,2026-11-27,,,,,,,,2026-12-04
-napari-metadata,2026-01-20,0.5.0,2026-10-21,napari-metadata,0.5.0,2026-02-04,0,,carlosmariorr TimMonko,conda-forge/napari,2026-12-04
-napari-metroid,2022-03-24,0.0.5,2022-07-20,napari-metroid,0.0.5,2022-08-19,0,,jaimergp zoccoler,,2026-12-04
-napari-micromanager,2021-08-15,0.3.1.post1,2026-05-18,napari-micromanager,0.0.3,2022-02-14,6,2024-03-06,jaimergp tlambert03,,2026-12-04
-napari-micromorph,2025-11-19,0.2.2,2026-07-27,,,,,,,,2026-12-04
-napari-microplate,2026-07-17,0.2.0,2026-08-31,,,,,,,,2026-12-04
-napari-microscope,2021-01-22,0.0.3,2021-11-23,napari-microscope,0.0.3,2022-02-23,0,,jaimergp,,2026-12-04
-napari-microscopy-metrics,2026-07-15,1.0.0,2026-07-16,,,,,,,,2026-12-04
-napari-microtubule-analyzer,2023-10-03,0.0.1a7,2023-10-24,napari-microtubule-analyzer,0.0.1a7,2023-11-18,0,,jaimergp,,2026-12-04
-napari-mlarray,2026-01-30,1.1.0,2026-11-06,,,,,,,,2026-12-04
-napari-mm3,2022-06-02,0.0.16,2024-05-06,,,,,,,,2026-12-04
-napari-molecular-cartography-viewer,2026-02-21,0.1.1,2026-02-24,,,,,,,,2026-12-04
-napari-molecule-reader,2021-12-21,0.1.4,2025-05-12,napari-molecule-reader,0.1.2,2022-01-31,2,2025-05-05,brisvag jaimergp,,2026-12-04
-napari-molseeq,2024-07-25,1.0.8,2025-07-06,,,,,,,,2026-12-04
-napari-moltrack,2024-05-30,0.1.9,2025-07-15,,,,,,,,2026-12-04
-napari-morans-i,2026-05-09,1.0,2026-05-09,,,,,,,,2026-12-04
-napari-morphodynamics,2023-11-08,0.1.2,2024-01-22,napari-morphodynamics,0.1.1,2023-12-09,1,2024-01-22,jaimergp,,2026-12-04
-napari-mouse-controls,2021-10-30,0.1.3,2022-01-01,napari-mouse-controls,0.1.3,2022-02-04,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-mouse-tumour-annotation,2026-03-17,0.1.0,2026-03-17,,,,,,,,2026-12-04
-napari-mrcfile-handler,2021-08-30,0.0.6,2021-09-01,napari-mrcfile-handler,0.0.6,2022-02-11,0,,jaimergp,,2026-12-04
-napari-mrcfile-reader,2020-10-17,0.2.0,2023-06-08,napari-mrcfile-reader,0.2.0,2022-01-31,0,,alisterburt jaimergp,,2026-12-04
-napari-multi-channel-surface,2025-11-12,0.0.3,2025-11-12,,,,,,,,2026-12-04
-napari-multitask,2021-12-06,0.0.2,2021-12-13,napari-multitask,0.0.2,2022-02-24,0,,hanjinliu jaimergp,,2026-12-04
-napari-musa,2025-11-10,1.0.0,2025-11-10,,,,,,,,2026-12-04
-napari-myelin-quantifier,2026-02-06,1.3.1,2026-05-12,,,,,,,,2026-12-04
-napari-mzarr,2023-06-02,0.0.3,2023-09-26,napari-mzarr,0.0.3,2023-10-23,0,,jaimergp,,2026-12-04
-napari-n2v,2022-10-24,0.1.1,2023-08-29,napari-n2v,0.1.1,2022-12-30,0,,jaimergp jdeschamps tomburke-rse,,2026-12-04
-napari-n5,2026-06-26,0.1.1,2026-06-26,,,,,,,,2026-12-04
-napari-nanopyx,2023-05-10,0.2.10,2026-03-03,,,,,,,,2026-12-04
-napari-napari,2023-04-23,0.0.1,2023-04-23,napari-napari,0.0.1,2023-08-01,0,,jaimergp,,2026-12-04
-napari-nasa-samples,2022-07-12,0.0.5,2022-07-16,napari-nasa-samples,0.0.5,2022-08-18,0,,jaimergp,,2026-12-04
-napari-nD-annotator,2022-06-01,0.3.5,2026-10-09,napari-nd-annotator,0.3.5,2022-07-11,0,,bauerdavid jaimergp,,2026-12-04
-napari-nd-cropper,2022-01-12,0.1.3,2022-01-12,napari-nd-cropper,0.1.3,2022-03-06,0,,jaimergp,,2026-12-04
-napari-nd2,2026-11-13,0.1.1,2026-11-13,,,,,,,,2026-12-04
-napari-nd2-folder-viewer,2022-08-02,0.0.13,2023-02-01,napari-nd2-folder-viewer,0.0.13,2022-08-18,0,,jaimergp,,2026-12-04
-napari-nd2-loader,2026-11-26,0.1.0,2026-11-26,,,,,,,,2026-12-04
-napari-nd2-spectral-ome-zarr,2026-03-22,1.5.1,2026-04-24,,,,,,,,2026-12-04
-napari-ndev,2023-01-31,0.11.8,2025-08-04,napari-ndev,0.5.0,2023-03-30,41,2024-01-11,jaimergp TimMonko,,2026-12-04
-napari-ndtiffs,2020-05-06,0.2.1,2023-03-29,napari-ndtiffs,0.1.2,2022-01-27,1,2023-03-29,jaimergp tlambert03,,2026-12-04
-napari-nibabel,2023-02-10,0.1.0,2023-02-10,napari-nibabel,0.1.0,2023-04-11,0,,jaimergp,,2026-12-04
-napari-nifti,2023-04-18,1.0.0,2026-11-06,napari-nifti,0.0.12,2023-04-19,8,2024-08-12,jaimergp Karol-G,,2026-12-04
-napari-nifti-viewer,2025-06-28,0.1.2,2025-06-28,,,,,,,,2026-12-04
-napari-nikon-nd2,2021-02-03,0.2.1,2026-11-09,napari-nikon-nd2,0.1.3,2022-02-07,2,2026-08-27,cwood1967 jaimergp,,2026-12-04
-napari-nlm,2022-07-25,0.0.4,2022-07-26,napari-nlm,0.0.4,2023-07-13,0,,jaimergp maweigert,,2026-12-04
-napari-nninteractive,2025-03-11,2.5.4,2026-09-21,,,,,,,,2026-12-04
-napari-noise2vst,2025-08-03,0.1.1,2025-08-04,,,,,,,,2026-12-04
-napari-nord,2026-10-26,0.1.0,2026-10-26,,,,,,,,2026-12-04
-napari-npifile,2026-03-14,0.2.0,2026-03-17,,,,,,,,2026-12-04
-napari-nucleaizer,2021-09-08,0.2.5,2023-09-01,,,,,,,,2026-12-04
-napari-nucleation-analyzer,2026-08-20,1.0.1,2026-08-20,,,,,,,,2026-12-04
-napari-nuclephaser,2025-04-02,0.5.0,2026-09-20,,,,,,,,2026-12-04
-napari-nyxus,2023-05-05,0.2.1,2024-12-30,napari-nyxus,0.2.0,2024-11-20,1,2024-12-30,jaimergp,,2026-12-04
-napari-obj,2023-04-05,1.0.0,2023-04-05,napari-obj,1.0.0,2023-04-12,0,,jaimergp leoguignard,,2026-12-04
-napari-omaas,2022-08-09,1.0.4,2025-03-06,napari-omaas,0.1.3,2022-08-18,5,2025-01-29,jaimergp rjlopez2,,2026-12-04
-napari-ome-arrow,2025-11-15,0.0.6,2026-06-21,,,,,,,,2026-12-04
-napari-ome-zarr,2021-06-14,0.11.0,2026-10-07,napari-ome-zarr,0.11.0,2022-02-02,0,,jaimergp jburel jo-mueller joshmoore will-moore,,2026-12-04
-napari-ome-zarr-navigator,2024-07-19,0.5.0,2026-11-16,,,,,,,,2026-12-04
-napari-omero,2020-06-24,0.6.0,2025-12-02,napari-omero,0.6.0,2022-04-01,0,,jaimergp jo-mueller psobolewskiPhD tlambert03,,2026-12-04
-napari-omero-downloader-cci,2025-09-04,0.4.6,2025-11-26,,,,,,,,2026-12-04
-napari-open-ctc,2024-06-03,0.1.2,2024-06-03,,,,,,,,2026-12-04
-napari-openfibsem,2023-09-22,0.1.5,2024-02-01,,,,,,,,2026-12-04
-napari-openreadout,2026-10-03,0.4.0,2026-10-18,,,,,,,,2026-12-04
-napari-opt-handler,2024-07-03,0.0.3,2024-07-03,,,,,,,,2026-12-04
-napari-organoid-counter,2022-04-13,0.2.14,2026-08-21,napari-organoid-counter,0.2.14,2023-10-29,0,,christinab12 francesco-campi jaimergp,,2026-12-04
-napari-orientation,2025-10-10,0.1.6,2026-03-12,,,,,,,,2026-12-04
-napari-ortho,2026-02-18,0.0.1,2026-02-18,,,,,,,,2026-12-04
-napari-orthogonal-views,2025-10-15,0.5.0,2026-09-11,,,,,,,,2026-12-04
-napari-owncloud,2022-11-16,0.1.2,2022-11-19,napari-owncloud,0.1.2,2023-04-21,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-padbound,2026-03-15,0.3.0,2026-04-06,,,,,,,,2026-12-04
-napari-parallel,2023-09-20,0.0.2,2023-09-24,napari-parallel,0.0.2,2023-10-29,0,,jaimergp,,2026-12-04
-napari-patchcreator,2022-08-23,0.1.4,2022-08-24,napari-patchcreator,0.1.4,2023-04-13,0,,jaimergp,,2026-12-04
-napari-pdf-reader,2021-11-05,0.0.1a3,2021-11-05,napari-pdf-reader,0.0.1a3,2022-02-17,0,,jaimergp krentzd,,2026-12-04
-napari-pdr,2026-06-26,0.1.1,2026-06-26,,,,,,,,2026-12-04
-napari-pdr-reader,2022-07-14,0.0.1,2022-07-14,napari-pdr-reader,0.0.1,2022-08-19,0,,jaimergp,,2026-12-04
-napari-persistent-homology,2026-06-01,0.1.5,2026-06-01,,,,,,,,2026-12-04
-napari-phasors,2024-11-22,0.9.0,2026-11-08,napari-phasors,0.9.0,2026-07-16,0,,bruno-pannunzio,,2026-12-04
-napari-PHILOW,2022-05-02,0.2.0,2024-05-20,napari-philow,0.2.0,2022-08-18,0,,hiroalchem jaimergp,,2026-12-04
-napari-PICASSO,2022-06-01,0.3.0,2022-06-29,napari-picasso,0.3.0,2022-07-07,0,,jaimergp krpandit,,2026-12-04
-napari-piscis,2025-11-28,0.1.22,2026-01-20,,,,,,,,2026-12-04
-napari-pitcount-cfim,2025-04-24,1.0.0,2025-06-04,,,,,,,,2026-12-04
-napari-pixel-correction,2022-09-19,0.1.4,2022-09-21,,,,,,,,2026-12-04
-napari-PixSeq,2024-02-29,1.0.3,2024-05-21,,,,,,,,2026-12-04
-napari-plot,2022-01-09,0.5.0,2026-12-04,napari-plot,0.1.5,2022-02-04,6,2025-10-27,jaimergp lukasz-migas,,2026-12-04
-napari-plot-profile,2021-08-20,0.2.2,2022-10-05,napari-plot-profile,0.2.2,2022-02-05,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-plugin-search,2021-08-21,0.1.4,2023-01-04,napari-plugin-search,0.1.3,2022-02-04,1,2023-01-04,haesleinhuepf jaimergp,,2026-12-04
-napari-plugin-test-ferrinm,2025-12-23,0.6.0,2025-12-23,,,,,,,,2026-12-04
-napari-point-proofread,2026-11-04,0.4.1,2026-11-24,,,,,,,,2026-12-04
-napari-points2regions,2024-01-26,0.0.2,2024-01-26,,,,,,,,2026-12-04
-napari-pointslayer-projection,2023-02-14,0.0.2,2023-02-14,napari-pointslayer-projection,0.0.2,2023-04-12,0,,gatoniel jaimergp,,2026-12-04
-napari-potential-field-navigation,2024-02-02,0.1.1,2024-02-02,,,,,,,,2026-12-04
-napari-power-spectrum,2022-04-08,0.0.6,2022-04-22,napari-power-spectrum,0.0.6,2022-06-16,0,,GiorgiaTortora jaimergp,,2026-12-04
-napari-power-widgets,2022-11-11,0.0.1,2022-11-11,napari-power-widgets,0.0.1,2022-11-27,0,,hanjinliu jaimergp,,2026-12-04
-napari-pram,2022-04-29,0.1.3,2022-05-03,napari-pram,0.1.3,2022-07-06,0,,jaimergp,,2026-12-04
-napari-prism,2024-11-14,0.1.7,2025-08-29,,,,,,,,2026-12-04
-napari-process-points-and-surfaces,2022-02-05,0.5.0,2023-04-09,napari-process-points-and-surfaces,0.5.0,2023-04-13,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-profilometry,2026-10-13,0.1.1,2026-10-13,,,,,,,,2026-12-04
-napari-proofread-brainbow,2022-08-30,0.3.3,2026-11-04,napari-proofread-brainbow,0.3.0,2023-04-11,2,2025-06-23,jaimergp,,2026-12-04
-napari-properties-plotter,2021-05-26,0.2.2,2021-12-01,napari-properties-plotter,0.2.2,2022-01-28,0,,brisvag jaimergp,,2026-12-04
-napari-properties-viewer,2021-04-28,0.0.2,2021-06-30,napari-properties-viewer,0.0.2,2022-02-10,0,,jaimergp,,2026-12-04
-napari-psf-analysis,2022-03-30,1.2.0,2026-04-27,napari-psf-analysis,0.1.2,2022-07-07,15,2022-07-26,jaimergp tibuch,,2026-12-04
-napari-psf-simulator,2022-04-14,0.3.1,2023-10-31,napari-psf-simulator,0.3.1,2022-07-07,0,,andreabassi78 jaimergp,,2026-12-04
-napari-psfgenerator,2025-02-05,0.4.1,2025-10-23,,,,,,,,2026-12-04
-napari-pssr,2022-11-18,0.1,2022-11-18,napari-pssr,0.1,2023-04-18,0,,jaimergp pattonw,,2026-12-04
-napari-pyav,2024-10-05,0.2.0,2026-12-02,,,,,,,,2026-12-04
-napari-pyclesperanto-assistant,2020-12-19,0.25.0,2024-10-22,napari-pyclesperanto-assistant,0.22.1,2022-04-01,3,2024-10-18,haesleinhuepf jaimergp,,2026-12-04
-napari-pymeshlab,2022-01-14,0.0.6,2024-07-31,napari-pymeshlab,0.0.6,2025-07-15,0,,goanpeca zacsimile,,2026-12-04
-napari-pystackreg,2022-07-07,0.1.4,2023-01-15,napari-pystackreg,0.1.4,2022-07-18,0,,glichtner jaimergp,,2026-12-04
-napari-pyvertexmodel,2026-04-09,0.0.1a0,2026-04-09,,,,,,,,2026-12-04
-napari-qrcode,2023-02-21,0.0.1,2023-02-21,napari-qrcode,0.0.1,2023-03-30,0,,jaimergp kephale,,2026-12-04
-napari-qrcode-barcode-scanner,2026-11-22,0.1.2,2026-11-27,,,,,,,,2026-12-04
-napari-quantem,2026-08-10,0.1.0,2026-08-10,,,,,,,,2026-12-04
-napari-quoll,2022-08-26,0.0.1,2022-08-26,,,,,,,,2026-12-04
-napari-racc,2026-05-29,0.5.0,2026-11-04,,,,,,,,2026-12-04
-napari-reco-plugin,2026-04-03,0.2.0,2026-11-26,,,,,,,,2026-12-04
-napari-relax,2026-09-24,0.1.0,2026-09-24,,,,,,,,2026-12-04
-napari-rembg,2023-09-28,0.0.7,2024-02-17,napari-rembg,0.0.7,2023-11-18,0,,jaimergp MalloryWittwer,,2026-12-04
-napari-result-stack,2023-01-27,0.0.1,2023-01-27,napari-result-stack,0.0.1,2023-04-04,0,,hanjinliu jaimergp,,2026-12-04
-napari-resview,2026-02-26,0.1.6,2026-09-08,,,,,,,,2026-12-04
-napari-rioxarray,2022-09-01,0.0.1,2022-09-01,napari-rioxarray,0.0.1,2023-04-12,0,,AndrewAnnex jaimergp,,2026-12-04
-napari-roi,2021-11-19,0.1.8,2023-02-17,napari-roi,0.1.8,2022-01-31,0,,jaimergp jwindhager,,2026-12-04
-napari-roi-manager,2024-02-25,0.0.6,2025-08-03,,,,,,,,2026-12-04
-napari-roi-registration,2022-05-04,0.1.4,2023-12-13,napari-roi-registration,0.1.3,2022-06-16,1,2023-12-13,GiorgiaTortora jaimergp,,2026-12-04
-napari-rosettasciio,2026-01-19,0.1.1,2026-01-20,,,,,,,,2026-12-04
-napari-roxas-ai,2025-05-17,0.2.1,2026-10-12,,,,,,,,2026-12-04
-napari-sairyscan,2022-06-03,0.0.2,2022-06-07,,,,,,,,2026-12-04
-napari-sam,2023-04-06,0.4.13,2023-08-02,napari-sam,0.4.13,2023-05-05,0,,jaimergp Karol-G,,2026-12-04
-napari-sam2long,2025-04-14,1.0.3,2025-04-22,,,,,,,,2026-12-04
-napari-sam3-assistant,2026-04-18,5.5.0,2026-11-13,,,,,,,,2026-12-04
-napari-SAM4IS,2023-04-28,1.2.0,2026-08-19,napari-sam4is,1.2.0,2023-05-05,0,,hiroalchem jaimergp,,2026-12-04
-napari-samv2,2024-10-08,0.1.3,2025-09-25,,,,,,,,2026-12-04
-napari-save-transformed,2024-07-02,0.0.3,2026-02-10,,,,,,,,2026-12-04
-napari-saveas-dtype,2026-04-14,0.0.1,2026-04-14,,,,,,,,2026-12-04
-napari-sc3D-viewer,2022-06-21,2.0.0,2025-10-22,napari-sc3d-viewer,1.0.0,2022-08-18,3,2023-07-24,jaimergp leoguignard,,2026-12-04
-napari-script-editor,2021-11-06,0.2.10,2023-07-08,napari-script-editor,0.2.10,2022-02-14,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-sdeconv,2021-09-02,1.0.1,2022-07-06,napari-sdeconv,0.1.0,2022-02-13,1,2022-07-06,jaimergp,,2026-12-04
-napari-sediment,2024-09-23,0.5.3,2026-04-27,,,,,,,,2026-12-04
-napari-seedseg,2023-05-09,0.0.2,2023-05-09,napari-seedseg,0.0.2,2023-08-03,0,,jaimergp,,2026-12-04
-napari-segmencolo,2026-07-27,0.1.4,2026-07-29,,,,,,,,2026-12-04
-napari-segment,2022-10-05,0.3.12,2023-09-01,napari-segment,0.3.12,2023-04-23,0,,jaimergp,,2026-12-04
-napari-segment-anything,2023-04-05,0.1.4,2023-04-19,napari-segment-anything,0.1.4,2023-05-05,0,,jaimergp,,2026-12-04
-napari-segment-anything-2,2024-07-30,0.0.1,2024-07-30,,,,,,,,2026-12-04
-napari-segment-blobs-and-things-with-membranes,2021-09-25,0.3.12,2024-10-25,napari-segment-blobs-and-things-with-membranes,0.3.11,2022-02-05,1,2024-10-25,haesleinhuepf jaimergp,,2026-12-04
-napari-segment-everything,2024-04-01,0.1.7,2025-11-08,,,,,,,,2026-12-04
-napari-segmentation-overlap-filter,2024-06-24,0.0.1,2024-06-24,,,,,,,,2026-12-04
-napari-segmentation-toolbox,2025-12-12,0.0.7,2026-03-06,,,,,,,,2026-12-04
-napari-segselect,2025-01-31,0.1.3,2025-02-06,,,,,,,,2026-12-04
-napari-serialcellpose,2022-07-28,0.5.1,2026-04-01,napari-serialcellpose,0.2.2,2023-12-04,4,2025-07-22,jaimergp,,2026-12-04
-napari-serverkit,2025-01-07,0.1.2,2025-12-08,,,,,,,,2026-12-04
-napari-shape-odyssey,2023-08-31,0.1.1,2024-01-02,,,,,,,,2026-12-04
-napari-sif-reader,2022-11-03,0.0.2,2023-10-31,napari-sif-reader,0.0.2,2023-04-11,0,,jaimergp rjlopez2,,2026-12-04
-napari-sift-registration,2022-07-27,0.1.2,2022-07-27,napari-sift-registration,0.1.2,2022-08-18,0,,jaimergp,,2026-12-04
-napari-sigma,2026-09-01,0.0.6,2026-09-11,,,,,,,,2026-12-04
-napari-signal-classifier,2025-11-26,0.0.1,2025-11-26,,,,,,,,2026-12-04
-napari-signal-selector,2023-10-17,0.1.2,2025-11-25,napari-signal-selector,0.0.3,2023-10-29,6,2024-10-10,jaimergp zoccoler,,2026-12-04
-napari-sim-processor,2022-05-04,0.1.1,2023-11-01,napari-sim-processor,0.1.1,2022-07-07,0,,andreabassi78 jaimergp,,2026-12-04
-napari-simple-orthoviewer,2024-10-08,0.0.5,2024-10-28,,,,,,,,2026-12-04
-napari-simple-tracker,2026-04-08,1.1.8,2026-04-08,,,,,,,,2026-12-04
-napari-simpleannotate,2023-10-29,0.1.6,2026-06-18,napari-simpleannotate,0.1.5,2023-11-18,1,2026-06-18,hiroalchem jaimergp,,2026-12-04
-napari-simpleitk-image-processing,2021-11-28,0.4.9,2024-10-10,napari-simpleitk-image-processing,0.4.9,2022-02-05,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-sketchpose,2023-11-07,0.1.8,2023-12-08,,,,,,,,2026-12-04
-napari-skimage,2024-05-29,0.7.3,2026-11-03,napari-skimage,0.7.3,2024-09-19,0,,guiwitz,,2026-12-04
-napari-skimage-regionprops,2021-06-07,0.10.1,2023-05-19,napari-skimage-regionprops,0.10.1,2022-02-02,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-skopkit,2026-11-10,0.1.0.dev0,2026-11-10,,,,,,,,2026-12-04
-napari-solarized,2023-01-23,0.1.1,2023-01-23,napari-solarized,0.1.1,2023-03-30,0,,aganders3 jaimergp,,2026-12-04
-napari-spacetx-explorer,2021-09-28,0.1.8,2021-12-10,napari-spacetx-explorer,0.1.8,2022-02-10,0,,jaimergp sebgoti,,2026-12-04
-napari-spam,2026-05-08,0.0.13,2026-10-05,,,,,,,,2026-12-04
-napari-spatial-correlation-plotter,2024-08-13,1.0.1,2026-05-17,,,,,,,,2026-12-04
-napari-spatial-omics,2021-12-10,0.0.8,2021-12-12,napari-spatial-omics,0.0.8,2022-02-13,0,,jaimergp,,2026-12-04
-napari-spatialdata,2022-07-06,0.7.4,2026-11-17,napari-spatialdata,0.7.1,2022-08-18,3,2026-07-02,giovp jaimergp LucaMarconato melonora,,2026-12-04
-napari-splinebox,2024-10-01,0.0.5a0,2026-05-27,,,,,,,,2026-12-04
-napari-splinedist,2022-10-18,0.3.1,2022-10-31,napari-splinedist,0.3.1,2023-11-18,0,,DerThorsten jaimergp,,2026-12-04
-napari-splineit,2022-07-05,0.3.0,2022-10-24,napari-splineit,0.3.0,2022-07-11,0,,DerThorsten jaimergp,,2026-12-04
-napari-spofi,2024-02-07,0.0.4,2026-05-15,,,,,,,,2026-12-04
-napari-spotiflow,2024-02-02,0.4.5,2026-05-19,,,,,,,,2026-12-04
-napari-spreadsheet,2022-08-28,0.0.4,2023-04-16,napari-spreadsheet,0.0.4,2023-12-08,0,,hanjinliu jaimergp,,2026-12-04
-napari-sprout,2026-11-10,1.1.0,2026-11-10,,,,,,,,2026-12-04
-napari-stable-diffusion,2022-10-27,0.1.1,2023-07-03,napari-stable-diffusion,0.1.1,2023-04-17,0,,jaimergp kephale,,2026-12-04
-napari-steinpose,2022-11-17,0.1.0,2022-11-17,napari-steinpose,0.1.0,2023-12-09,0,,jaimergp,,2026-12-04
-napari-stitcher,2024-10-18,0.2.1,2026-11-28,,,,,,,,2026-12-04
-napari-stl-exporter,2021-10-06,0.1.5,2023-07-04,napari-stl-exporter,0.1.5,2022-02-02,0,,jaimergp jo-mueller,,2026-12-04
-napari-storm,2026-08-25,3.3.0,2026-11-19,,,,,,,,2026-12-04
-napari-stracking,2021-08-11,0.1.10,2024-06-05,napari-stracking,0.1.9,2022-08-18,1,2024-06-05,jaimergp,,2026-12-04
-napari-stream,2025-12-02,0.1.2,2025-12-19,,,,,,,,2026-12-04
-napari-stress,2022-06-02,0.4.2,2025-06-13,napari-stress,0.3.2,2023-12-08,8,2024-02-04,jaimergp jo-mueller,,2026-12-04
-napari-subboxer,2021-11-22,0.0.1,2021-11-22,napari-subboxer,0.0.1,2022-02-02,0,,alisterburt jaimergp,,2026-12-04
-napari-superres,2023-06-29,0.1.1,2023-08-08,napari-superres,0.1.1,2023-12-09,0,,jaimergp RoccoDAnt,,2026-12-04
-napari-svetlana,2022-11-22,1.6.1,2025-04-07,,,,,,,,2026-12-04
-napari-svg,2020-04-13,0.2.1,2025-01-14,napari-svg,0.2.1,2020-05-10,0,,jni sofroniewn,conda-forge/napari,2026-12-04
-napari-swc-editor,2024-12-03,0.0.5,2025-01-05,,,,,,,,2026-12-04
-napari-swc-reader,2024-11-14,0.1.3,2024-11-14,,,,,,,,2026-12-04
-napari-synaptogram,2025-11-06,0.0.4,2026-06-10,,,,,,,,2026-12-04
-napari-tabu,2021-10-14,0.1.5,2022-01-01,napari-tabu,0.1.5,2022-02-02,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-tapenade-processing,2024-08-13,1.0.2,2026-05-17,,,,,,,,2026-12-04
-napari-tardis-em,2024-07-22,0.3.25,2026-08-02,,,,,,,,2026-12-04
-napari-text-layer,2021-10-30,0.1.2,2021-12-13,napari-text-layer,0.1.2,2022-01-29,0,,hanjinliu jaimergp,,2026-12-04
-napari-tiff,2024-02-14,0.1.6,2026-07-14,napari-tiff,0.1.6,2025-05-28,0,,DragaDoncila jni psobolewskiPhD,conda-forge/napari,2026-12-04
-napari-tiledb-bioimg,2023-05-12,0.0.1,2023-05-12,napari-tiledb-bioimg,0.0.1,2023-12-08,0,,jaimergp ktsitsi Shelnutt2,,2026-12-04
-napari-tiler,2021-12-13,0.1.0,2026-01-05,napari-tiler,0.0.9,2022-02-17,1,2026-01-05,jaimergp tdmorello,,2026-12-04
-napari-time-series-plotter,2021-12-01,0.0.6,2023-07-25,napari-time-series-plotter,0.0.6,2022-02-01,0,,Chris-N-K jaimergp,,2026-12-04
-napari-time-slicer,2021-11-12,0.5.0,2023-11-12,napari-time-slicer,0.5.0,2022-02-02,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-timelapse-processor,2024-07-15,0.1.1,2025-06-16,,,,,,,,2026-12-04
-napari-timeseries-opener-plugin,2022-02-28,0.1.8,2022-10-04,napari-timeseries-opener-plugin,0.1.8,2022-07-05,0,,jaimergp,,2026-12-04
-napari-timestamper,2023-09-01,0.7.0,2026-11-09,napari-timestamper,0.6.0,2025-04-28,1,2026-11-09,bgraedel,,2026-12-04
-napari-tissuumaps,2021-09-02,1.1.2,2022-08-05,napari-tissuumaps,0.2.0,2022-02-10,1,2022-08-05,jaimergp npielawski,,2026-12-04
-napari-tmidas,2025-03-05,0.6.3,2026-11-26,,,,,,,,2026-12-04
-napari-tomocube-data-viewer,2023-03-06,2024.10.0,2024-10-15,napari-tomocube-data-viewer,2024.10.0,2023-04-19,0,,ehgus jaimergp,,2026-12-04
-napari-tomotwin,2023-03-24,0.4.1,2024-10-02,napari-tomotwin,0.2.5,2023-04-05,4,2023-12-14,jaimergp thorstenwagner,,2026-12-04
-napari-TopoStats,2026-02-25,0.0.3,2026-02-26,,,,,,,,2026-12-04
-napari-toska,2024-07-08,0.2.2,2025-06-11,,,,,,,,2026-12-04
-napari-tracing,2023-04-23,1.0.2,2024-02-13,,,,,,,,2026-12-04
-napari-track-edit,2026-09-26,1.1.0,2026-10-08,,,,,,,,2026-12-04
-napari-trackastra,2024-05-30,0.2.2,2026-07-13,,,,,,,,2026-12-04
-napari-trackpy,2023-11-07,0.3.0,2023-11-09,napari-trackpy,0.3.0,2023-11-08,0,,rhoitink,,2026-12-04
-napari-tracks-reader,2021-05-11,0.1.3,2021-05-26,napari-tracks-reader,0.1.3,2022-02-11,0,,jaimergp,,2026-12-04
-napari-training-assistant,2026-05-03,0.3.0,2026-05-03,,,,,,,,2026-12-04
-napari-trait2d,2022-07-09,0.1.4,2022-07-21,napari-trait2d,0.1.4,2022-08-18,0,,jacopoabramo jaimergp,,2026-12-04
-napari-tree-rings,2025-08-11,0.1.5,2025-08-26,,,,,,,,2026-12-04
-napari-turbobox,2026-10-01,0.1.2,2026-12-02,,,,,,,,2026-12-04
-napari-turing,2022-08-08,1.0.0,2026-03-06,napari-turing,0.3.2,2022-08-19,1,2026-03-06,jaimergp leoguignard,,2026-12-04
-napari-tyssue,2022-10-20,0.1.3,2026-06-07,napari-tyssue,0.1.2,2023-04-18,1,2026-06-07,jaimergp kephale,,2026-12-04
-napari-ufish,2023-09-30,0.0.1,2023-09-30,napari-ufish,0.0.1,2023-11-20,0,,jaimergp,,2026-12-04
-napari-ui-tracer,2023-03-14,0.1.2,2023-04-13,napari-ui-tracer,0.1.2,2023-03-23,0,,dalthviz,,2026-12-04
-napari-umap,2022-11-01,0.0.1,2022-11-01,,,,,,,,2026-12-04
-napari-unet,2025-10-09,1.0.0,2025-10-09,,,,,,,,2026-12-04
-napari-unet-assistant,2026-05-03,0.6.5,2026-05-21,,,,,,,,2026-12-04
-napari-unicell,2022-11-12,0.0.1.post3,2022-11-12,napari-unicell,0.0.1.post3,2023-04-24,0,,jaimergp,,2026-12-04
-napari-UniSPAC,2025-02-07,1.1.0,2026-06-18,,,,,,,,2026-12-04
-napari-update-checker,2024-12-23,0.1.0,2024-12-23,napari-update-checker,0.1.0,2024-12-29,0,,jaimergp,,2026-12-04
-napari-utrack-loader,2024-05-31,0.0.1,2024-05-31,,,,,,,,2026-12-04
-napari-validate-random-label-predictions,2022-11-23,0.0.1,2022-11-23,napari-validate-random-label-predictions,0.0.1,2023-04-17,0,,jaimergp,,2026-12-04
-napari-vascilia,2024-06-28,1.4.0,2025-09-08,,,,,,,,2026-12-04
-napari-vector-graphics,2025-01-02,0.1.0,2025-01-02,,,,,,,,2026-12-04
-napari-vectorizer,2025-02-28,0.0.5,2025-03-25,,,,,,,,2026-12-04
-napari-vedo-bridge,2023-07-03,0.3.0,2025-06-13,napari-vedo-bridge,0.0.4,2023-08-02,5,2024-07-19,jaimergp jo-mueller,,2026-12-04
-napari-vemseg,2023-03-14,0.0.9,2023-03-15,,,,,,,,2026-12-04
-napari-vesicles-segmentation,2022-07-08,0.0.1,2022-07-08,napari-vesicles-segmentation,0.0.1,2022-08-18,0,,alexisjapas jaimergp,,2026-12-04
-napari-video-cvdask,2022-02-24,0.2.1,2022-02-25,,,,,,,,2026-12-04
-napari-vipp,2026-06-25,0.16.0a12,2026-12-01,,,,,,,,2026-12-04
-napari-virtual-reader,2026-11-05,0.0.4,2026-11-23,,,,,,,,2026-12-04
-napari-vizsla,2026-09-05,0.3.0,2026-10-21,,,,,,,,2026-12-04
-napari-vodex,2023-01-04,1.0.12,2023-04-17,napari-vodex,1.0.12,2023-04-17,0,,jaimergp LemonJust,,2026-12-04
-napari-volkcell,2026-11-29,0.1.0,2026-11-29,,,,,,,,2026-12-04
-napari-volume-spin,2026-08-24,0.1.1,2026-08-24,,,,,,,,2026-12-04
-napari-voxtell,2025-12-27,0.2.0,2026-09-28,,,,,,,,2026-12-04
-napari-workflow-inspector,2021-12-04,0.2.2,2022-05-15,napari-workflow-inspector,0.2.2,2022-02-05,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-workflow-optimizer,2021-12-24,0.1.4,2022-04-15,napari-workflow-optimizer,0.1.4,2022-02-14,0,,haesleinhuepf jaimergp,,2026-12-04
-napari-workshop-browser,2023-07-05,0.0.3,2023-10-17,napari-workshop-browser,0.0.3,2023-07-17,0,,jaimergp kephale,,2026-12-04
-napari-workshop-plugin,2023-09-06,1.0.4,2023-09-18,,,,,,,,2026-12-04
-napari-worm-neuron-annotator,2026-07-30,0.4.5,2026-10-30,,,,,,,,2026-12-04
-napari-wsi,2023-02-01,1.3.0,2025-11-25,napari-wsi,1.3.0,2023-03-30,0,,jaimergp pmplewa,,2026-12-04
-napari-wsireg,2022-04-27,0.1.2,2022-08-16,,,,,,,,2026-12-04
-napari-xgboost,2024-07-05,0.1.0,2024-07-05,,,,,,,,2026-12-04
-napari-yapic-prediction,2021-04-19,0.2.0,2022-02-04,napari-yapic-prediction,0.2.0,2022-02-11,0,,jaimergp pranjaldhole,,2026-12-04
-napari-yolo5-mitosis-detector,2023-12-15,0.0.1,2023-12-15,,,,,,,,2026-12-04
-napari-yolopt,2026-02-23,0.4.4,2026-09-10,,,,,,,,2026-12-04
-napari-yolov5,2021-12-29,0.2.14,2022-10-26,napari-yolov5,0.2.13,2022-05-16,1,2022-10-26,jaimergp rdemets,,2026-12-04
-napari-zarrnii,2026-07-16,0.1.0,2026-07-16,,,,,,,,2026-12-04
-napari-zelda,2021-10-17,0.1.14,2026-11-26,napari-zelda,0.1.12,2022-02-10,2,2026-11-25,jaimergp,,2026-12-04
-napari-zenapi-streaming,2026-11-01,0.0.5,2026-11-25,,,,,,,,2026-12-04
-napari-zplane-depth-colorizer,2024-10-14,1.0.1,2025-01-29,,,,,,,,2026-12-04
-napari-zulip,2023-04-22,0.0.2,2023-04-22,napari-zulip,0.0.2,2023-05-05,0,,jaimergp,,2026-12-04
-napari_video,2021-02-27,0.2.13,2025-08-20,napari_video,0.2.13,2022-02-05,0,,jaimergp postpop,,2026-12-04
-napasserelle,2026-07-15,1.2.0,2026-07-15,,,,,,,,2026-12-04
-napping,2021-02-02,0.2.4,2023-02-17,,,,,,,,2026-12-04
-natari,2021-10-17,0.2.7,2021-12-22,natari,0.2.7,2022-02-02,0,,goanpeca haesleinhuepf jaimergp,,2026-12-04
-ndev-sampledata,2025-07-05,0.0.3,2025-07-07,,,,,,,,2026-12-04
-ndev-settings,2025-09-04,0.4.2,2026-04-04,,,,,,,,2026-12-04
-ndev-themes,2025-08-29,0.1.1,2026-01-28,,,,,,,,2026-12-04
-ndev-workflows,2025-12-22,0.0.1,2025-12-22,,,,,,,,2026-12-04
-ndevio,2025-10-14,0.10.0,2026-09-02,,,,,,,,2026-12-04
-nellie,2024-03-21,1.0.4,2026-05-06,,,,,,,,2026-12-04
-neuro-sam,2026-02-02,0.1.18,2026-05-27,,,,,,,,2026-12-04
-neurofly,2024-10-30,0.1.4,2025-04-03,,,,,,,,2026-12-04
-neurogenesis-napari,2025-07-29,0.1.0a2,2025-12-07,,,,,,,,2026-12-04
-nfinder,2021-12-06,0.3,2022-02-05,nfinder,0.3,2022-02-04,0,,goanpeca jaimergp santi-rodriguez,,2026-12-04
-NuPatch3D,2026-11-09,1.0.0b1,2026-11-09,,,,,,,,2026-12-04
-Offset-Subtraction,2022-01-13,0.0.5,2022-01-13,offset-subtraction,0.0.5,2022-02-10,0,,goanpeca jaimergp,,2026-12-04
-okapi-em,2022-10-19,0.0.10,2023-08-14,okapi-em,0.0.4,2023-04-04,6,2022-11-10,goanpeca jaimergp,,2026-12-04
-ome-zarrpari,2026-03-11,1.1.1,2026-11-24,ome-zarrpari,1.0.2,2026-03-17,2,2026-11-24,dstansby,,2026-12-04
-omero-annotate-ai,2025-09-25,0.5.2,2026-11-08,,,,,,,,2026-12-04
-openuc2-processor,2026-07-05,0.1.1,2026-09-10,,,,,,,,2026-12-04
-orchardseg,2025-09-10,0.0.2,2025-09-11,,,,,,,,2026-12-04
-organelle-segmenter-plugin,2023-05-13,0.0.11,2026-05-15,,,,,,,,2026-12-04
-orseg,2025-09-10,0.0.2,2025-09-11,,,,,,,,2026-12-04
-ortho-view-napari,2021-06-15,0.1.1,2021-06-15,,,,,,,,2026-12-04
-palmari,2022-05-06,0.3.0,2023-05-01,palmari,0.3.0,2022-07-06,0,,goanpeca hippover jaimergp,,2026-12-04
-Partial-Aligner,2022-01-14,0.0.1,2022-01-14,partial-aligner,0.0.1,2022-01-28,0,,goanpeca jaimergp MBPhys RobAnKo,,2026-12-04
-PartSeg,2019-01-14,0.17.2,2026-12-01,partseg,0.17.2,2022-04-01,0,,Czaki goanpeca jaimergp,,2026-12-04
-PartSeg-smfish,2022-10-24,0.1.3,2022-12-06,partseg-smfish,0.1.3,2022-10-24,0,,Czaki,,2026-12-04
-patchlabel,2025-10-13,0.0.5,2025-10-20,,,,,,,,2026-12-04
-pentachrome-plugin,2026-06-26,0.26.0,2026-11-09,,,,,,,,2026-12-04
-phenolapseuav,2026-08-28,1.0.5,2026-11-18,,,,,,,,2026-12-04
-phenome-gui,2026-10-27,0.3.0,2026-10-27,,,,,,,,2026-12-04
-platelet-unet-watershed,2021-07-01,0.0.3,2021-09-20,platelet-unet-watershed,0.0.3,2022-02-05,0,,goanpeca jaimergp jni,,2026-12-04
-platetrack,2023-12-03,0.0.7,2024-03-20,,,,,,,,2026-12-04
-PlatyMatch,2021-05-28,0.0.3,2021-06-08,platymatch,0.0.3,2022-02-11,0,,goanpeca jaimergp,,2026-12-04
-PoseR-napari,2023-02-21,0.0.1b7,2026-02-24,,,,,,,,2026-12-04
-psf-analysis-CFIM,2025-02-11,1.7.10,2025-11-25,,,,,,,,2026-12-04
-psfmodels,2019-09-15,0.3.3,2023-05-06,psfmodels,0.3.3,2022-07-07,0,,jaimergp tlambert03,,2026-12-04
-pssr,2024-04-17,2.4.0,2025-05-22,,,,,,,,2026-12-04
-pycudadecon,2022-08-10,0.5.1,2024-08-15,pycudadecon,0.5.1,2021-05-31,0,,tlambert03 zbarry,,2026-12-04
-pydoug-napari,2026-10-29,0.1.5,2026-11-17,,,,,,,,2026-12-04
-pyphenix,2026-01-02,0.6.0,2026-09-02,,,,,,,,2026-12-04
-qhyccd-capture,2024-10-23,0.0.4.0,2024-12-10,,,,,,,,2026-12-04
-quai-workbench-napari,2026-10-20,0.2.0,2026-11-05,,,,,,,,2026-12-04
-quanti-fret,2025-10-27,1.0.1,2026-07-21,,,,,,,,2026-12-04
-quantpunc,2025-07-30,0.0.1.post1,2025-07-31,,,,,,,,2026-12-04
-recOrder-napari,2022-04-19,0.4.1,2023-10-06,recorder-napari,0.2.1,2022-07-11,4,2023-04-19,jaimergp mattersoflight talonchandler,,2026-12-04
-RedLionfish,2021-11-19,0.10,2024-03-22,redlionfish,0.10,2021-11-24,0,,perdigao1,,2026-12-04
-samcell-napari,2025-04-02,1.1.3,2025-09-02,,,,,,,,2026-12-04
-secondharmonic,2025-11-01,0.1.0,2025-11-01,,,,,,,,2026-12-04
-segment-embryo,2024-11-27,0.5,2025-01-15,,,,,,,,2026-12-04
-senoquant,2026-01-31,1.0.0b14,2026-11-17,,,,,,,,2026-12-04
-set-calibration,2023-11-03,0.1.2,2026-06-05,set-calibration,0.0.1,2023-11-18,2,2025-08-04,goanpeca jaimergp,,2026-12-04
-seu-3d,2025-05-26,2.0.0,2026-07-19,,,,,,,,2026-12-04
-simple-napari-cci-annotator,2026-03-20,0.10.6,2026-11-16,,,,,,,,2026-12-04
-skan,2016-11-08,0.13.1,2026-02-06,skan,0.13.1,2016-11-09,0,,jni,,2026-12-04
-smo,2021-09-21,2.0.2,2023-02-06,smo,2.0.2,2022-01-28,0,,goanpeca jaimergp maurosilber,,2026-12-04
-snouty-viewer,2022-08-31,0.2.5,2023-07-27,snouty-viewer,0.2.1,2023-04-13,3,2023-07-26,aelefebv goanpeca jaimergp,,2026-12-04
-spatiato,2026-10-01,0.3.1,2026-11-12,,,,,,,,2026-12-04
-spots-in-yeasts,2023-08-29,1.2.0,2023-08-30,spots-in-yeasts,1.2.0,2023-12-04,0,,goanpeca jaimergp,,2026-12-04
-stardist-napari,2021-06-01,2024.8.6.1,2024-08-06,stardist-napari,2024.8.6.1,2022-06-08,0,,jaimergp maweigert uschmidt83,,2026-12-04
-test-detect-spots,2023-04-20,0.0.1,2023-04-20,,,,,,,,2026-12-04
-the-segmentation-game,2022-05-27,0.2.0,2022-10-02,the-segmentation-game,0.2.0,2022-06-16,0,,goanpeca haesleinhuepf jaimergp,,2026-12-04
-tomopari,2026-04-03,0.2.16,2026-08-10,,,,,,,,2026-12-04
-tootapari,2023-07-03,0.0.1,2023-07-03,tootapari,0.0.1,2023-08-02,0,,goanpeca jaimergp kephale,,2026-12-04
-trackin,2026-08-28,0.1.4,2026-09-25,,,,,,,,2026-12-04
-ultrack,2023-06-07,0.8.0,2026-08-13,,,,,,,,2026-12-04
-unet-lungs-segmentation,2025-03-12,1.0.9,2025-03-28,,,,,,,,2026-12-04
-vessel-express-napari,2022-05-17,0.0.9,2023-04-28,vessel-express-napari,0.0.9,2022-08-19,0,,jaimergp,,2026-12-04
-vessqc,2025-02-18,1.0.0,2026-05-28,,,,,,,,2026-12-04
-vollseg-napari,2021-12-10,2.4.9,2025-07-16,vollseg-napari,2.4.0,2022-08-18,4,2023-09-03,jaimergp kapoorlab,,2026-12-04
-vollseg-napari-mtrack,2022-12-20,1.4.7,2023-10-28,vollseg-napari-mtrack,1.1.0,2023-04-11,16,2022-12-29,jaimergp kapoorlab,,2026-12-04
-vollseg-napari-trackmate,2022-12-31,2.6.7,2025-08-13,,,,,,,,2026-12-04
-w-seg-napari,2026-07-07,0.3.82,2026-11-25,,,,,,,,2026-12-04
-waver,2021-05-15,0.0.4,2021-08-15,waver,0.0.4,2021-09-21,0,,goanpeca jaimergp sofroniewn,,2026-12-04
-WellMapper,2026-01-26,0.2.0,2026-04-13,,,,,,,,2026-12-04
-workshop-demo,2021-12-15,0.0.2,2022-03-10,workshop-demo,0.0.2,2022-01-28,0,,DragaDoncila goanpeca jaimergp,,2026-12-04
-World2Data,2022-01-14,0.0.3,2022-01-14,world2data,0.0.3,2022-02-13,0,,goanpeca jaimergp,,2026-12-04
-yt-napari,2022-05-02,0.6.0,2026-10-21,yt-napari,0.6.0,2022-06-16,0,,chrishavlin jaimergp,,2026-12-04
-zarpaint,2021-06-17,0.4.2,2026-11-23,zarpaint,0.4.2,2023-11-18,0,,jaimergp jni,,2026-12-04
+name,first_release,pypi_version,pypi_release,feedstock,conda_version,conda_first_release,releases_behind,behind_since,maintainers,teams,submitted_by,as_of
+acquifer-napari,2023-07-07,0.0.2,2024-02-27,acquifer-napari,0.0.1,2023-08-03,1,2024-02-27,jaimergp LauLauThom,,goanpeca,2026-12-04
+affinder,2021-02-04,0.5.0,2025-07-20,affinder,0.5.0,2022-01-28,0,,goanpeca jaimergp jni,,goanpeca,2026-12-04
+aiod-napari,2026-06-29,0.2.2,2026-09-17,,,,,,,,,2026-12-04
+allencell-segmenter-ml,2024-09-20,1.0.0,2025-05-29,,,,,,,,,2026-12-04
+AlveolEye,2024-05-22,0.1.8,2026-06-09,alveoleye,0.1.8,2026-01-16,0,,Joseph-Hirsh nimne shawshir srhirsh,,srhirsh,2026-12-04
+anchor-droplet-chip,2023-03-13,0.5.0,2025-12-28,anchor-droplet-chip,0.4.4,2023-12-04,2,2024-07-19,goanpeca jaimergp,,goanpeca,2026-12-04
+annotrack,2023-12-01,0.0.3,2024-03-19,,,,,,,,,2026-12-04
+AppleT3,2025-04-19,0.1.dev1,2025-04-19,,,,,,,,,2026-12-04
+arcos-gui,2022-02-24,0.1.5,2025-04-01,arcos-gui,0.1.3,2022-07-07,2,2024-09-12,bgraedel goanpeca jaimergp,,goanpeca,2026-12-04
+arcosPx-napari,2025-03-27,0.1.4,2025-09-23,,,,,,,,,2026-12-04
+avidaq,2022-07-21,0.0.5,2022-08-25,avidaq,0.0.5,2022-08-19,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+AxonDeepSeg,2017-12-09,5.5.0,2026-04-14,,,,,,,,,2026-12-04
+baclct,2026-09-15,0.4.1,2026-09-15,,,,,,,,,2026-12-04
+bbii-decon,2021-12-13,0.0.1,2021-12-13,bbii-decon,0.0.1,2022-02-11,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+beetlesafari,2021-06-04,0.4.0,2022-06-21,beetlesafari,0.3.2,2022-06-13,1,2022-06-21,goanpeca haesleinhuepf jaimergp,,goanpeca,2026-12-04
+bio_oct,2026-06-30,0.4.2,2026-10-05,,,,,,,,,2026-12-04
+biopb-mcp,2026-05-29,0.7.2,2026-06-13,,,,,,,,,2026-12-04
+biopb-napari-widget,2026-09-24,0.2.1,2026-10-12,,,,,,,,,2026-12-04
+blik,2021-06-15,0.9.2,2025-05-16,blik,0.6.1,2022-07-11,18,2023-11-30,goanpeca jaimergp,,goanpeca,2026-12-04
+brainglobe-napari-io,2021-03-12,0.5.1,2026-10-13,brainglobe-napari-io,0.5.1,2022-02-13,0,,adamltyson alessandrofelder jaimergp,,goanpeca,2026-12-04
+brainglobe-registration,2025-01-27,0.0.7,2026-10-13,,,,,,,,,2026-12-04
+brainglobe-segmentation,2023-11-06,1.3.4,2026-10-13,brainglobe-segmentation,1.3.4,2023-11-18,0,,adamltyson alessandrofelder,,goanpeca,2026-12-04
+brainglobe-stitch,2024-10-16,0.0.1,2024-10-16,,,,,,,,,2026-12-04
+brainglobe-utils,2023-06-23,0.11.3,2026-10-13,brainglobe-utils,0.11.3,2023-07-07,0,,adamltyson alessandrofelder,,willGraham01,2026-12-04
+brainreg,2020-05-26,1.0.17,2026-10-13,brainreg,1.0.17,2023-03-01,0,,adamltyson alessandrofelder,,dstansby,2026-12-04
+brainrender-napari,2023-10-13,0.2.1,2026-10-13,brainrender-napari,0.2.1,2023-11-18,0,,adamltyson alessandrofelder IgorTatarnikov jaimergp,,goanpeca,2026-12-04
+brainways,2023-05-26,0.1.16.3,2025-08-28,,,,,,,,,2026-12-04
+brendan-beads,2025-05-20,0.2,2025-06-13,,,,,,,,,2026-12-04
+brillouin-imaging,2025-08-13,0.4.1,2026-09-15,,,,,,,,,2026-12-04
+btrack,2020-05-27,0.7.0,2025-09-29,btrack,0.4.6,2022-04-01,16,2022-12-05,goanpeca jaimergp,,goanpeca,2026-12-04
+careamics-napari,2024-10-20,0.3.0,2026-07-06,careamics-napari,0.1.0,2024-12-05,2,2026-06-02,jdeschamps,,jdeschamps,2026-12-04
+carltonlab-napari-tools,2026-09-28,0.1.0a1,2026-09-28,,,,,,,,,2026-12-04
+cell-AAP,2024-05-28,1.0.7,2026-01-08,,,,,,,,,2026-12-04
+cellcanvas,2024-03-10,0.0.1,2024-03-10,,,,,,,,,2026-12-04
+cellfinder,2020-01-17,1.11.0,2026-10-16,cellfinder,1.11.0,2025-02-06,0,,adamltyson alessandrofelder IgorTatarnikov,,alessandrofelder,2026-12-04
+cellpose-counter,2024-11-21,0.1.8,2024-12-10,,,,,,,,,2026-12-04
+cellpose-napari,2021-04-26,0.2.0,2024-08-26,cellpose-napari,0.2.0,2022-02-14,0,,carsen-stringer jaimergp,,goanpeca,2026-12-04
+cochlea-synapseg,2024-11-07,0.1.2,2026-04-01,,,,,,,,,2026-12-04
+confusius,2026-02-11,0.10.0,2026-11-28,,,,,,,,,2026-12-04
+cryocanvas,2024-02-02,0.0.1,2024-02-02,,,,,,,,,2026-12-04
+cryovit-napari,2025-09-23,0.1.0,2025-09-23,,,,,,,,,2026-12-04
+cut-detector,2023-10-17,1.8.2,2026-08-19,,,,,,,,,2026-12-04
+cylindra,2024-05-01,1.3.2,2026-11-29,,,,,,,,,2026-12-04
+darth-d,2023-10-26,0.4.0,2023-11-21,darth-d,0.4.0,2023-12-04,0,,goanpeca haesleinhuepf jaimergp,,goanpeca,2026-12-04
+deepblur-napari,2026-11-18,0.1.0,2026-11-18,,,,,,,,,2026-12-04
+deepphenotree,2026-02-09,1.0.8,2026-04-17,,,,,,,,,2026-12-04
+devbio-napari,2021-06-08,0.11.0,2024-10-18,devbio-napari,0.11.0,2022-04-06,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+disease-classifier,2022-06-07,0.0.1,2022-06-07,,,,,,,,,2026-12-04
+divisualisation,2026-07-23,0.1.0,2026-07-23,,,,,,,,,2026-12-04
+domb-napari,2023-11-22,0.6.0,2026-09-02,domb-napari,0.2.0,2024-07-11,8,2024-07-23,jaimergp wisstock,,goanpeca,2026-12-04
+effusive,2026-09-28,0.1.2,2026-10-07,,,,,,,,,2026-12-04
+elastix-napari,2021-03-24,0.3.0,2025-12-15,,,,,,,,,2026-12-04
+ellipse-nuclei-segmentation,2026-04-13,0.1.4,2026-04-16,,,,,,,,,2026-12-04
+emcfsys,2026-03-31,0.5.1,2026-09-29,,,,,,,,,2026-12-04
+empanada-napari,2022-03-04,1.2.5,2026-11-06,empanada-napari,0.2.3,2023-04-17,8,2024-03-01,jaimergp,,goanpeca,2026-12-04
+epicure,2024-10-18,1.6.9,2026-11-30,,,,,,,,,2026-12-04
+epitools,2023-05-04,0.1.2,2026-03-04,epitools,0.0.13,2023-08-03,2,2026-01-12,giuliapaci goanpeca jaimergp Pablo1990,,goanpeca,2026-12-04
+faser,2022-05-23,2.6.0,2026-09-13,,,,,,,,,2026-12-04
+featureforest,2024-10-10,0.1.2,2025-07-28,,,,,,,,,2026-12-04
+filament-toolbox,2026-05-17,1.0.4,2026-05-23,,,,,,,,,2026-12-04
+fish-scan,2024-08-14,1.1.0,2024-11-12,,,,,,,,,2026-12-04
+fishfeats,2025-08-19,1.4.16,2026-12-01,,,,,,,,,2026-12-04
+fitellipsoid,2025-04-08,0.0.6,2025-04-11,,,,,,,,,2026-12-04
+flimkit-napari,2026-11-01,0.1.0,2026-11-01,,,,,,,,,2026-12-04
+focus-3d,2026-09-08,0.1.22,2026-09-29,,,,,,,,,2026-12-04
+frontveg,2025-04-20,0.3.5,2025-06-04,,,,,,,,,2026-12-04
+frontvegV2,2026-08-09,2.2.0,2026-09-10,,,,,,,,,2026-12-04
+fspi-analysis,2025-05-18,0.2.4,2026-12-03,,,,,,,,,2026-12-04
+generate-dense-patches,2023-09-12,0.0.2,2023-09-12,generate-dense-patches,0.0.2,2023-10-28,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+gfap-segmenter,2026-01-08,1.0.0,2026-01-08,,,,,,,,,2026-12-04
+grabber-ift,2021-12-12,0.2.2,2021-12-14,grabber-ift,0.2.2,2022-02-02,0,,goanpeca jaimergp JoOkuma,,goanpeca,2026-12-04
+guanine-crystal-analysis,2022-07-26,0.0.2,2023-05-30,guanine-crystal-analysis,0.0.2,2022-08-18,0,,goanpeca haesleinhuepf marabuuu,,goanpeca,2026-12-04
+HaemoLynx,2026-08-10,0.2.0,2026-11-05,,,,,,,,,2026-12-04
+hesperos,2022-05-30,0.2.1,2023-06-27,hesperos,0.2.1,2022-07-07,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+hipocount-napari,2024-02-05,0.0.1,2024-07-23,,,,,,,,,2026-12-04
+iacs-ipac-reader,2022-01-21,0.0.13,2022-04-12,iacs-ipac-reader,0.0.13,2022-02-11,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+ilastik-napari,2023-02-28,0.3.1,2025-08-12,ilastik-napari,0.2.2,2023-04-17,3,2023-06-09,jaimergp,,goanpeca,2026-12-04
+Image-Composer,2022-01-10,0.0.19,2022-01-12,image-composer,0.0.19,2022-02-10,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+Image-Part-Selecter,2022-01-12,0.0.7,2022-01-12,image-part-selecter,0.0.7,2022-02-11,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+imaxt-multiscale-plugin,2022-07-27,0.3.1,2023-05-31,imaxt-multiscale-plugin,0.3.1,2023-04-17,0,,eddienko goanpeca jaimergp,,goanpeca,2026-12-04
+in-silico-fate-mapping,2023-02-27,0.1.3.1,2025-11-06,in-silico-fate-mapping,0.1.3,2023-08-01,1,2025-11-06,goanpeca jaimergp JoOkuma,,goanpeca,2026-12-04
+iterseg,2023-12-01,0.3.0,2024-03-24,,,,,,,,,2026-12-04
+koopa-viz,2022-09-29,0.0.7,2026-05-10,koopa-viz,0.0.5,2022-10-25,2,2026-01-22,goanpeca jaimergp,,goanpeca,2026-12-04
+Label-Creator,2022-01-12,0.0.9,2022-01-21,label-creator,0.0.9,2022-02-11,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+Large-Image-Viewer,2023-08-08,1.1.0,2023-08-21,large-image-viewer,1.1.0,2023-11-18,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+lasso-3d,2025-01-09,0.0.1,2025-01-09,,,,,,,,,2026-12-04
+Layer-Data-Replace,2022-01-13,0.0.5,2022-01-13,layer-data-replace,0.0.5,2022-02-11,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+LSFM-destripe-napari,2024-12-12,0.3.0,2025-07-02,,,,,,,,,2026-12-04
+LSFM-fusion-napari,2024-12-13,0.2.0,2025-07-02,,,,,,,,,2026-12-04
+manini,2023-11-04,0.0.11,2024-09-18,,,,,,,,,2026-12-04
+micro-sam,2026-06-04,2.0.2,2026-12-02,micro_sam,2.0.2,2023-07-25,0,,anwai98 constantinpape,,constantinpape,2026-12-04
+microglia-analyzer,2026-05-11,2.1.1,2026-05-11,,,,,,,,,2026-12-04
+microscope-napari,2024-06-21,0.0.5,2024-10-15,,,,,,,,,2026-12-04
+midi-app-controller,2024-06-05,0.1.1,2024-11-13,,,,,,,,,2026-12-04
+mikro-napari,2021-09-30,0.1.63,2024-01-23,,,,,,,,,2026-12-04
+misic-napari,2021-12-07,0.2.3,2022-12-15,misic-napari,0.2.3,2022-02-11,0,,jaimergp,,goanpeca,2026-12-04
+mitoclass,2025-07-30,1.0.3,2025-09-17,,,,,,,,,2026-12-04
+mmv-h4cells,2024-10-24,1.1.0,2024-10-24,,,,,,,,,2026-12-04
+mmv-h4tracks,2024-03-22,1.3.0,2026-03-27,,,,,,,,,2026-12-04
+MMV-playground,2025-01-30,0.1.4,2025-01-31,,,,,,,,,2026-12-04
+mmv-regionseg,2025-03-21,0.4.0,2025-10-02,,,,,,,,,2026-12-04
+mobiofox,2025-07-21,0.1.0,2025-07-21,,,,,,,,,2026-12-04
+morphodeep,2025-12-08,0.1,2026-10-16,,,,,,,,,2026-12-04
+morphometrics,2022-03-17,0.0.8,2023-02-02,morphometrics,0.0.8,2022-07-05,0,,goanpeca jaimergp kevinyamauchi,,goanpeca,2026-12-04
+morphometrics-engine,2022-10-23,0.0.1,2022-10-23,morphometrics-engine,0.0.1,2022-12-30,0,,goanpeca haesleinhuepf jaimergp kevinyamauchi,,goanpeca,2026-12-04
+motile-plugin,2024-05-23,2.0.1,2024-11-04,,,,,,,,,2026-12-04
+motile-tracker,2024-12-18,5.0.1,2026-07-27,,,,,,,,,2026-12-04
+mousechd-napari,2023-11-18,0.0.4,2025-01-16,,,,,,,,,2026-12-04
+movement,2020-04-02,0.18.0,2026-11-12,movement,0.18.0,2024-07-31,0,,adamltyson lochhh niksirbi sfmig,,niksirbi,2026-12-04
+MSI-Explorer,2023-07-20,1.0.1,2024-03-13,,,,,,,,,2026-12-04
+multireg,2023-06-09,0.0.19,2026-02-20,,,,,,,,,2026-12-04
+muvis-align,2026-12-01,0.7.3,2026-12-03,,,,,,,,,2026-12-04
+myopari,2026-07-29,0.1.7,2026-11-17,,,,,,,,,2026-12-04
+nagini3d-napari,2025-12-08,0.2.1,2026-03-26,,,,,,,,,2026-12-04
+napam,2024-04-26,0.1.4,2025-02-10,,,,,,,,,2026-12-04
+napari,2018-07-30,0.10.0,2026-10-30,napari,0.10.0,2020-02-27,0,,brisvag Czaki DragaDoncila jaimergp jni kephale TimMonko,,jni,2026-12-04
+napari-3d-counter,2023-10-18,0.6.2,2026-11-02,napari-3d-counter,0.6.1,2023-10-29,1,2026-11-02,jaimergp pnewstein,,goanpeca,2026-12-04
+napari-3d-label-eraser,2025-12-09,0.1.3,2025-12-10,,,,,,,,,2026-12-04
+napari-3d-ortho-viewer,2021-12-03,0.1.5,2023-11-21,napari-3d-ortho-viewer,0.1.5,2022-02-04,0,,gatoniel jaimergp,,goanpeca,2026-12-04
+napari-3D-registration,2025-07-08,0.2.1,2025-07-08,,,,,,,,,2026-12-04
+napari-3dtimereg,2024-04-05,0.0.13,2026-03-18,,,,,,,,,2026-12-04
+napari-accelerated-pixel-and-object-classification,2021-10-02,0.14.1,2023-11-04,napari-accelerated-pixel-and-object-classification,0.14.1,2022-03-31,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-affinities,2022-06-12,0.1.3,2022-11-27,napari-affinities,0.1.3,2022-11-30,0,,pattonw,,pattonw,2026-12-04
+napari-afmreader,2025-06-07,0.0.3,2026-11-24,,,,,,,,,2026-12-04
+napari-afmslicer,2026-10-26,0.0.1,2026-10-26,,,,,,,,,2026-12-04
+napari-aft,2026-11-30,0.1.1,2026-12-02,,,,,,,,,2026-12-04
+napari-ai-lab,2026-08-07,0.1.0a22,2026-12-03,,,,,,,,,2026-12-04
+napari-aicsimageio,2020-03-26,0.7.2,2022-08-22,napari-aicsimageio,0.7.2,2022-02-04,0,,evamaxfield jaimergp tlambert03,,goanpeca,2026-12-04
+napari-aideveloper,2022-05-20,0.0.4,2022-06-17,napari-aideveloper,0.0.4,2023-11-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-align-annotator,2026-09-24,0.1.0,2026-09-24,,,,,,,,,2026-12-04
+napari-allencell-annotator,2022-07-27,2.0.1,2024-08-21,napari-allencell-annotator,1.0.7,2022-08-19,2,2024-08-20,jaimergp,,goanpeca,2026-12-04
+napari-allencell-segmenter,2021-06-24,2.1.13,2025-11-18,napari-allencell-segmenter,2.1.12,2022-02-13,1,2025-11-18,jaimergp yrkim98,,goanpeca,2026-12-04
+napari-amdtrk,2023-04-08,1.1.0,2023-05-06,napari-amdtrk,1.1.0,2023-04-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-animated-gif-io,2021-12-03,0.1.2,2022-04-15,napari-animated-gif-io,0.1.2,2022-02-04,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-animation,2021-04-23,0.0.10,2026-04-13,napari-animation,0.0.9,2021-09-21,1,2026-04-13,alisterburt jaimergp jni sofroniewn,,goanpeca,2026-12-04
+napari-annotate,2022-11-03,0.0.2,2023-06-05,napari-annotate,0.0.2,2023-04-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-annotation-project,2023-11-01,0.2.0,2025-04-08,napari-annotation-project,0.2.0,2023-11-18,0,,guiwitz jaimergp,,goanpeca,2026-12-04
+napari-annotator,2022-03-07,0.1.1,2025-01-03,napari-annotator,0.1.1,2022-07-11,0,,jaimergp loicsauteur,,goanpeca,2026-12-04
+napari-annotatorj,2022-05-26,0.0.8,2023-12-14,napari-annotatorj,0.0.7,2022-06-08,1,2023-12-14,jaimergp spreka,,spreka,2026-12-04
+napari-aphid,2023-01-13,1.1.7,2023-06-30,napari-aphid,1.1.7,2023-04-11,0,,hereariim jaimergp,,goanpeca,2026-12-04
+napari-apple,2022-06-23,0.0.8,2024-04-24,,,,,,,,,2026-12-04
+napari-apply-transforms,2026-10-27,0.1.1,2026-10-27,,,,,,,,,2026-12-04
+napari-apr-viewer,2021-11-30,1.0.1,2023-11-08,,,,,,,,,2026-12-04
+napari-arboretum,2021-05-11,0.2.0,2025-09-29,napari-arboretum,0.1.2,2022-02-10,1,2025-09-29,jaimergp quantumjot,,goanpeca,2026-12-04
+napari-argos-archive-reader,2024-01-03,0.0.7,2024-01-23,,,,,,,,,2026-12-04
+napari-assistant,2022-03-05,0.6.0,2025-05-02,napari-assistant,0.6.0,2022-03-09,0,,haesleinhuepf jaimergp,,haesleinhuepf,2026-12-04
+napari-atlas-cci,2026-07-24,1.2.0,2026-11-27,,,,,,,,,2026-12-04
+napari-atlas-stitch,2026-04-28,1.2.0,2026-04-29,,,,,,,,,2026-12-04
+napari-automatic-range,2025-07-15,0.1.4,2025-07-17,,,,,,,,,2026-12-04
+napari-bacseg,2023-02-24,1.1.2,2024-11-13,,,,,,,,,2026-12-04
+napari-bacteria-density,2026-03-04,1.0.0,2026-03-04,,,,,,,,,2026-12-04
+napari-basicpy,2022-01-20,1.0.0,2026-03-20,,,,,,,,,2026-12-04
+napari-bbox,2023-03-24,0.2.0,2026-11-12,napari-bbox,0.0.3,2023-04-12,9,2024-01-17,bauerdavid jaimergp,,goanpeca,2026-12-04
+napari-bbox-fix,2026-02-03,0.0.9,2026-02-03,,,,,,,,,2026-12-04
+napari-bee-annotator,2024-01-09,0.0.1,2024-01-09,,,,,,,,,2026-12-04
+napari-bfio,2023-08-18,0.0.4,2023-09-25,napari-bfio,0.0.4,2023-10-28,0,,jaimergp sameeul,,goanpeca,2026-12-04
+napari-bigfish,2023-04-07,0.8,2025-07-23,napari-bigfish,0.4,2023-04-17,2,2025-01-16,jaimergp,,goanpeca,2026-12-04
+napari-bigwarp,2022-01-26,0.0.1,2022-01-26,napari-bigwarp,0.0.1,2022-07-06,0,,jaimergp,,goanpeca,2026-12-04
+napari-bil-data-viewer,2022-01-24,0.6.0,2024-02-28,napari-bil-data-viewer,0.1.2,2022-02-10,10,2023-02-21,jaimergp,,goanpeca,2026-12-04
+napari-bio-sample-data,2022-07-12,0.0.4,2022-07-13,napari-bio-sample-data,0.0.4,2022-10-23,0,,jaimergp,,goanpeca,2026-12-04
+napari-bioformats,2021-06-25,0.3.0.post0,2026-03-13,napari-bioformats,0.3.0.post0,2021-07-09,0,,psobolewskiPhD tlambert03,,tlambert03,2026-12-04
+napari-bioimageio,2022-07-05,0.1.3,2022-07-07,napari-bioimageio,0.1.3,2022-07-11,0,,jaimergp oeway,,goanpeca,2026-12-04
+napari-bioio-reader,2025-07-04,0.3.0,2026-03-09,,,,,,,,,2026-12-04
+napari-biomag-annotator,2024-01-11,0.0.3,2024-01-11,,,,,,,,,2026-12-04
+napari-biopb,2025-02-02,0.4.1,2026-05-28,,,,,,,,,2026-12-04
+napari-bleach-correct,2022-09-22,0.0.1,2022-09-22,napari-bleach-correct,0.0.1,2023-03-30,0,,jaimergp marx-alex,,goanpeca,2026-12-04
+napari-blender,2024-07-03,1.0.1,2024-07-03,,,,,,,,,2026-12-04
+napari-blender-bridge,2023-04-07,0.2.0,2023-04-10,napari-blender-bridge,0.2.0,2023-04-17,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-blob-detection,2022-04-22,0.0.2,2022-04-22,napari-blob-detection,0.0.2,2022-06-13,0,,andy-sweet jaimergp,,goanpeca,2026-12-04
+napari-blosc2,2024-07-11,0.0.2,2024-07-11,,,,,,,,,2026-12-04
+napari-blossom,2022-06-20,0.1.6,2024-04-24,napari-blossom,0.1.5,2022-07-07,1,2024-04-24,hereariim jaimergp,,goanpeca,2026-12-04
+napari-bluesky,2024-11-29,0.0.2,2024-11-29,,,,,,,,,2026-12-04
+napari-boardgame-maker,2023-08-13,0.0.2,2023-08-13,napari-boardgame-maker,0.0.2,2023-10-27,0,,jaimergp,,goanpeca,2026-12-04
+napari-boids,2022-08-08,0.0.1,2022-08-08,napari-boids,0.0.1,2023-04-11,0,,jaimergp leoguignard,,goanpeca,2026-12-04
+napari-bootstrapper,2025-05-23,1.0.2,2026-11-17,,,,,,,,,2026-12-04
+napari-boxmanager,2022-09-26,0.4.14,2024-10-30,napari-boxmanager,0.4.8,2023-04-11,6,2023-12-18,jaimergp mstabrin,,goanpeca,2026-12-04
+napari-brainbow-diagnose,2023-01-25,0.2.0,2025-02-04,napari-brainbow-diagnose,0.1.3,2023-04-18,1,2025-02-04,jaimergp,,goanpeca,2026-12-04
+napari-brightness-contrast,2021-08-07,0.1.8,2022-09-25,napari-brightness-contrast,0.1.8,2022-02-04,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-bruce,2026-01-05,0.6.5,2026-10-28,,,,,,,,,2026-12-04
+napari-brushsettings,2021-08-30,0.0.2,2021-08-30,napari-brushsettings,0.0.2,2022-02-10,0,,jaimergp,,goanpeca,2026-12-04
+napari-bud-cell-segmenter,2022-11-14,0.1.4,2022-12-16,napari-bud-cell-segmenter,0.1.4,2023-11-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-buds,2022-08-16,0.1.6,2023-03-17,napari-buds,0.1.6,2023-04-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-calibration,2022-08-23,0.0.14,2022-08-29,,,,,,,,,2026-12-04
+napari-camera,2025-03-26,0.0.3,2025-03-27,,,,,,,,,2026-12-04
+napari-caphid,2023-07-30,0.0.1,2023-07-30,napari-caphid,0.0.1,2023-10-29,0,,hereariim jaimergp,,goanpeca,2026-12-04
+napari-catppuccin,2026-10-26,0.1.0,2026-10-26,,,,,,,,,2026-12-04
+napari-cci-annotator,2025-05-26,0.7.1,2025-11-11,,,,,,,,,2026-12-04
+napari-cci-annotator2,2026-05-27,0.7.14,2026-10-15,,,,,,,,,2026-12-04
+napari-ccp4map,2021-10-04,1.0,2021-10-04,napari-ccp4map,1.0,2022-01-31,0,,biberger jaimergp,,goanpeca,2026-12-04
+napari-cell-centroid-annotator,2023-03-23,0.0.1,2023-03-23,napari-cell-centroid-annotator,0.0.1,2023-04-12,0,,jaimergp,,goanpeca,2026-12-04
+napari-cell-gater,2025-07-14,0.5.2,2026-09-15,,,,,,,,,2026-12-04
+napari-cellposesam,2026-10-15,0.3.2,2026-11-03,,,,,,,,,2026-12-04
+napari-cellseg3d,2022-06-25,0.2.6,2026-12-03,napari-cellseg3d,0.2.6,2022-07-11,0,,C-Achard jaimergp,,goanpeca,2026-12-04
+napari-chat-assistant,2026-03-25,3.0.0,2026-12-02,,,,,,,,,2026-12-04
+napari-chatgpt,2023-05-03,2026.2.9,2026-02-10,,,,,,,,,2026-12-04
+napari-checkerboard,2021-05-11,0.0.3,2021-05-31,,,,,,,,,2026-12-04
+napari-chunked-regionprops,2026-07-02,0.15.1,2026-10-26,,,,,,,,,2026-12-04
+napari-cilia-assistant,2026-05-08,1.1.0,2026-05-10,,,,,,,,,2026-12-04
+napari-clemreg,2021-06-01,0.2.1,2024-12-26,,,,,,,,,2026-12-04
+napari-clipboard,2023-08-28,0.0.1,2023-08-28,napari-clipboard,0.0.1,2023-10-29,0,,jaimergp,,goanpeca,2026-12-04
+napari-clipping-planes-controls,2026-04-08,0.0.1,2026-04-08,,,,,,,,,2026-12-04
+napari-clusters-plotter,2021-11-15,0.11.0,2026-10-01,napari-clusters-plotter,0.8.1,2022-02-17,3,2025-06-17,haesleinhuepf jaimergp jo-mueller lazigu zoccoler,,goanpeca,2026-12-04
+napari-colocalization,2026-04-30,0.4.0,2026-10-17,,,,,,,,,2026-12-04
+napari-compressed-labels-io,2021-02-23,0.0.2,2021-03-03,napari-compressed-labels-io,0.0.2,2022-01-31,0,,DragaDoncila jaimergp,,goanpeca,2026-12-04
+napari-conference,2023-09-28,0.1.0,2023-09-28,,,,,,,,,2026-12-04
+napari-conidie,2022-12-15,1.0.2,2024-04-29,napari-conidie,0.0.1,2023-04-11,3,2024-04-29,jaimergp,,goanpeca,2026-12-04
+napari-console,2021-01-21,0.1.5,2026-10-22,napari-console,0.1.5,2021-02-06,0,,czaki jni,conda-forge/napari,jni,2026-12-04
+napari-convpaint,2023-11-01,1.3.0,2026-11-22,napari-convpaint,1.3.0,2023-12-04,0,,guiwitz jaimergp,,goanpeca,2026-12-04
+napari-cookiecut,2022-10-21,0.1.1,2022-10-24,,,,,,,,,2026-12-04
+napari-copick,2025-07-27,1.11.1,2026-10-16,,,,,,,,,2026-12-04
+napari-correct-drift,2023-04-26,0.4.1,2025-11-24,napari-correct-drift,0.4.0,2023-08-01,1,2025-11-24,jaimergp,,goanpeca,2026-12-04
+napari-cosmos-ts,2024-04-11,0.3.6,2024-11-13,,,,,,,,,2026-12-04
+napari-cotrack,2026-05-01,0.1.7,2026-05-01,,,,,,,,,2026-12-04
+napari-crop,2021-10-21,0.1.12,2026-01-22,napari-crop,0.1.9,2022-02-04,3,2025-12-05,haesleinhuepf jaimergp zoccoler,,goanpeca,2026-12-04
+napari-cryoet-data-portal,2023-08-14,0.5.0,2024-11-25,,,,,,,,,2026-12-04
+napari-cryofibsem-imgproc,2024-09-20,0.0.7,2025-08-11,,,,,,,,,2026-12-04
+napari-cryofibsem-monitor,2021-11-05,0.0.3,2022-11-12,napari-cryofibsem-monitor,0.0.3,2022-01-29,0,,jaimergp jojoelfe,,goanpeca,2026-12-04
+napari-cta,2026-08-13,0.1.0,2026-08-13,,,,,,,,,2026-12-04
+napari-ctc-io,2024-06-04,0.2.1,2024-11-13,,,,,,,,,2026-12-04
+napari-cu-cr-segmentation,2026-08-30,0.1.3,2026-08-30,,,,,,,,,2026-12-04
+napari-cupy-image-processing,2021-10-22,0.4.1,2023-08-17,napari-cupy-image-processing,0.4.1,2022-02-11,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-cursor-tracker,2023-10-05,0.1.3,2023-10-25,napari-cursor-tracker,0.1.3,2023-10-29,0,,jaimergp,,goanpeca,2026-12-04
+napari-curtain,2021-11-07,0.1.1,2022-01-01,napari-curtain,0.1.1,2022-02-04,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-curviewer,2023-12-25,0.1.0,2023-12-25,,,,,,,,,2026-12-04
+napari-czann-segment,2022-07-11,0.1.2,2026-09-08,napari-czann-segment,0.0.17,2022-08-18,9,2023-09-22,jaimergp sebi06,,goanpeca,2026-12-04
+napari-czi,2026-05-19,0.1.0,2026-05-19,,,,,,,,,2026-12-04
+napari-czi-reader,2025-05-27,1.2.0,2025-05-30,,,,,,,,,2026-12-04
+napari-czifile2,2021-02-02,0.2.7,2022-06-01,napari-czifile2,0.2.7,2022-01-31,0,,jaimergp jwindhager,,goanpeca,2026-12-04
+napari-czitools,2025-08-20,0.13.0,2026-11-06,,,,,,,,,2026-12-04
+napari-data-inspection,2025-06-16,1.0.3,2025-12-22,,,,,,,,,2026-12-04
+napari-data-preview,2023-02-17,0.0.3a0,2023-06-07,,,,,,,,,2026-12-04
+napari-deepfinder,2022-07-25,0.0.2,2025-04-04,,,,,,,,,2026-12-04
+napari-deeplabcut,2022-06-03,0.4.0,2026-09-29,napari-deeplabcut,0.2.1.7,2022-07-05,8,2026-03-05,jaimergp jeylau,,goanpeca,2026-12-04
+napari-deepmeta,2021-06-02,2.1,2022-07-07,napari-deepmeta,1.2,2022-02-14,2,2022-06-13,jaimergp,,goanpeca,2026-12-04
+napari-DeepSpot,2021-11-29,0.0.7,2021-11-30,napari-deepspot,0.0.7,2022-02-23,0,,ebouilhol jaimergp,,goanpeca,2026-12-04
+napari-demo-assistant,2026-05-16,1.5.0,2026-05-19,,,,,,,,,2026-12-04
+napari-denoiseg,2022-10-31,0.0.1rc2,2022-11-01,,,,,,,,,2026-12-04
+napari-dexp,2021-07-01,0.0.7,2022-06-23,napari-dexp,0.0.7,2022-04-01,0,,jaimergp JoOkuma,,goanpeca,2026-12-04
+napari-dinosim,2025-03-05,0.1.7,2026-10-31,,,,,,,,,2026-12-04
+napari-dm4topng,2026-07-13,0.2.1,2026-08-14,,,,,,,,,2026-12-04
+napari-dmc-brainmap,2025-02-18,0.2.3,2026-11-23,,,,,,,,,2026-12-04
+napari-dv,2020-02-02,0.3.0,2022-03-19,napari-dv,0.3.0,2022-02-02,0,,jaimergp tlambert03,,goanpeca,2026-12-04
+napari-dvid,2021-06-09,0.2.0,2021-06-09,napari-dvid,0.2.0,2022-02-10,0,,jaimergp,,goanpeca,2026-12-04
+napari-dzi-zarr,2020-08-20,0.1.2,2021-04-06,napari-dzi-zarr,0.1.2,2022-01-30,0,,jaimergp manzt,,goanpeca,2026-12-04
+napari-easy-augment-batch-dl,2024-08-18,0.0.6,2025-04-11,,,,,,,,,2026-12-04
+napari-easytrack,2026-01-07,0.1.7,2026-06-18,,,,,,,,,2026-12-04
+napari-ehooke,2023-03-02,0.0.17,2025-01-29,,,,,,,,,2026-12-04
+napari-elementary-numpy-operations,2022-01-12,0.0.5,2022-01-21,napari-elementary-numpy-operations,0.0.5,2022-02-10,0,,jaimergp,,goanpeca,2026-12-04
+napari-em-assistant,2026-05-05,0.2.3,2026-05-15,,,,,,,,,2026-12-04
+napari-em-reader,2021-02-23,0.1.0,2021-02-23,napari-em-reader,0.1.0,2022-02-02,0,,brisvag jaimergp,,goanpeca,2026-12-04
+napari-EMD,2023-08-01,0.1.1,2023-08-08,napari-emd,0.1.1,2023-12-04,0,,jaimergp,,goanpeca,2026-12-04
+napari-epyseg,2025-02-12,0.0.14,2026-03-24,,,,,,,,,2026-12-04
+napari-error-reporter,2022-02-13,0.3.1,2022-06-21,napari-error-reporter,0.3.1,2022-06-13,0,,jaimergp tlambert03,,goanpeca,2026-12-04
+napari-etminflux-data-viewer,2026-02-20,1.0.2,2026-02-22,,,,,,,,,2026-12-04
+napari-etsam,2026-10-11,2.0.1,2026-10-23,,,,,,,,,2026-12-04
+napari-event-monitor,2025-07-16,0.1.3,2025-07-16,,,,,,,,,2026-12-04
+napari-exodeepfinder,2024-06-28,0.0.11,2024-10-23,,,,,,,,,2026-12-04
+napari-fast4dreg,2024-07-03,0.2.7,2026-03-11,,,,,,,,,2026-12-04
+napari-feature-classifier,2022-02-12,0.5.0,2026-11-12,napari-feature-classifier,0.4.2,2022-06-16,2,2026-06-01,jaimergp jluethi,,goanpeca,2026-12-04
+napari-feature-visualization,2024-07-25,0.1.0,2026-04-02,,,,,,,,,2026-12-04
+napari-features,2021-06-17,0.1.4,2021-08-24,napari-features,0.1.4,2022-02-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-features-selector,2023-03-28,0.0.4,2023-03-29,napari-features-selector,0.0.4,2023-04-12,0,,jaimergp kumar-sanjeeev,,goanpeca,2026-12-04
+napari-fenestra,2026-04-22,0.2.11,2026-04-23,,,,,,,,,2026-12-04
+napari-figure,2023-06-02,0.1.1,2023-06-02,,,,,,,,,2026-12-04
+napari-filament-annotator,2022-10-04,0.1.2,2022-10-06,napari-filament-annotator,0.1.2,2022-12-30,0,,amedyukhina jaimergp,,goanpeca,2026-12-04
+napari-filaments,2022-07-01,0.5.2,2026-09-22,napari-filaments,0.3.0,2022-07-11,3,2025-08-12,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-file-watcher,2023-01-16,0.1.1,2023-01-16,napari-file-watcher,0.1.1,2023-11-07,0,,jaimergp xcasas,,goanpeca,2026-12-04
+napari-file2folder,2024-10-28,1.0.2,2026-05-17,,,,,,,,,2026-12-04
+napari-filter-labels-by-prop,2025-01-24,0.1.0,2025-03-04,,,,,,,,,2026-12-04
+napari-findaureus,2024-04-20,1.0.0,2026-06-04,,,,,,,,,2026-12-04
+napari-flicker,2026-10-30,1.2.0,2026-11-02,,,,,,,,,2026-12-04
+napari-flim-phasor-plotter,2023-08-17,0.2.3,2026-02-23,,,,,,,,,2026-12-04
+napari-flopa,2026-07-28,0.1.2,2026-11-03,,,,,,,,,2026-12-04
+napari-flowreg,2025-08-22,0.1.0a4,2026-08-10,,,,,,,,,2026-12-04
+napari-flowreg-formats,2026-08-08,0.1.0a1,2026-08-08,,,,,,,,,2026-12-04
+napari-fluoresfm,2025-07-22,0.3.4,2026-01-02,,,,,,,,,2026-12-04
+napari-foambryo,2026-10-17,0.2.0,2026-11-26,,,,,,,,,2026-12-04
+napari-folder-browser,2021-10-03,0.1.4,2024-03-26,napari-folder-browser,0.1.3,2022-02-04,1,2024-03-26,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-fractal-tasks,2026-11-06,0.1.3,2026-11-06,,,,,,,,,2026-12-04
+napari-ft,2026-01-19,0.1.2,2026-07-15,,,,,,,,,2026-12-04
+napari-fungiform,2026-05-14,0.1.3,2026-06-10,,,,,,,,,2026-12-04
+napari-geff,2025-07-23,0.0.4,2026-03-24,,,,,,,,,2026-12-04
+napari-gemspa,2023-05-29,0.0.4,2023-08-04,napari-gemspa,0.0.4,2023-12-08,0,,jaimergp,,goanpeca,2026-12-04
+napari-generic-SIMulator,2022-06-30,0.1.3,2024-09-23,napari-generic-simulator,0.0.19,2022-08-18,14,2023-02-15,jaimergp,,goanpeca,2026-12-04
+napari-geojson,2021-12-27,0.1.6,2026-07-13,napari-geojson,0.1.6,2022-01-31,0,,psobolewskiPhD tdmorello,conda-forge/napari,goanpeca,2026-12-04
+napari-gribberish,2026-07-14,0.1.0,2026-07-14,,,,,,,,,2026-12-04
+napari-grid-cropping,2024-10-08,0.0.2,2026-03-05,,,,,,,,,2026-12-04
+napari-grid-curator,2026-03-03,0.1.3,2026-12-01,,,,,,,,,2026-12-04
+napari-griottes,2023-03-09,0.4.1,2023-04-14,napari-griottes,0.4.1,2023-04-17,0,,jaimergp,,goanpeca,2026-12-04
+napari-gruvbox,2022-12-14,0.1.2,2026-01-14,napari-gruvbox,0.1.1,2023-04-05,1,2026-01-14,jaimergp,,goanpeca,2026-12-04
+napari-h5,2023-08-07,0.0.8,2024-02-19,napari-h5,0.0.8,2023-10-29,0,,jaimergp,,goanpeca,2026-12-04
+napari-hardware-monitor,2026-04-25,1.1.0,2026-04-26,,,,,,,,,2026-12-04
+napari-harpy,2026-05-19,0.1.3,2026-07-31,,,,,,,,,2026-12-04
+napari-hdf5-labels-io,2021-03-04,0.3.dev16,2021-11-30,napari-hdf5-labels-io,0.3.dev16,2022-02-23,0,,dlesmesl jaimergp pranjaldhole,,goanpeca,2026-12-04
+napari-he-dapi,2026-10-18,0.1.1,2026-10-18,,,,,,,,,2026-12-04
+napari-hello,2023-04-16,0.1.0,2023-04-16,,,,,,,,,2026-12-04
+napari-help,2022-07-28,0.1.0,2022-07-28,napari-help,0.1.0,2022-08-18,0,,brisvag jaimergp,,goanpeca,2026-12-04
+napari-hierarchical,2022-12-21,0.1.0,2022-12-21,napari-hierarchical,0.1.0,2023-04-17,0,,jaimergp jwindhager,,goanpeca,2026-12-04
+napari-himena,2025-04-08,0.0.1,2025-04-08,,,,,,,,,2026-12-04
+napari-hippo,2024-01-31,0.2.0,2024-05-15,,,,,,,,,2026-12-04
+napari-hough-circle-detector,2023-04-03,0.0.5,2023-09-06,napari-hough-circle-detector,0.0.5,2023-04-17,0,,jaimergp,,goanpeca,2026-12-04
+napari-hsi-analysis,2025-03-12,0.3.1,2025-06-23,,,,,,,,,2026-12-04
+napari-hydra,2026-01-29,0.0.8,2026-05-21,,,,,,,,,2026-12-04
+napari-IDS,2022-02-17,0.0.8,2022-02-23,,,,,,,,,2026-12-04
+napari-image-stacker,2022-01-11,0.1.10,2022-02-04,napari-image-stacker,0.1.10,2022-02-04,0,,jaimergp RobAnKo,,goanpeca,2026-12-04
+napari-imagegrains,2025-06-26,1.0.0,2025-10-15,,,,,,,,,2026-12-04
+napari-imagej,2023-05-24,0.2.0,2024-12-20,napari-imagej,0.2.0,2023-06-27,0,,ctrueden elevans gselzer hinerm,,ctrueden,2026-12-04
+napari-imaref,2026-10-23,1.1.1,2026-10-23,,,,,,,,,2026-12-04
+napari-imaris-loader,2021-10-21,0.1.8,2022-04-13,napari-imaris-loader,0.1.8,2022-02-13,0,,jaimergp,,goanpeca,2026-12-04
+napari-imc,2021-01-19,0.6.6,2026-07-08,napari-imc,0.6.5,2022-02-02,1,2026-07-08,jaimergp jwindhager,,goanpeca,2026-12-04
+napari-imodmodel,2024-04-16,1.0.4,2026-06-03,,,,,,,,,2026-12-04
+napari-imsmicrolink,2021-12-14,0.1.9,2023-02-10,napari-imsmicrolink,0.1.9,2022-02-07,0,,jaimergp nhpatterson,,goanpeca,2026-12-04
+napari-indices,2023-05-30,0.0.2,2023-05-31,napari-indices,0.0.2,2023-12-08,0,,jaimergp,,goanpeca,2026-12-04
+napari-input-visualizer,2022-10-10,0.0.2,2026-05-27,,,,,,,,,2026-12-04
+napari-intensity-plotter,2024-10-20,0.1.6,2024-11-15,,,,,,,,,2026-12-04
+napari-IP-workflow,2022-05-17,0.0.3,2022-05-18,napari-ip-workflow,0.0.3,2022-07-06,0,,jaimergp jayunruh,,goanpeca,2026-12-04
+napari-isbem,2026-06-09,0.2.2,2026-06-11,,,,,,,,,2026-12-04
+napari-ISM,2022-05-26,1.0.7,2023-08-30,napari-ism,1.0.7,2022-06-16,0,,jaimergp,,goanpeca,2026-12-04
+napari-isolate-cell,2025-08-06,0.1.2,2025-08-15,,,,,,,,,2026-12-04
+napari-iss-tdflim-reader,2026-04-26,0.2.0,2026-04-27,,,,,,,,,2026-12-04
+napari-itk-io,2021-04-28,0.4.1,2024-11-13,napari-itk-io,0.4.1,2022-04-01,0,,jaimergp thewtex,,goanpeca,2026-12-04
+napari-J,2022-01-07,0.3,2023-03-03,napari-j,0.3,2022-02-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-k2-WaveBreaker,2024-12-02,0.2.5,2024-12-03,,,,,,,,,2026-12-04
+napari-kics,2022-05-02,0.0.3rc6,2022-05-22,napari-kics,0.0.3rc6,2022-07-06,0,,a-ludi jaimergp,,goanpeca,2026-12-04
+napari-kld,2024-07-31,1.1.0,2024-08-05,,,,,,,,,2026-12-04
+napari-kldeconv,2025-08-04,0.1.0,2025-08-04,,,,,,,,,2026-12-04
+napari-label-assistant,2026-11-19,7.0.5,2026-11-22,,,,,,,,,2026-12-04
+napari-label-interpolator,2022-09-08,0.1.1,2024-01-24,napari-label-interpolator,0.1.0,2023-03-27,1,2024-01-24,brisvag jaimergp,,goanpeca,2026-12-04
+napari-label-manager,2025-07-10,0.1.4,2025-07-26,,,,,,,,,2026-12-04
+napari-labelimg4classification,2021-12-02,0.1.1,2021-12-03,napari-labelimg4classification,0.1.1,2022-02-02,0,,hiroalchem jaimergp,,goanpeca,2026-12-04
+napari-labeling,2022-05-09,0.1.2,2022-05-10,napari-labeling,0.1.2,2022-07-07,0,,jaimergp tomburke-rse,,goanpeca,2026-12-04
+napari-labelling-assistant,2022-01-19,0.0.5,2022-01-24,napari-labelling-assistant,0.0.5,2022-01-28,0,,jaimergp pranjaldhole,,goanpeca,2026-12-04
+napari-labelprop,2023-06-19,1.0.0,2023-06-21,napari-labelprop,1.0.0,2023-11-18,0,,jaimergp nathandecaux,,goanpeca,2026-12-04
+napari-labels,2025-03-26,0.0.4,2025-03-28,,,,,,,,,2026-12-04
+napari-labels-overlap,2021-11-30,0.0.3,2022-06-22,napari-labels-overlap,0.0.3,2022-02-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-laber-manager,2025-07-07,0.0.8,2025-07-08,,,,,,,,,2026-12-04
+napari-large-image-importer,2023-02-21,0.0.3,2025-12-12,napari-large-image-importer,0.0.3,2023-02-21,0,,hiroalchem,,hiroalchem,2026-12-04
+napari-lattice,2022-07-19,2.2.3,2026-10-20,,,,,,,,,2026-12-04
+napari-layer-details-display,2021-11-13,0.1.5,2023-02-15,napari-layer-details-display,0.1.5,2022-02-04,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-layer-divider,2025-07-29,0.0.3,2025-07-30,,,,,,,,,2026-12-04
+napari-layer-statistics,2026-03-26,1.0.2,2026-09-02,,,,,,,,,2026-12-04
+napari-layer-table,2022-04-20,0.0.13,2024-06-12,napari-layer-table,0.0.10,2022-07-07,2,2024-02-06,cudmore jaimergp,,goanpeca,2026-12-04
+napari-lazy-openslide,2020-07-14,0.3.0,2022-05-19,napari-lazy-openslide,0.3.0,2022-02-17,0,,jaimergp manzt,,goanpeca,2026-12-04
+napari-lazystack,2026-10-22,0.1.1,2026-10-22,,,,,,,,,2026-12-04
+napari-LF,2022-07-21,0.1.7,2024-11-13,napari-lf,0.1.6,2023-11-18,1,2024-11-13,gschlafly jaimergp,,goanpeca,2026-12-04
+napari-listener,2023-03-21,0.1.0b1.post1,2023-03-21,,,,,,,,,2026-12-04
+napari-live-flim,2022-11-09,0.1.1,2023-03-14,,,,,,,,,2026-12-04
+napari-live-recording,2021-10-05,0.3.8,2024-03-16,napari-live-recording,0.3.6,2022-02-02,2,2024-03-16,jacopoabramo jaimergp,,goanpeca,2026-12-04
+napari-locan,2023-10-29,0.7.0,2025-03-17,napari-locan,0.6.0,2023-11-10,1,2025-03-17,sdoose,,sdoose,2026-12-04
+napari-locpix,2023-01-16,0.0.8,2026-11-09,napari-locpix,0.0.3,2023-03-30,5,2024-02-07,jaimergp oubino,,goanpeca,2026-12-04
+napari-locpix2,2026-11-06,0.0.8,2026-11-06,,,,,,,,,2026-12-04
+napari-lumic-cci,2026-11-19,0.1.0,2026-11-23,,,,,,,,,2026-12-04
+napari-macrokit,2023-01-27,0.0.1,2023-01-27,napari-macrokit,0.0.1,2023-03-30,0,,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-macrophage,2026-06-05,0.1.0,2026-09-29,,,,,,,,,2026-12-04
+napari-mAIcrobe,2025-08-01,1.3.0,2026-10-30,,,,,,,,,2026-12-04
+napari-manual-labels-editor,2026-02-22,0.1.4,2026-02-28,,,,,,,,,2026-12-04
+napari-manual-registration,2024-08-13,1.0.1,2026-05-17,,,,,,,,,2026-12-04
+napari-manual-transforms,2022-04-28,0.0.3,2022-04-29,napari-manual-transforms,0.0.3,2022-07-11,0,,jaimergp tlambert03,,goanpeca,2026-12-04
+napari-mask-curator,2026-02-21,0.1.1,2026-02-21,,,,,,,,,2026-12-04
+napari-mask-density,2025-04-11,0.1,2025-04-11,,,,,,,,,2026-12-04
+napari-maskel,2026-08-19,1.3.1,2026-10-08,,,,,,,,,2026-12-04
+napari-maskel-ibex-preprocessing,2026-10-19,0.2.1,2026-10-23,,,,,,,,,2026-12-04
+napari-mass,2025-06-30,0.6.7,2025-06-30,,,,,,,,,2026-12-04
+napari-mat-file-reader,2022-11-01,0.0.2,2022-11-01,napari-mat-file-reader,0.0.2,2023-04-11,0,,jaimergp rjlopez2,,goanpeca,2026-12-04
+napari-mat-images,2020-03-29,0.1.3,2021-06-30,napari-mat-images,0.1.3,2022-02-04,0,,hectormz jaimergp,,goanpeca,2026-12-04
+napari-math,2022-01-18,0.0.1b0,2022-03-29,napari-math,0.0.1b0,2022-01-28,0,,jaimergp,,goanpeca,2026-12-04
+napari-matplotlib,2022-05-02,3.0.2,2025-10-30,napari-matplotlib,3.0.2,2022-06-08,0,,dstansby jaimergp,,goanpeca,2026-12-04
+napari-mclabel,2023-07-09,1.0.1.dev0,2023-07-09,napari-mclabel,1.0.1.dev0,2023-08-02,0,,jaimergp jonasutz,,goanpeca,2026-12-04
+napari-mcp,2025-09-15,0.1.0,2026-03-25,,,,,,,,,2026-12-04
+napari-medical-image-formats,2021-04-24,0.3.8,2022-01-11,napari-medical-image-formats,0.3.8,2022-02-13,0,,jaimergp,,goanpeca,2026-12-04
+napari-melt-pool-tracker,2023-11-02,0.1.3,2025-02-20,napari-melt-pool-tracker,0.1.1,2023-11-18,2,2024-05-28,faymanns jaimergp,,goanpeca,2026-12-04
+napari-memmap-tiff,2025-06-10,1.1.0,2025-06-11,,,,,,,,,2026-12-04
+napari-merge-stardist-masks,2022-08-31,0.1.1,2023-08-08,napari-merge-stardist-masks,0.1.1,2023-12-04,0,,jaimergp,,goanpeca,2026-12-04
+napari-meshio,2023-03-07,0.0.2,2025-11-13,napari-meshio,0.0.2,2023-03-30,0,,GenevieveBuckley jaimergp,,goanpeca,2026-12-04
+napari-meta-tiff,2026-10-15,0.2.1,2026-11-27,,,,,,,,,2026-12-04
+napari-metadata,2026-01-20,0.5.0,2026-10-21,napari-metadata,0.5.0,2026-02-04,0,,carlosmariorr TimMonko,conda-forge/napari,carlosmariorr,2026-12-04
+napari-metroid,2022-03-24,0.0.5,2022-07-20,napari-metroid,0.0.5,2022-08-19,0,,jaimergp zoccoler,,goanpeca,2026-12-04
+napari-micromanager,2021-08-15,0.3.1.post1,2026-05-18,napari-micromanager,0.0.3,2022-02-14,6,2024-03-06,jaimergp tlambert03,,goanpeca,2026-12-04
+napari-micromorph,2025-11-19,0.2.2,2026-07-27,,,,,,,,,2026-12-04
+napari-microplate,2026-07-17,0.2.0,2026-08-31,,,,,,,,,2026-12-04
+napari-microscope,2021-01-22,0.0.3,2021-11-23,napari-microscope,0.0.3,2022-02-23,0,,jaimergp,,goanpeca,2026-12-04
+napari-microscopy-metrics,2026-07-15,1.0.0,2026-07-16,,,,,,,,,2026-12-04
+napari-microtubule-analyzer,2023-10-03,0.0.1a7,2023-10-24,napari-microtubule-analyzer,0.0.1a7,2023-11-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-mlarray,2026-01-30,1.1.0,2026-11-06,,,,,,,,,2026-12-04
+napari-mm3,2022-06-02,0.0.16,2024-05-06,,,,,,,,,2026-12-04
+napari-molecular-cartography-viewer,2026-02-21,0.1.1,2026-02-24,,,,,,,,,2026-12-04
+napari-molecule-reader,2021-12-21,0.1.4,2025-05-12,napari-molecule-reader,0.1.2,2022-01-31,2,2025-05-05,brisvag jaimergp,,goanpeca,2026-12-04
+napari-molseeq,2024-07-25,1.0.8,2025-07-06,,,,,,,,,2026-12-04
+napari-moltrack,2024-05-30,0.1.9,2025-07-15,,,,,,,,,2026-12-04
+napari-morans-i,2026-05-09,1.0,2026-05-09,,,,,,,,,2026-12-04
+napari-morphodynamics,2023-11-08,0.1.2,2024-01-22,napari-morphodynamics,0.1.1,2023-12-09,1,2024-01-22,jaimergp,,goanpeca,2026-12-04
+napari-mouse-controls,2021-10-30,0.1.3,2022-01-01,napari-mouse-controls,0.1.3,2022-02-04,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-mouse-tumour-annotation,2026-03-17,0.1.0,2026-03-17,,,,,,,,,2026-12-04
+napari-mrcfile-handler,2021-08-30,0.0.6,2021-09-01,napari-mrcfile-handler,0.0.6,2022-02-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-mrcfile-reader,2020-10-17,0.2.0,2023-06-08,napari-mrcfile-reader,0.2.0,2022-01-31,0,,alisterburt jaimergp,,goanpeca,2026-12-04
+napari-multi-channel-surface,2025-11-12,0.0.3,2025-11-12,,,,,,,,,2026-12-04
+napari-multitask,2021-12-06,0.0.2,2021-12-13,napari-multitask,0.0.2,2022-02-24,0,,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-musa,2025-11-10,1.0.0,2025-11-10,,,,,,,,,2026-12-04
+napari-myelin-quantifier,2026-02-06,1.3.1,2026-05-12,,,,,,,,,2026-12-04
+napari-mzarr,2023-06-02,0.0.3,2023-09-26,napari-mzarr,0.0.3,2023-10-23,0,,jaimergp,,goanpeca,2026-12-04
+napari-n2v,2022-10-24,0.1.1,2023-08-29,napari-n2v,0.1.1,2022-12-30,0,,jaimergp jdeschamps tomburke-rse,,goanpeca,2026-12-04
+napari-n5,2026-06-26,0.1.1,2026-06-26,,,,,,,,,2026-12-04
+napari-nanopyx,2023-05-10,0.2.10,2026-03-03,,,,,,,,,2026-12-04
+napari-napari,2023-04-23,0.0.1,2023-04-23,napari-napari,0.0.1,2023-08-01,0,,jaimergp,,goanpeca,2026-12-04
+napari-nasa-samples,2022-07-12,0.0.5,2022-07-16,napari-nasa-samples,0.0.5,2022-08-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-nD-annotator,2022-06-01,0.3.5,2026-10-09,napari-nd-annotator,0.3.5,2022-07-11,0,,bauerdavid jaimergp,,goanpeca,2026-12-04
+napari-nd-cropper,2022-01-12,0.1.3,2022-01-12,napari-nd-cropper,0.1.3,2022-03-06,0,,jaimergp,,goanpeca,2026-12-04
+napari-nd2,2026-11-13,0.1.1,2026-11-13,,,,,,,,,2026-12-04
+napari-nd2-folder-viewer,2022-08-02,0.0.13,2023-02-01,napari-nd2-folder-viewer,0.0.13,2022-08-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-nd2-loader,2026-11-26,0.1.0,2026-11-26,,,,,,,,,2026-12-04
+napari-nd2-spectral-ome-zarr,2026-03-22,1.5.1,2026-04-24,,,,,,,,,2026-12-04
+napari-ndev,2023-01-31,0.11.8,2025-08-04,napari-ndev,0.5.0,2023-03-30,41,2024-01-11,jaimergp TimMonko,,goanpeca,2026-12-04
+napari-ndtiffs,2020-05-06,0.2.1,2023-03-29,napari-ndtiffs,0.1.2,2022-01-27,1,2023-03-29,jaimergp tlambert03,,goanpeca,2026-12-04
+napari-nibabel,2023-02-10,0.1.0,2023-02-10,napari-nibabel,0.1.0,2023-04-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-nifti,2023-04-18,1.0.0,2026-11-06,napari-nifti,0.0.12,2023-04-19,8,2024-08-12,jaimergp Karol-G,,goanpeca,2026-12-04
+napari-nifti-viewer,2025-06-28,0.1.2,2025-06-28,,,,,,,,,2026-12-04
+napari-nikon-nd2,2021-02-03,0.2.1,2026-11-09,napari-nikon-nd2,0.1.3,2022-02-07,2,2026-08-27,cwood1967 jaimergp,,goanpeca,2026-12-04
+napari-nlm,2022-07-25,0.0.4,2022-07-26,napari-nlm,0.0.4,2023-07-13,0,,jaimergp maweigert,,goanpeca,2026-12-04
+napari-nninteractive,2025-03-11,2.5.4,2026-09-21,,,,,,,,,2026-12-04
+napari-noise2vst,2025-08-03,0.1.1,2025-08-04,,,,,,,,,2026-12-04
+napari-nord,2026-10-26,0.1.0,2026-10-26,,,,,,,,,2026-12-04
+napari-npifile,2026-03-14,0.2.0,2026-03-17,,,,,,,,,2026-12-04
+napari-nucleaizer,2021-09-08,0.2.5,2023-09-01,,,,,,,,,2026-12-04
+napari-nucleation-analyzer,2026-08-20,1.0.1,2026-08-20,,,,,,,,,2026-12-04
+napari-nuclephaser,2025-04-02,0.5.0,2026-09-20,,,,,,,,,2026-12-04
+napari-nyxus,2023-05-05,0.2.1,2024-12-30,napari-nyxus,0.2.0,2024-11-20,1,2024-12-30,jaimergp,,goanpeca,2026-12-04
+napari-obj,2023-04-05,1.0.0,2023-04-05,napari-obj,1.0.0,2023-04-12,0,,jaimergp leoguignard,,goanpeca,2026-12-04
+napari-omaas,2022-08-09,1.0.4,2025-03-06,napari-omaas,0.1.3,2022-08-18,5,2025-01-29,jaimergp rjlopez2,,goanpeca,2026-12-04
+napari-ome-arrow,2025-11-15,0.0.6,2026-06-21,,,,,,,,,2026-12-04
+napari-ome-zarr,2021-06-14,0.11.0,2026-10-07,napari-ome-zarr,0.11.0,2022-02-02,0,,jaimergp jburel jo-mueller joshmoore will-moore,,goanpeca,2026-12-04
+napari-ome-zarr-navigator,2024-07-19,0.5.0,2026-11-16,,,,,,,,,2026-12-04
+napari-omero,2020-06-24,0.6.0,2025-12-02,napari-omero,0.6.0,2022-04-01,0,,jaimergp jo-mueller psobolewskiPhD tlambert03,,goanpeca,2026-12-04
+napari-omero-downloader-cci,2025-09-04,0.4.6,2025-11-26,,,,,,,,,2026-12-04
+napari-open-ctc,2024-06-03,0.1.2,2024-06-03,,,,,,,,,2026-12-04
+napari-openfibsem,2023-09-22,0.1.5,2024-02-01,,,,,,,,,2026-12-04
+napari-openreadout,2026-10-03,0.4.0,2026-10-18,,,,,,,,,2026-12-04
+napari-opt-handler,2024-07-03,0.0.3,2024-07-03,,,,,,,,,2026-12-04
+napari-organoid-counter,2022-04-13,0.2.14,2026-08-21,napari-organoid-counter,0.2.14,2023-10-29,0,,christinab12 francesco-campi jaimergp,,goanpeca,2026-12-04
+napari-orientation,2025-10-10,0.1.6,2026-03-12,,,,,,,,,2026-12-04
+napari-ortho,2026-02-18,0.0.1,2026-02-18,,,,,,,,,2026-12-04
+napari-orthogonal-views,2025-10-15,0.5.0,2026-09-11,,,,,,,,,2026-12-04
+napari-owncloud,2022-11-16,0.1.2,2022-11-19,napari-owncloud,0.1.2,2023-04-21,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-padbound,2026-03-15,0.3.0,2026-04-06,,,,,,,,,2026-12-04
+napari-parallel,2023-09-20,0.0.2,2023-09-24,napari-parallel,0.0.2,2023-10-29,0,,jaimergp,,goanpeca,2026-12-04
+napari-patchcreator,2022-08-23,0.1.4,2022-08-24,napari-patchcreator,0.1.4,2023-04-13,0,,jaimergp,,goanpeca,2026-12-04
+napari-pdf-reader,2021-11-05,0.0.1a3,2021-11-05,napari-pdf-reader,0.0.1a3,2022-02-17,0,,jaimergp krentzd,,goanpeca,2026-12-04
+napari-pdr,2026-06-26,0.1.1,2026-06-26,,,,,,,,,2026-12-04
+napari-pdr-reader,2022-07-14,0.0.1,2022-07-14,napari-pdr-reader,0.0.1,2022-08-19,0,,jaimergp,,goanpeca,2026-12-04
+napari-persistent-homology,2026-06-01,0.1.5,2026-06-01,,,,,,,,,2026-12-04
+napari-phasors,2024-11-22,0.9.0,2026-11-08,napari-phasors,0.9.0,2026-07-16,0,,bruno-pannunzio,,bruno-pannunzio,2026-12-04
+napari-PHILOW,2022-05-02,0.2.0,2024-05-20,napari-philow,0.2.0,2022-08-18,0,,hiroalchem jaimergp,,goanpeca,2026-12-04
+napari-PICASSO,2022-06-01,0.3.0,2022-06-29,napari-picasso,0.3.0,2022-07-07,0,,jaimergp krpandit,,goanpeca,2026-12-04
+napari-piscis,2025-11-28,0.1.22,2026-01-20,,,,,,,,,2026-12-04
+napari-pitcount-cfim,2025-04-24,1.0.0,2025-06-04,,,,,,,,,2026-12-04
+napari-pixel-correction,2022-09-19,0.1.4,2022-09-21,,,,,,,,,2026-12-04
+napari-PixSeq,2024-02-29,1.0.3,2024-05-21,,,,,,,,,2026-12-04
+napari-plot,2022-01-09,0.5.0,2026-12-04,napari-plot,0.1.5,2022-02-04,6,2025-10-27,jaimergp lukasz-migas,,goanpeca,2026-12-04
+napari-plot-profile,2021-08-20,0.2.2,2022-10-05,napari-plot-profile,0.2.2,2022-02-05,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-plugin-search,2021-08-21,0.1.4,2023-01-04,napari-plugin-search,0.1.3,2022-02-04,1,2023-01-04,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-plugin-test-ferrinm,2025-12-23,0.6.0,2025-12-23,,,,,,,,,2026-12-04
+napari-point-proofread,2026-11-04,0.4.1,2026-11-24,,,,,,,,,2026-12-04
+napari-points2regions,2024-01-26,0.0.2,2024-01-26,,,,,,,,,2026-12-04
+napari-pointslayer-projection,2023-02-14,0.0.2,2023-02-14,napari-pointslayer-projection,0.0.2,2023-04-12,0,,gatoniel jaimergp,,goanpeca,2026-12-04
+napari-potential-field-navigation,2024-02-02,0.1.1,2024-02-02,,,,,,,,,2026-12-04
+napari-power-spectrum,2022-04-08,0.0.6,2022-04-22,napari-power-spectrum,0.0.6,2022-06-16,0,,GiorgiaTortora jaimergp,,goanpeca,2026-12-04
+napari-power-widgets,2022-11-11,0.0.1,2022-11-11,napari-power-widgets,0.0.1,2022-11-27,0,,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-pram,2022-04-29,0.1.3,2022-05-03,napari-pram,0.1.3,2022-07-06,0,,jaimergp,,goanpeca,2026-12-04
+napari-prism,2024-11-14,0.1.7,2025-08-29,,,,,,,,,2026-12-04
+napari-process-points-and-surfaces,2022-02-05,0.5.0,2023-04-09,napari-process-points-and-surfaces,0.5.0,2023-04-13,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-profilometry,2026-10-13,0.1.1,2026-10-13,,,,,,,,,2026-12-04
+napari-proofread-brainbow,2022-08-30,0.3.3,2026-11-04,napari-proofread-brainbow,0.3.0,2023-04-11,2,2025-06-23,jaimergp,,goanpeca,2026-12-04
+napari-properties-plotter,2021-05-26,0.2.2,2021-12-01,napari-properties-plotter,0.2.2,2022-01-28,0,,brisvag jaimergp,,goanpeca,2026-12-04
+napari-properties-viewer,2021-04-28,0.0.2,2021-06-30,napari-properties-viewer,0.0.2,2022-02-10,0,,jaimergp,,goanpeca,2026-12-04
+napari-psf-analysis,2022-03-30,1.2.0,2026-04-27,napari-psf-analysis,0.1.2,2022-07-07,15,2022-07-26,jaimergp tibuch,,goanpeca,2026-12-04
+napari-psf-simulator,2022-04-14,0.3.1,2023-10-31,napari-psf-simulator,0.3.1,2022-07-07,0,,andreabassi78 jaimergp,,goanpeca,2026-12-04
+napari-psfgenerator,2025-02-05,0.4.1,2025-10-23,,,,,,,,,2026-12-04
+napari-pssr,2022-11-18,0.1,2022-11-18,napari-pssr,0.1,2023-04-18,0,,jaimergp pattonw,,goanpeca,2026-12-04
+napari-pyav,2024-10-05,0.2.0,2026-12-02,,,,,,,,,2026-12-04
+napari-pyclesperanto-assistant,2020-12-19,0.25.0,2024-10-22,napari-pyclesperanto-assistant,0.22.1,2022-04-01,3,2024-10-18,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-pymeshlab,2022-01-14,0.0.6,2024-07-31,napari-pymeshlab,0.0.6,2025-07-15,0,,goanpeca zacsimile,,goanpeca,2026-12-04
+napari-pystackreg,2022-07-07,0.1.4,2023-01-15,napari-pystackreg,0.1.4,2022-07-18,0,,glichtner jaimergp,,goanpeca,2026-12-04
+napari-pyvertexmodel,2026-04-09,0.0.1a0,2026-04-09,,,,,,,,,2026-12-04
+napari-qrcode,2023-02-21,0.0.1,2023-02-21,napari-qrcode,0.0.1,2023-03-30,0,,jaimergp kephale,,goanpeca,2026-12-04
+napari-qrcode-barcode-scanner,2026-11-22,0.1.2,2026-11-27,,,,,,,,,2026-12-04
+napari-quantem,2026-08-10,0.1.0,2026-08-10,,,,,,,,,2026-12-04
+napari-quoll,2022-08-26,0.0.1,2022-08-26,,,,,,,,,2026-12-04
+napari-racc,2026-05-29,0.5.0,2026-11-04,,,,,,,,,2026-12-04
+napari-reco-plugin,2026-04-03,0.2.0,2026-11-26,,,,,,,,,2026-12-04
+napari-relax,2026-09-24,0.1.0,2026-09-24,,,,,,,,,2026-12-04
+napari-rembg,2023-09-28,0.0.7,2024-02-17,napari-rembg,0.0.7,2023-11-18,0,,jaimergp MalloryWittwer,,goanpeca,2026-12-04
+napari-result-stack,2023-01-27,0.0.1,2023-01-27,napari-result-stack,0.0.1,2023-04-04,0,,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-resview,2026-02-26,0.1.6,2026-09-08,,,,,,,,,2026-12-04
+napari-rioxarray,2022-09-01,0.0.1,2022-09-01,napari-rioxarray,0.0.1,2023-04-12,0,,AndrewAnnex jaimergp,,goanpeca,2026-12-04
+napari-roi,2021-11-19,0.1.8,2023-02-17,napari-roi,0.1.8,2022-01-31,0,,jaimergp jwindhager,,goanpeca,2026-12-04
+napari-roi-manager,2024-02-25,0.0.6,2025-08-03,,,,,,,,,2026-12-04
+napari-roi-registration,2022-05-04,0.1.4,2023-12-13,napari-roi-registration,0.1.3,2022-06-16,1,2023-12-13,GiorgiaTortora jaimergp,,goanpeca,2026-12-04
+napari-rosettasciio,2026-01-19,0.1.1,2026-01-20,,,,,,,,,2026-12-04
+napari-roxas-ai,2025-05-17,0.2.1,2026-10-12,,,,,,,,,2026-12-04
+napari-sairyscan,2022-06-03,0.0.2,2022-06-07,,,,,,,,,2026-12-04
+napari-sam,2023-04-06,0.4.13,2023-08-02,napari-sam,0.4.13,2023-05-05,0,,jaimergp Karol-G,,goanpeca,2026-12-04
+napari-sam2long,2025-04-14,1.0.3,2025-04-22,,,,,,,,,2026-12-04
+napari-sam3-assistant,2026-04-18,5.5.0,2026-11-13,,,,,,,,,2026-12-04
+napari-SAM4IS,2023-04-28,1.2.0,2026-08-19,napari-sam4is,1.2.0,2023-05-05,0,,hiroalchem jaimergp,,goanpeca,2026-12-04
+napari-samv2,2024-10-08,0.1.3,2025-09-25,,,,,,,,,2026-12-04
+napari-save-transformed,2024-07-02,0.0.3,2026-02-10,,,,,,,,,2026-12-04
+napari-saveas-dtype,2026-04-14,0.0.1,2026-04-14,,,,,,,,,2026-12-04
+napari-sc3D-viewer,2022-06-21,2.0.0,2025-10-22,napari-sc3d-viewer,1.0.0,2022-08-18,3,2023-07-24,jaimergp leoguignard,,goanpeca,2026-12-04
+napari-script-editor,2021-11-06,0.2.10,2023-07-08,napari-script-editor,0.2.10,2022-02-14,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-sdeconv,2021-09-02,1.0.1,2022-07-06,napari-sdeconv,0.1.0,2022-02-13,1,2022-07-06,jaimergp,,goanpeca,2026-12-04
+napari-sediment,2024-09-23,0.5.3,2026-04-27,,,,,,,,,2026-12-04
+napari-seedseg,2023-05-09,0.0.2,2023-05-09,napari-seedseg,0.0.2,2023-08-03,0,,jaimergp,,goanpeca,2026-12-04
+napari-segmencolo,2026-07-27,0.1.4,2026-07-29,,,,,,,,,2026-12-04
+napari-segment,2022-10-05,0.3.12,2023-09-01,napari-segment,0.3.12,2023-04-23,0,,jaimergp,,goanpeca,2026-12-04
+napari-segment-anything,2023-04-05,0.1.4,2023-04-19,napari-segment-anything,0.1.4,2023-05-05,0,,jaimergp,,goanpeca,2026-12-04
+napari-segment-anything-2,2024-07-30,0.0.1,2024-07-30,,,,,,,,,2026-12-04
+napari-segment-blobs-and-things-with-membranes,2021-09-25,0.3.12,2024-10-25,napari-segment-blobs-and-things-with-membranes,0.3.11,2022-02-05,1,2024-10-25,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-segment-everything,2024-04-01,0.1.7,2025-11-08,,,,,,,,,2026-12-04
+napari-segmentation-overlap-filter,2024-06-24,0.0.1,2024-06-24,,,,,,,,,2026-12-04
+napari-segmentation-toolbox,2025-12-12,0.0.7,2026-03-06,,,,,,,,,2026-12-04
+napari-segselect,2025-01-31,0.1.3,2025-02-06,,,,,,,,,2026-12-04
+napari-serialcellpose,2022-07-28,0.5.1,2026-04-01,napari-serialcellpose,0.2.2,2023-12-04,4,2025-07-22,jaimergp,,goanpeca,2026-12-04
+napari-serverkit,2025-01-07,0.1.2,2025-12-08,,,,,,,,,2026-12-04
+napari-shape-odyssey,2023-08-31,0.1.1,2024-01-02,,,,,,,,,2026-12-04
+napari-sif-reader,2022-11-03,0.0.2,2023-10-31,napari-sif-reader,0.0.2,2023-04-11,0,,jaimergp rjlopez2,,goanpeca,2026-12-04
+napari-sift-registration,2022-07-27,0.1.2,2022-07-27,napari-sift-registration,0.1.2,2022-08-18,0,,jaimergp,,goanpeca,2026-12-04
+napari-sigma,2026-09-01,0.0.6,2026-09-11,,,,,,,,,2026-12-04
+napari-signal-classifier,2025-11-26,0.0.1,2025-11-26,,,,,,,,,2026-12-04
+napari-signal-selector,2023-10-17,0.1.2,2025-11-25,napari-signal-selector,0.0.3,2023-10-29,6,2024-10-10,jaimergp zoccoler,,goanpeca,2026-12-04
+napari-sim-processor,2022-05-04,0.1.1,2023-11-01,napari-sim-processor,0.1.1,2022-07-07,0,,andreabassi78 jaimergp,,goanpeca,2026-12-04
+napari-simple-orthoviewer,2024-10-08,0.0.5,2024-10-28,,,,,,,,,2026-12-04
+napari-simple-tracker,2026-04-08,1.1.8,2026-04-08,,,,,,,,,2026-12-04
+napari-simpleannotate,2023-10-29,0.1.6,2026-06-18,napari-simpleannotate,0.1.5,2023-11-18,1,2026-06-18,hiroalchem jaimergp,,goanpeca,2026-12-04
+napari-simpleitk-image-processing,2021-11-28,0.4.9,2024-10-10,napari-simpleitk-image-processing,0.4.9,2022-02-05,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-sketchpose,2023-11-07,0.1.8,2023-12-08,,,,,,,,,2026-12-04
+napari-skimage,2024-05-29,0.7.3,2026-11-03,napari-skimage,0.7.3,2024-09-19,0,,guiwitz,,guiwitz,2026-12-04
+napari-skimage-regionprops,2021-06-07,0.10.1,2023-05-19,napari-skimage-regionprops,0.10.1,2022-02-02,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-skopkit,2026-11-10,0.1.0.dev0,2026-11-10,,,,,,,,,2026-12-04
+napari-solarized,2023-01-23,0.1.1,2023-01-23,napari-solarized,0.1.1,2023-03-30,0,,aganders3 jaimergp,,goanpeca,2026-12-04
+napari-spacetx-explorer,2021-09-28,0.1.8,2021-12-10,napari-spacetx-explorer,0.1.8,2022-02-10,0,,jaimergp sebgoti,,goanpeca,2026-12-04
+napari-spam,2026-05-08,0.0.13,2026-10-05,,,,,,,,,2026-12-04
+napari-spatial-correlation-plotter,2024-08-13,1.0.1,2026-05-17,,,,,,,,,2026-12-04
+napari-spatial-omics,2021-12-10,0.0.8,2021-12-12,napari-spatial-omics,0.0.8,2022-02-13,0,,jaimergp,,goanpeca,2026-12-04
+napari-spatialdata,2022-07-06,0.7.4,2026-11-17,napari-spatialdata,0.7.1,2022-08-18,3,2026-07-02,giovp jaimergp LucaMarconato melonora,,goanpeca,2026-12-04
+napari-splinebox,2024-10-01,0.0.5a0,2026-05-27,,,,,,,,,2026-12-04
+napari-splinedist,2022-10-18,0.3.1,2022-10-31,napari-splinedist,0.3.1,2023-11-18,0,,DerThorsten jaimergp,,goanpeca,2026-12-04
+napari-splineit,2022-07-05,0.3.0,2022-10-24,napari-splineit,0.3.0,2022-07-11,0,,DerThorsten jaimergp,,goanpeca,2026-12-04
+napari-spofi,2024-02-07,0.0.4,2026-05-15,,,,,,,,,2026-12-04
+napari-spotiflow,2024-02-02,0.4.5,2026-05-19,,,,,,,,,2026-12-04
+napari-spreadsheet,2022-08-28,0.0.4,2023-04-16,napari-spreadsheet,0.0.4,2023-12-08,0,,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-sprout,2026-11-10,1.1.0,2026-11-10,,,,,,,,,2026-12-04
+napari-stable-diffusion,2022-10-27,0.1.1,2023-07-03,napari-stable-diffusion,0.1.1,2023-04-17,0,,jaimergp kephale,,goanpeca,2026-12-04
+napari-steinpose,2022-11-17,0.1.0,2022-11-17,napari-steinpose,0.1.0,2023-12-09,0,,jaimergp,,goanpeca,2026-12-04
+napari-stitcher,2024-10-18,0.2.1,2026-11-28,,,,,,,,,2026-12-04
+napari-stl-exporter,2021-10-06,0.1.5,2023-07-04,napari-stl-exporter,0.1.5,2022-02-02,0,,jaimergp jo-mueller,,goanpeca,2026-12-04
+napari-storm,2026-08-25,3.3.0,2026-11-19,,,,,,,,,2026-12-04
+napari-stracking,2021-08-11,0.1.10,2024-06-05,napari-stracking,0.1.9,2022-08-18,1,2024-06-05,jaimergp,,goanpeca,2026-12-04
+napari-stream,2025-12-02,0.1.2,2025-12-19,,,,,,,,,2026-12-04
+napari-stress,2022-06-02,0.4.2,2025-06-13,napari-stress,0.3.2,2023-12-08,8,2024-02-04,jaimergp jo-mueller,,goanpeca,2026-12-04
+napari-subboxer,2021-11-22,0.0.1,2021-11-22,napari-subboxer,0.0.1,2022-02-02,0,,alisterburt jaimergp,,goanpeca,2026-12-04
+napari-superres,2023-06-29,0.1.1,2023-08-08,napari-superres,0.1.1,2023-12-09,0,,jaimergp RoccoDAnt,,goanpeca,2026-12-04
+napari-svetlana,2022-11-22,1.6.1,2025-04-07,,,,,,,,,2026-12-04
+napari-svg,2020-04-13,0.2.1,2025-01-14,napari-svg,0.2.1,2020-05-10,0,,jni sofroniewn,conda-forge/napari,jni,2026-12-04
+napari-swc-editor,2024-12-03,0.0.5,2025-01-05,,,,,,,,,2026-12-04
+napari-swc-reader,2024-11-14,0.1.3,2024-11-14,,,,,,,,,2026-12-04
+napari-synaptogram,2025-11-06,0.0.4,2026-06-10,,,,,,,,,2026-12-04
+napari-tabu,2021-10-14,0.1.5,2022-01-01,napari-tabu,0.1.5,2022-02-02,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-tapenade-processing,2024-08-13,1.0.2,2026-05-17,,,,,,,,,2026-12-04
+napari-tardis-em,2024-07-22,0.3.25,2026-08-02,,,,,,,,,2026-12-04
+napari-text-layer,2021-10-30,0.1.2,2021-12-13,napari-text-layer,0.1.2,2022-01-29,0,,hanjinliu jaimergp,,goanpeca,2026-12-04
+napari-tiff,2024-02-14,0.1.6,2026-07-14,napari-tiff,0.1.6,2025-05-28,0,,DragaDoncila jni psobolewskiPhD,conda-forge/napari,psobolewskiPhD,2026-12-04
+napari-tiledb-bioimg,2023-05-12,0.0.1,2023-05-12,napari-tiledb-bioimg,0.0.1,2023-12-08,0,,jaimergp ktsitsi Shelnutt2,,goanpeca,2026-12-04
+napari-tiler,2021-12-13,0.1.0,2026-01-05,napari-tiler,0.0.9,2022-02-17,1,2026-01-05,jaimergp tdmorello,,goanpeca,2026-12-04
+napari-time-series-plotter,2021-12-01,0.0.6,2023-07-25,napari-time-series-plotter,0.0.6,2022-02-01,0,,Chris-N-K jaimergp,,goanpeca,2026-12-04
+napari-time-slicer,2021-11-12,0.5.0,2023-11-12,napari-time-slicer,0.5.0,2022-02-02,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-timelapse-processor,2024-07-15,0.1.1,2025-06-16,,,,,,,,,2026-12-04
+napari-timeseries-opener-plugin,2022-02-28,0.1.8,2022-10-04,napari-timeseries-opener-plugin,0.1.8,2022-07-05,0,,jaimergp,,goanpeca,2026-12-04
+napari-timestamper,2023-09-01,0.7.0,2026-11-09,napari-timestamper,0.6.0,2025-04-28,1,2026-11-09,bgraedel,,bgraedel,2026-12-04
+napari-tissuumaps,2021-09-02,1.1.2,2022-08-05,napari-tissuumaps,0.2.0,2022-02-10,1,2022-08-05,jaimergp npielawski,,goanpeca,2026-12-04
+napari-tmidas,2025-03-05,0.6.3,2026-11-26,,,,,,,,,2026-12-04
+napari-tomocube-data-viewer,2023-03-06,2024.10.0,2024-10-15,napari-tomocube-data-viewer,2024.10.0,2023-04-19,0,,ehgus jaimergp,,goanpeca,2026-12-04
+napari-tomotwin,2023-03-24,0.4.1,2024-10-02,napari-tomotwin,0.2.5,2023-04-05,4,2023-12-14,jaimergp thorstenwagner,,goanpeca,2026-12-04
+napari-TopoStats,2026-02-25,0.0.3,2026-02-26,,,,,,,,,2026-12-04
+napari-toska,2024-07-08,0.2.2,2025-06-11,,,,,,,,,2026-12-04
+napari-tracing,2023-04-23,1.0.2,2024-02-13,,,,,,,,,2026-12-04
+napari-track-edit,2026-09-26,1.1.0,2026-10-08,,,,,,,,,2026-12-04
+napari-trackastra,2024-05-30,0.2.2,2026-07-13,,,,,,,,,2026-12-04
+napari-trackpy,2023-11-07,0.3.0,2023-11-09,napari-trackpy,0.3.0,2023-11-08,0,,rhoitink,,rhoitink,2026-12-04
+napari-tracks-reader,2021-05-11,0.1.3,2021-05-26,napari-tracks-reader,0.1.3,2022-02-11,0,,jaimergp,,goanpeca,2026-12-04
+napari-training-assistant,2026-05-03,0.3.0,2026-05-03,,,,,,,,,2026-12-04
+napari-trait2d,2022-07-09,0.1.4,2022-07-21,napari-trait2d,0.1.4,2022-08-18,0,,jacopoabramo jaimergp,,goanpeca,2026-12-04
+napari-tree-rings,2025-08-11,0.1.5,2025-08-26,,,,,,,,,2026-12-04
+napari-turbobox,2026-10-01,0.1.2,2026-12-02,,,,,,,,,2026-12-04
+napari-turing,2022-08-08,1.0.0,2026-03-06,napari-turing,0.3.2,2022-08-19,1,2026-03-06,jaimergp leoguignard,,goanpeca,2026-12-04
+napari-tyssue,2022-10-20,0.1.3,2026-06-07,napari-tyssue,0.1.2,2023-04-18,1,2026-06-07,jaimergp kephale,,goanpeca,2026-12-04
+napari-ufish,2023-09-30,0.0.1,2023-09-30,napari-ufish,0.0.1,2023-11-20,0,,jaimergp,,goanpeca,2026-12-04
+napari-ui-tracer,2023-03-14,0.1.2,2023-04-13,napari-ui-tracer,0.1.2,2023-03-23,0,,dalthviz,,dalthviz,2026-12-04
+napari-umap,2022-11-01,0.0.1,2022-11-01,,,,,,,,,2026-12-04
+napari-unet,2025-10-09,1.0.0,2025-10-09,,,,,,,,,2026-12-04
+napari-unet-assistant,2026-05-03,0.6.5,2026-05-21,,,,,,,,,2026-12-04
+napari-unicell,2022-11-12,0.0.1.post3,2022-11-12,napari-unicell,0.0.1.post3,2023-04-24,0,,jaimergp,,goanpeca,2026-12-04
+napari-UniSPAC,2025-02-07,1.1.0,2026-06-18,,,,,,,,,2026-12-04
+napari-update-checker,2024-12-23,0.1.0,2024-12-23,napari-update-checker,0.1.0,2024-12-29,0,,jaimergp,,goanpeca,2026-12-04
+napari-utrack-loader,2024-05-31,0.0.1,2024-05-31,,,,,,,,,2026-12-04
+napari-validate-random-label-predictions,2022-11-23,0.0.1,2022-11-23,napari-validate-random-label-predictions,0.0.1,2023-04-17,0,,jaimergp,,goanpeca,2026-12-04
+napari-vascilia,2024-06-28,1.4.0,2025-09-08,,,,,,,,,2026-12-04
+napari-vector-graphics,2025-01-02,0.1.0,2025-01-02,,,,,,,,,2026-12-04
+napari-vectorizer,2025-02-28,0.0.5,2025-03-25,,,,,,,,,2026-12-04
+napari-vedo-bridge,2023-07-03,0.3.0,2025-06-13,napari-vedo-bridge,0.0.4,2023-08-02,5,2024-07-19,jaimergp jo-mueller,,goanpeca,2026-12-04
+napari-vemseg,2023-03-14,0.0.9,2023-03-15,,,,,,,,,2026-12-04
+napari-vesicles-segmentation,2022-07-08,0.0.1,2022-07-08,napari-vesicles-segmentation,0.0.1,2022-08-18,0,,alexisjapas jaimergp,,goanpeca,2026-12-04
+napari-video-cvdask,2022-02-24,0.2.1,2022-02-25,,,,,,,,,2026-12-04
+napari-vipp,2026-06-25,0.16.0a12,2026-12-01,,,,,,,,,2026-12-04
+napari-virtual-reader,2026-11-05,0.0.4,2026-11-23,,,,,,,,,2026-12-04
+napari-vizsla,2026-09-05,0.3.0,2026-10-21,,,,,,,,,2026-12-04
+napari-vodex,2023-01-04,1.0.12,2023-04-17,napari-vodex,1.0.12,2023-04-17,0,,jaimergp LemonJust,,goanpeca,2026-12-04
+napari-volkcell,2026-11-29,0.1.0,2026-11-29,,,,,,,,,2026-12-04
+napari-volume-spin,2026-08-24,0.1.1,2026-08-24,,,,,,,,,2026-12-04
+napari-voxtell,2025-12-27,0.2.0,2026-09-28,,,,,,,,,2026-12-04
+napari-workflow-inspector,2021-12-04,0.2.2,2022-05-15,napari-workflow-inspector,0.2.2,2022-02-05,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-workflow-optimizer,2021-12-24,0.1.4,2022-04-15,napari-workflow-optimizer,0.1.4,2022-02-14,0,,haesleinhuepf jaimergp,,goanpeca,2026-12-04
+napari-workshop-browser,2023-07-05,0.0.3,2023-10-17,napari-workshop-browser,0.0.3,2023-07-17,0,,jaimergp kephale,,goanpeca,2026-12-04
+napari-workshop-plugin,2023-09-06,1.0.4,2023-09-18,,,,,,,,,2026-12-04
+napari-worm-neuron-annotator,2026-07-30,0.4.5,2026-10-30,,,,,,,,,2026-12-04
+napari-wsi,2023-02-01,1.3.0,2025-11-25,napari-wsi,1.3.0,2023-03-30,0,,jaimergp pmplewa,,goanpeca,2026-12-04
+napari-wsireg,2022-04-27,0.1.2,2022-08-16,,,,,,,,,2026-12-04
+napari-xgboost,2024-07-05,0.1.0,2024-07-05,,,,,,,,,2026-12-04
+napari-yapic-prediction,2021-04-19,0.2.0,2022-02-04,napari-yapic-prediction,0.2.0,2022-02-11,0,,jaimergp pranjaldhole,,goanpeca,2026-12-04
+napari-yolo5-mitosis-detector,2023-12-15,0.0.1,2023-12-15,,,,,,,,,2026-12-04
+napari-yolopt,2026-02-23,0.4.4,2026-09-10,,,,,,,,,2026-12-04
+napari-yolov5,2021-12-29,0.2.14,2022-10-26,napari-yolov5,0.2.13,2022-05-16,1,2022-10-26,jaimergp rdemets,,goanpeca,2026-12-04
+napari-zarrnii,2026-07-16,0.1.0,2026-07-16,,,,,,,,,2026-12-04
+napari-zelda,2021-10-17,0.1.14,2026-11-26,napari-zelda,0.1.12,2022-02-10,2,2026-11-25,jaimergp,,goanpeca,2026-12-04
+napari-zenapi-streaming,2026-11-01,0.0.5,2026-11-25,,,,,,,,,2026-12-04
+napari-zplane-depth-colorizer,2024-10-14,1.0.1,2025-01-29,,,,,,,,,2026-12-04
+napari-zulip,2023-04-22,0.0.2,2023-04-22,napari-zulip,0.0.2,2023-05-05,0,,jaimergp,,goanpeca,2026-12-04
+napari_video,2021-02-27,0.2.13,2025-08-20,napari_video,0.2.13,2022-02-05,0,,jaimergp postpop,,goanpeca,2026-12-04
+napasserelle,2026-07-15,1.2.0,2026-07-15,,,,,,,,,2026-12-04
+napping,2021-02-02,0.2.4,2023-02-17,,,,,,,,,2026-12-04
+natari,2021-10-17,0.2.7,2021-12-22,natari,0.2.7,2022-02-02,0,,goanpeca haesleinhuepf jaimergp,,goanpeca,2026-12-04
+ndev-sampledata,2025-07-05,0.0.3,2025-07-07,,,,,,,,,2026-12-04
+ndev-settings,2025-09-04,0.4.2,2026-04-04,,,,,,,,,2026-12-04
+ndev-themes,2025-08-29,0.1.1,2026-01-28,,,,,,,,,2026-12-04
+ndev-workflows,2025-12-22,0.0.1,2025-12-22,,,,,,,,,2026-12-04
+ndevio,2025-10-14,0.10.0,2026-09-02,,,,,,,,,2026-12-04
+nellie,2024-03-21,1.0.4,2026-05-06,,,,,,,,,2026-12-04
+neuro-sam,2026-02-02,0.1.18,2026-05-27,,,,,,,,,2026-12-04
+neurofly,2024-10-30,0.1.4,2025-04-03,,,,,,,,,2026-12-04
+neurogenesis-napari,2025-07-29,0.1.0a2,2025-12-07,,,,,,,,,2026-12-04
+nfinder,2021-12-06,0.3,2022-02-05,nfinder,0.3,2022-02-04,0,,goanpeca jaimergp santi-rodriguez,,goanpeca,2026-12-04
+NuPatch3D,2026-11-09,1.0.0b1,2026-11-09,,,,,,,,,2026-12-04
+Offset-Subtraction,2022-01-13,0.0.5,2022-01-13,offset-subtraction,0.0.5,2022-02-10,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+okapi-em,2022-10-19,0.0.10,2023-08-14,okapi-em,0.0.4,2023-04-04,6,2022-11-10,goanpeca jaimergp,,goanpeca,2026-12-04
+ome-zarrpari,2026-03-11,1.1.1,2026-11-24,ome-zarrpari,1.0.2,2026-03-17,2,2026-11-24,dstansby,,dstansby,2026-12-04
+omero-annotate-ai,2025-09-25,0.5.2,2026-11-08,,,,,,,,,2026-12-04
+openuc2-processor,2026-07-05,0.1.1,2026-09-10,,,,,,,,,2026-12-04
+orchardseg,2025-09-10,0.0.2,2025-09-11,,,,,,,,,2026-12-04
+organelle-segmenter-plugin,2023-05-13,0.0.11,2026-05-15,,,,,,,,,2026-12-04
+orseg,2025-09-10,0.0.2,2025-09-11,,,,,,,,,2026-12-04
+ortho-view-napari,2021-06-15,0.1.1,2021-06-15,,,,,,,,,2026-12-04
+palmari,2022-05-06,0.3.0,2023-05-01,palmari,0.3.0,2022-07-06,0,,goanpeca hippover jaimergp,,goanpeca,2026-12-04
+Partial-Aligner,2022-01-14,0.0.1,2022-01-14,partial-aligner,0.0.1,2022-01-28,0,,goanpeca jaimergp MBPhys RobAnKo,,goanpeca,2026-12-04
+PartSeg,2019-01-14,0.17.2,2026-12-01,partseg,0.17.2,2022-04-01,0,,Czaki goanpeca jaimergp,,goanpeca,2026-12-04
+PartSeg-smfish,2022-10-24,0.1.3,2022-12-06,partseg-smfish,0.1.3,2022-10-24,0,,Czaki,,Czaki,2026-12-04
+patchlabel,2025-10-13,0.0.5,2025-10-20,,,,,,,,,2026-12-04
+pentachrome-plugin,2026-06-26,0.26.0,2026-11-09,,,,,,,,,2026-12-04
+phenolapseuav,2026-08-28,1.0.5,2026-11-18,,,,,,,,,2026-12-04
+phenome-gui,2026-10-27,0.3.0,2026-10-27,,,,,,,,,2026-12-04
+platelet-unet-watershed,2021-07-01,0.0.3,2021-09-20,platelet-unet-watershed,0.0.3,2022-02-05,0,,goanpeca jaimergp jni,,goanpeca,2026-12-04
+platetrack,2023-12-03,0.0.7,2024-03-20,,,,,,,,,2026-12-04
+PlatyMatch,2021-05-28,0.0.3,2021-06-08,platymatch,0.0.3,2022-02-11,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+PoseR-napari,2023-02-21,0.0.1b7,2026-02-24,,,,,,,,,2026-12-04
+psf-analysis-CFIM,2025-02-11,1.7.10,2025-11-25,,,,,,,,,2026-12-04
+psfmodels,2019-09-15,0.3.3,2023-05-06,psfmodels,0.3.3,2022-07-07,0,,jaimergp tlambert03,,goanpeca,2026-12-04
+pssr,2024-04-17,2.4.0,2025-05-22,,,,,,,,,2026-12-04
+pycudadecon,2022-08-10,0.5.1,2024-08-15,pycudadecon,0.5.1,2021-05-31,0,,tlambert03 zbarry,,zbarry,2026-12-04
+pydoug-napari,2026-10-29,0.1.5,2026-11-17,,,,,,,,,2026-12-04
+pyphenix,2026-01-02,0.6.0,2026-09-02,,,,,,,,,2026-12-04
+qhyccd-capture,2024-10-23,0.0.4.0,2024-12-10,,,,,,,,,2026-12-04
+quai-workbench-napari,2026-10-20,0.2.0,2026-11-05,,,,,,,,,2026-12-04
+quanti-fret,2025-10-27,1.0.1,2026-07-21,,,,,,,,,2026-12-04
+quantpunc,2025-07-30,0.0.1.post1,2025-07-31,,,,,,,,,2026-12-04
+recOrder-napari,2022-04-19,0.4.1,2023-10-06,recorder-napari,0.2.1,2022-07-11,4,2023-04-19,jaimergp mattersoflight talonchandler,,goanpeca,2026-12-04
+RedLionfish,2021-11-19,0.10,2024-03-22,redlionfish,0.10,2021-11-24,0,,perdigao1,,perdigao1,2026-12-04
+samcell-napari,2025-04-02,1.1.3,2025-09-02,,,,,,,,,2026-12-04
+secondharmonic,2025-11-01,0.1.0,2025-11-01,,,,,,,,,2026-12-04
+segment-embryo,2024-11-27,0.5,2025-01-15,,,,,,,,,2026-12-04
+senoquant,2026-01-31,1.0.0b14,2026-11-17,,,,,,,,,2026-12-04
+set-calibration,2023-11-03,0.1.2,2026-06-05,set-calibration,0.0.1,2023-11-18,2,2025-08-04,goanpeca jaimergp,,goanpeca,2026-12-04
+seu-3d,2025-05-26,2.0.0,2026-07-19,,,,,,,,,2026-12-04
+simple-napari-cci-annotator,2026-03-20,0.10.6,2026-11-16,,,,,,,,,2026-12-04
+skan,2016-11-08,0.13.1,2026-02-06,skan,0.13.1,2016-11-09,0,,jni,,jni,2026-12-04
+smo,2021-09-21,2.0.2,2023-02-06,smo,2.0.2,2022-01-28,0,,goanpeca jaimergp maurosilber,,goanpeca,2026-12-04
+snouty-viewer,2022-08-31,0.2.5,2023-07-27,snouty-viewer,0.2.1,2023-04-13,3,2023-07-26,aelefebv goanpeca jaimergp,,goanpeca,2026-12-04
+spatiato,2026-10-01,0.3.1,2026-11-12,,,,,,,,,2026-12-04
+spots-in-yeasts,2023-08-29,1.2.0,2023-08-30,spots-in-yeasts,1.2.0,2023-12-04,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+stardist-napari,2021-06-01,2024.8.6.1,2024-08-06,stardist-napari,2024.8.6.1,2022-06-08,0,,jaimergp maweigert uschmidt83,,goanpeca,2026-12-04
+test-detect-spots,2023-04-20,0.0.1,2023-04-20,,,,,,,,,2026-12-04
+the-segmentation-game,2022-05-27,0.2.0,2022-10-02,the-segmentation-game,0.2.0,2022-06-16,0,,goanpeca haesleinhuepf jaimergp,,goanpeca,2026-12-04
+tomopari,2026-04-03,0.2.16,2026-08-10,,,,,,,,,2026-12-04
+tootapari,2023-07-03,0.0.1,2023-07-03,tootapari,0.0.1,2023-08-02,0,,goanpeca jaimergp kephale,,goanpeca,2026-12-04
+trackin,2026-08-28,0.1.4,2026-09-25,,,,,,,,,2026-12-04
+ultrack,2023-06-07,0.8.0,2026-08-13,,,,,,,,,2026-12-04
+unet-lungs-segmentation,2025-03-12,1.0.9,2025-03-28,,,,,,,,,2026-12-04
+vessel-express-napari,2022-05-17,0.0.9,2023-04-28,vessel-express-napari,0.0.9,2022-08-19,0,,jaimergp,,goanpeca,2026-12-04
+vessqc,2025-02-18,1.0.0,2026-05-28,,,,,,,,,2026-12-04
+vollseg-napari,2021-12-10,2.4.9,2025-07-16,vollseg-napari,2.4.0,2022-08-18,4,2023-09-03,jaimergp kapoorlab,,goanpeca,2026-12-04
+vollseg-napari-mtrack,2022-12-20,1.4.7,2023-10-28,vollseg-napari-mtrack,1.1.0,2023-04-11,16,2022-12-29,jaimergp kapoorlab,,goanpeca,2026-12-04
+vollseg-napari-trackmate,2022-12-31,2.6.7,2025-08-13,,,,,,,,,2026-12-04
+w-seg-napari,2026-07-07,0.3.82,2026-11-25,,,,,,,,,2026-12-04
+waver,2021-05-15,0.0.4,2021-08-15,waver,0.0.4,2021-09-21,0,,goanpeca jaimergp sofroniewn,,goanpeca,2026-12-04
+WellMapper,2026-01-26,0.2.0,2026-04-13,,,,,,,,,2026-12-04
+workshop-demo,2021-12-15,0.0.2,2022-03-10,workshop-demo,0.0.2,2022-01-28,0,,DragaDoncila goanpeca jaimergp,,goanpeca,2026-12-04
+World2Data,2022-01-14,0.0.3,2022-01-14,world2data,0.0.3,2022-02-13,0,,goanpeca jaimergp,,goanpeca,2026-12-04
+yt-napari,2022-05-02,0.6.0,2026-10-21,yt-napari,0.6.0,2022-06-16,0,,chrishavlin jaimergp,,goanpeca,2026-12-04
+zarpaint,2021-06-17,0.4.2,2026-11-23,zarpaint,0.4.2,2023-11-18,0,,jaimergp jni,,goanpeca,2026-12-04

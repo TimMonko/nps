@@ -150,7 +150,7 @@ def test_conda_forge_counts_add_up():
     totals = data.conda_forge_totals()
     by_year = data.conda_forge_by_year().groupby("kind")["plugins"].sum()
     assert by_year.sum() == totals["plugins"]
-    assert by_year["on conda-forge"] == totals["on_conda"] >= totals["migration_only"]
+    assert by_year.drop("not on conda-forge").sum() == totals["on_conda"] >= totals["migration_only"]
     currency = data.conda_forge_currency().groupby("group", sort=False)["plugins"].sum()
     assert currency.iloc[0] == totals["on_conda"] >= currency.iloc[1]
 
@@ -160,18 +160,22 @@ def test_conda_forge_states(tmp_path):
     pd.DataFrame(
         {
             "name": ["a", "b", "c", "d", "e"],
-            "first_release": "2022-01-01",
+            "first_release": ["2018-01-01"] + ["2022-01-01"] * 4,
             "pypi_release": ["2026-01-01"] * 4 + ["2022-01-15"],
             "feedstock": ["a", "b", "c", None, "e"],
             "conda_first_release": ["2022-02-01"] * 3 + [None, "2022-02-01"],
             "behind_since": [None, "2026-01-01", "2025-12-31", None, None],
             "maintainers": ["jaimergp goanpeca", "jaimergp someone", "JaimeRGP", None, "someone"],
             "teams": [None, None, "conda-forge/napari", None, None],
+            "submitted_by": ["goanpeca", "goanpeca", "someone", None, "someone"],
             "as_of": "2026-01-11",
         }
     ).to_csv(tmp_path / "plugin_conda_forge.csv", index=False)
     everyone = data.conda_forge_currency(tmp_path).head(3).set_index("state")["plugins"]
     assert everyone.to_dict() == {"updated since": 2, "behind PyPI": 1, "no new release since": 1}
+    by_year = data.conda_forge_by_year(tmp_path).set_index(["year", "kind"])["plugins"]
+    assert by_year[2020].to_dict() == dict(zip(data.CONDA_KINDS, [0, 1, 0]))  # 2018 counts as <= 2020
+    assert by_year[2022].to_dict() == dict(zip(data.CONDA_KINDS, [2, 1, 1]))
     assert data.conda_forge_totals(tmp_path) == {"plugins": 5, "on_conda": 4, "migration_only": 1}
 
 
