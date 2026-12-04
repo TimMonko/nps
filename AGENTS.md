@@ -57,6 +57,7 @@ pixi run preview      # quarto preview, site environment
 - **extended_summary.json** — detailed plugin metadata (PyPI/conda versions, license, authors, URLs, dependencies)
 - **GitHub API** — per-repo commit dumps (`data/commits_napari_*.json`, public repos only), contributor lists, release data
 - **PyPI JSON API** — upload time of every plugin release (`data/plugin_versions.csv`)
+- **conda-forge** — version, feedstock and recipe maintainers of each plugin (`data/plugin_conda_forge.csv`)
 - **ClickHouse public PyPI dataset** — napari monthly downloads (`data/pypi_downloads_monthly.csv`), no key
 
 Both JSON files are fetched from `napari/npe2api` into `data/` (there is no

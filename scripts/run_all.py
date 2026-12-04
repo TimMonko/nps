@@ -41,6 +41,7 @@ def _print_as_of() -> None:
     checks = {
         "plugin releases": (data / "plugin_versions.csv", "upload_time"),
         "napari commits": (data / "commits_napari_napari.json", "date"),
+        "conda-forge status": (data / "plugin_conda_forge.csv", "as_of"),
         "PyPI downloads (complete months)": (data / "pypi_downloads_monthly.csv", "month"),
     }
     print("\nData as of:", file=sys.stderr)
@@ -96,6 +97,7 @@ def main() -> int:
             "build_release_contributors.py",
             "Phase 1.6: New contributors per napari release (release notes + git tags)",
         )
+        _run("fetch_conda_forge.py", "Phase 1.7: Fetch conda-forge status of plugins")
 
     # ── Template-usage detection (slow — only if requested) ─────────────
     if include_template and not skip_fetch:
