@@ -265,24 +265,31 @@ CONDA_MIGRATION = {"goanpeca", "jaimergp"}
 
 
 def _conda_forge(data_dir: Path | str | None) -> pd.DataFrame:
-    """``plugin_conda_forge.csv`` plus ``on_conda``, ``current`` and ``active`` (bool)."""
+    """``plugin_conda_forge.csv`` plus ``on_conda``, ``current``, ``active`` and ``napari_org`` (bool)."""
     dates = ["first_release", "pypi_release", "conda_first_release", "behind_since", "as_of"]
     df = pd.read_csv(_path("plugin_conda_forge.csv", data_dir), parse_dates=dates)
     df["on_conda"] = df["feedstock"].notna()
     days_behind = (df["as_of"] - df["behind_since"]).dt.days
     df["current"] = df["on_conda"] & ~(days_behind > CONDA_GRACE_DAYS)
     df["active"] = df["pypi_release"] >= df["as_of"] - pd.DateOffset(years=1)
+    repos = pd.read_csv(_path("github_repos.csv", data_dir)).dropna()
+    in_org = repos["github_url"].str.lower().str.startswith("https://github.com/napari/")
+    df["napari_org"] = df["name"].str.lower().isin(repos.loc[in_org, "name"].str.lower())
     return df
 
 
 def conda_forge_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
     """Plugins by the year of their first PyPI release, and how they got on conda-forge.
 
+    Leaves out napari itself and the plugins in its GitHub organization, which
+    say nothing about what plugin authors do.
+
     Columns: ``year`` (int, ``CONDA_FIRST_YEAR`` for that year and earlier),
     ``kind`` (a ``CONDA_KINDS`` value), ``plugins`` (int), ``share`` (of that
     year's plugins), ``ytd`` (bool).
     """
     df = _conda_forge(data_dir)
+    df = df[~df["napari_org"]]
     others, bulk, absent = CONDA_KINDS
     kind = pd.Series(others, index=df.index).mask(df["submitted_by"] == CONDA_BULK, bulk)
     kind = kind.where(df["on_conda"], absent)
@@ -324,7 +331,9 @@ def conda_forge_currency(data_dir: Path | str | None = None) -> pd.DataFrame:
 
 
 def conda_forge_totals(data_dir: Path | str | None = None) -> dict[str, int]:
-    """Counts for text: ``plugins``, ``on_conda`` and ``migration_only``.
+    """Counts for text: ``plugins``, ``on_conda``, ``napari_org`` and ``migration_only``.
+
+    ``napari_org`` are napari itself and the plugins in its GitHub organization.
 
     ``migration_only`` are feedstocks whose recipe lists nobody besides the two
     people who did most of the original packaging (``CONDA_MIGRATION``).
@@ -336,6 +345,7 @@ def conda_forge_totals(data_dir: Path | str | None = None) -> dict[str, int]:
     return {
         "plugins": len(df),
         "on_conda": len(on_conda),
+        "napari_org": int(df["napari_org"].sum()),
         "migration_only": int(migration_only.sum()),
     }
 

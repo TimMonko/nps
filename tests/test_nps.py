@@ -149,8 +149,9 @@ def test_save_writes_one_file_per_theme(tmp_path):
 def test_conda_forge_counts_add_up():
     totals = data.conda_forge_totals()
     by_year = data.conda_forge_by_year().groupby("kind")["plugins"].sum()
-    assert by_year.sum() == totals["plugins"]
-    assert by_year.drop("not on conda-forge").sum() == totals["on_conda"] >= totals["migration_only"]
+    assert by_year.sum() == totals["plugins"] - totals["napari_org"]
+    assert totals["on_conda"] >= by_year.drop("not on conda-forge").sum()
+    assert totals["on_conda"] >= totals["migration_only"]
     currency = data.conda_forge_currency().groupby("group", sort=False)["plugins"].sum()
     assert currency.iloc[0] == totals["on_conda"] >= currency.iloc[1]
 
@@ -171,12 +172,19 @@ def test_conda_forge_states(tmp_path):
             "as_of": "2026-01-11",
         }
     ).to_csv(tmp_path / "plugin_conda_forge.csv", index=False)
+    urls = {"a": "https://github.com/x/a", "E": "https://github.com/napari/e", "d": None}
+    pd.Series(urls, name="github_url").rename_axis("name").to_csv(tmp_path / "github_repos.csv")
     everyone = data.conda_forge_currency(tmp_path).head(3).set_index("state")["plugins"]
     assert everyone.to_dict() == {"updated since": 2, "behind PyPI": 1, "no new release since": 1}
     by_year = data.conda_forge_by_year(tmp_path).set_index(["year", "kind"])["plugins"]
     assert by_year[2020].to_dict() == dict(zip(data.CONDA_KINDS, [0, 1, 0]))  # 2018 counts as <= 2020
-    assert by_year[2022].to_dict() == dict(zip(data.CONDA_KINDS, [2, 1, 1]))
-    assert data.conda_forge_totals(tmp_path) == {"plugins": 5, "on_conda": 4, "migration_only": 1}
+    assert by_year[2022].to_dict() == dict(zip(data.CONDA_KINDS, [1, 1, 1]))  # without e, in the napari org
+    assert data.conda_forge_totals(tmp_path) == {
+        "plugins": 5,
+        "on_conda": 4,
+        "napari_org": 1,
+        "migration_only": 1,
+    }
 
 
 def test_template_usage_counts_every_new_plugin():

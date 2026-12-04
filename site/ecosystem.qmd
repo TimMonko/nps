@@ -67,9 +67,10 @@ totals = added.sum(axis=1)
 ```
 
 `{python} conda["on_conda"]` of the `{python} conda["plugins"]` plugins are on
-[conda-forge](https://conda-forge.org). One person submitted
-`{python} int(added[bulk].sum())` of them, nearly all in 2022 and 2023. Everyone else
-has added `{python} int(added[others].sum())`:
+[conda-forge](https://conda-forge.org). Leaving out napari's own
+`{python} conda["napari_org"]` packages (napari itself and the plugins in its GitHub
+organization), one person submitted `{python} int(added[bulk].sum())` of them, nearly
+all in 2022 and 2023. Everyone else has added `{python} int(added[others].sum())`:
 `{python} int(added.loc["before", others])` of the `{python} int(totals["before"])` plugins
 first released before 2024
 (`{python} f"{added.loc['before', others] / totals['before']:.0%}"`), and
