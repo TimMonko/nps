@@ -155,24 +155,24 @@ def test_conda_forge_counts_add_up():
     assert currency.iloc[0] == totals["on_conda"] >= currency.iloc[1]
 
 
-def test_conda_forge_grace_period(tmp_path):
-    """A plugin is behind only once the first release it missed is over 10 days old."""
+def test_conda_forge_states(tmp_path):
+    """Behind once the first missed release is over 10 days old; no release since is its own state."""
     pd.DataFrame(
         {
-            "name": ["a", "b", "c", "d"],
+            "name": ["a", "b", "c", "d", "e"],
             "first_release": "2022-01-01",
-            "pypi_release": "2026-01-01",
-            "feedstock": ["a", "b", "c", None],
-            "conda_first_release": ["2022-02-01"] * 3 + [None],
-            "behind_since": [None, "2026-01-01", "2025-12-31", None],
-            "maintainers": ["jaimergp goanpeca", "jaimergp someone", "JaimeRGP", None],
-            "teams": [None, None, "conda-forge/napari", None],
+            "pypi_release": ["2026-01-01"] * 4 + ["2022-01-15"],
+            "feedstock": ["a", "b", "c", None, "e"],
+            "conda_first_release": ["2022-02-01"] * 3 + [None, "2022-02-01"],
+            "behind_since": [None, "2026-01-01", "2025-12-31", None, None],
+            "maintainers": ["jaimergp goanpeca", "jaimergp someone", "JaimeRGP", None, "someone"],
+            "teams": [None, None, "conda-forge/napari", None, None],
             "as_of": "2026-01-11",
         }
     ).to_csv(tmp_path / "plugin_conda_forge.csv", index=False)
-    everyone = data.conda_forge_currency(tmp_path).head(2).set_index("state")["plugins"]
-    assert everyone.to_dict() == {"current": 2, "behind": 1}
-    assert data.conda_forge_totals(tmp_path) == {"plugins": 4, "on_conda": 3, "migration_only": 1}
+    everyone = data.conda_forge_currency(tmp_path).head(3).set_index("state")["plugins"]
+    assert everyone.to_dict() == {"updated since": 2, "behind PyPI": 1, "no new release since": 1}
+    assert data.conda_forge_totals(tmp_path) == {"plugins": 5, "on_conda": 4, "migration_only": 1}
 
 
 def test_template_usage_counts_every_new_plugin():

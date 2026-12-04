@@ -57,6 +57,8 @@ show(plots.template_usage_by_year(data.template_usage_by_year()))
 
 ```{python}
 conda = data.conda_forge_totals()
+since = data.conda_forge_currency().head(3).set_index("state")["plugins"]
+updated, behind, unchanged = since[list(data.CONDA_STATES.values())]
 ```
 
 `{python} conda["on_conda"]` of the `{python} conda["plugins"]` plugins are on
@@ -69,8 +71,11 @@ PyPI release:
 show(plots.conda_forge_by_year(data.conda_forge_by_year()))
 ```
 
-Those on conda-forge, by whether they have the newest stable PyPI release (with
-`{python} data.CONDA_GRACE_DAYS` days to catch up):
+`{python} unchanged` of the `{python} conda["on_conda"]` have had no new stable release
+on PyPI since they were added to conda-forge, so there was nothing to update. Of the
+`{python} updated + behind` that have, `{python} updated` have the newest one on
+conda-forge (with `{python} data.CONDA_GRACE_DAYS` days to catch up) and
+`{python} behind` are behind:
 
 ```{python}
 #| renderings: [light, dark]

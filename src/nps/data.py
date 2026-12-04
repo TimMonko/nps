@@ -252,6 +252,11 @@ def new_plugins_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
 
 
 CONDA_KINDS = ["on conda-forge", "not on conda-forge"]
+CONDA_STATES = {
+    "updated": "updated since",
+    "behind": "behind PyPI",
+    "unchanged": "no new release since",
+}
 CONDA_GRACE_DAYS = 10  # a PyPI release this recent doesn't count as missed yet
 # packaged most plugins for conda-forge in 2022 and 2023
 CONDA_MIGRATION = {"goanpeca", "jaimergp"}
@@ -286,21 +291,28 @@ def conda_forge_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
 
 
 def conda_forge_currency(data_dir: Path | str | None = None) -> pd.DataFrame:
-    """Plugins on conda-forge that have the newest PyPI release, and those that don't.
+    """Plugins on conda-forge, by what happened since they were added there.
 
-    "Current" is the newest stable, non-yanked PyPI release, or one that was
-    the newest until at most ``CONDA_GRACE_DAYS`` ago. Columns: ``group`` (all,
-    or those with a stable PyPI release in the last year), ``state`` ("current"
-    or "behind"), ``plugins`` (int), ``share`` (of the group).
+    "no new release since": no stable PyPI release since, so there was nothing
+    to update. The others had one, and are "updated since" if conda-forge has
+    the newest stable, non-yanked release (or had it until at most
+    ``CONDA_GRACE_DAYS`` ago), else "behind PyPI".
+
+    Columns: ``group`` (all, or those with a stable PyPI release in the last
+    year), ``state`` (a ``CONDA_STATES`` value), ``plugins`` (int), ``share``
+    (of the group).
     """
     df = _conda_forge(data_dir)
     df = df[df["on_conda"]]
+    unchanged = df["current"] & (df["pypi_release"] <= df["conda_first_release"])
+    state = pd.Series("behind", index=df.index).mask(df["current"], "updated").mask(unchanged, "unchanged")
     rows = []
     for label, part in {"all": df, "released in the last year": df[df["active"]]}.items():
-        current = int(part["current"].sum())
-        for state, n in {"current": current, "behind": len(part) - current}.items():
+        counts = state[part.index].value_counts()
+        for key, name in CONDA_STATES.items():
+            n = int(counts.get(key, 0))
             rows.append(
-                {"group": f"{label} ({len(part)})", "state": state, "plugins": n, "share": n / len(part)}
+                {"group": f"{label} ({len(part)})", "state": name, "plugins": n, "share": n / len(part)}
             )
     return pd.DataFrame(rows)
 

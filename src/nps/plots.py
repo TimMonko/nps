@@ -382,12 +382,14 @@ def conda_forge_by_year(df: pd.DataFrame) -> alt.LayerChart:
 
 
 def conda_forge_currency(df: pd.DataFrame) -> alt.Chart:
-    """Share of conda-forge plugins with the newest PyPI release, all and recent ones.
+    """conda-forge plugins by whether they kept up with PyPI, all and recently released.
 
     ``df`` is ``nps.data.conda_forge_currency()``.
     """
+    from nps.data import CONDA_STATES
+
     groups = list(dict.fromkeys(df["group"]))
-    states = ["current", "behind"]
+    states = list(CONDA_STATES.values())
     return (
         alt.Chart(df)
         .transform_calculate(stack_order=f"indexof({states}, datum.state)")
@@ -395,11 +397,12 @@ def conda_forge_currency(df: pd.DataFrame) -> alt.Chart:
         .encode(
             y=alt.Y("group:N", sort=groups, title=None),
             x=alt.X("share:Q", title="plugins on conda-forge", stack="zero", axis=alt.Axis(format="%")),
-            color=alt.Color("state:N", sort=states, scale=alt.Scale(domain=states)),
+            # ordinal: the theme colours the last state (nothing to update) as context
+            color=alt.Color("state:O", sort=states, scale=alt.Scale(domain=states)),
             order=alt.Order("stack_order:Q"),
             tooltip=[
                 alt.Tooltip("group:N", title="Plugins"),
-                alt.Tooltip("state:N", title="On conda-forge"),
+                alt.Tooltip("state:N", title="Since added to conda-forge"),
                 alt.Tooltip("plugins:Q", title="Count"),
                 alt.Tooltip("share:Q", title="Share", format=".0%"),
             ],
