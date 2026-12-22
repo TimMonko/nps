@@ -9,8 +9,9 @@ npe2api's raw files. The record's fields are described in its schema,
 
 The base is ``$NPS_PLUGIN_API``: a URL, or a local folder holding
 ``plugins.json`` and ``plugins/`` (e.g. a site built by plugin-api's
-``scripts/build_site.py``). By default it is the preview deploy of
-plugin-api; switch to ``https://api.napari.org/api/v1`` once that serves v1.
+``scripts/build_site.py``). By default it is plugin-api's daily deploy on
+TimMonko's fork, built from its own fetch; switch to
+``https://api.napari.org/api/v1`` once that serves v1.
 
 ``records()`` fetches every record once per day and keeps them in
 ``.cache/plugin-api/`` (gitignored), so the fetch scripts share one download.
@@ -27,7 +28,7 @@ from typing import Any
 
 import requests
 
-DEFAULT_BASE = "https://plugin-api-preview.npe2api-worker.workers.dev/api/v1"
+DEFAULT_BASE = "https://npe2api.npe2api-worker.workers.dev/api/v1"
 CACHE = Path(__file__).resolve().parents[2] / ".cache" / "plugin-api" / "records.json"
 CACHE_HOURS = 24
 # Cloudflare turns away clients that send no recognisable User-Agent.

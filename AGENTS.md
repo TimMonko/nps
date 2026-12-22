@@ -56,7 +56,7 @@ pixi run preview      # quarto preview, site environment
 - **plugin-api** (`src/nps/plugin_api.py`) — the one source for plugin facts: one v1
   record per plugin with every PyPI and conda-forge release and its upload time,
   repository, Python support, conda-forge feedstock and maintainers, README.
-  Base URL from `$NPS_PLUGIN_API` (default: plugin-api's preview deploy until
+  Base URL from `$NPS_PLUGIN_API` (default: plugin-api's daily deploy on TimMonko's fork until
   api.napari.org serves `/api/v1/`; a local folder works too). Records are
   cached for a day in `.cache/plugin-api/`. nps never calls PyPI or anaconda.org.
 - **GitHub API** — per-repo commit dumps (`data/commits_napari_*.json`, public repos only),
