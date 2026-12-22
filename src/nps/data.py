@@ -238,7 +238,7 @@ def new_plugins_by_year(data_dir: Path | str | None = None) -> pd.DataFrame:
     """Plugins by the year of their first PyPI release.
 
     Columns: ``year`` (int), ``new_plugins`` (int), ``total_plugins``
-    (cumulative, int), ``ytd`` (bool). Only plugins listed on npe2api today
+    (cumulative, int), ``ytd`` (bool). Only plugins listed by plugin-api today
     are counted, so plugins that were deleted from PyPI are missing.
     """
     releases = pd.read_csv(_path("plugin_releases.csv", data_dir))

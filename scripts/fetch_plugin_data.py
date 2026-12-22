@@ -1,190 +1,162 @@
-"""Fetch plugin release dates from npe2api and PyPI.
+"""Fetch every plugin's facts from plugin-api's v1 records (see nps.plugin_api).
 
-Downloads npe2api extended_summary, then queries PyPI JSON API per
-plugin for the upload time of every release.
+No PyPI calls: each record lists every release with its upload time, and the
+plugin's repository and Python support.
 
 Outputs:
   data/plugin_releases.csv  one row per plugin
       (name, first_release, latest_release, n_versions, github_url, ...)
   data/plugin_versions.csv  one row per release (name, version, upload_time)
+  data/github_repos.csv     one row per plugin (name, github_url)
+  data/python_versions.csv  one row per plugin
+      (name, first_release, requires_python, supported_versions, min_python, max_python)
+
+``name`` is the PyPI spelling ("AlveolEye"); ``normalized_name`` the
+record's name ("alveoleye").
 """
 
 from __future__ import annotations
 
-import json
 import sys
-import time
 from pathlib import Path
 
 import pandas as pd
-import requests
+
+from nps import plugin_api
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-NPE2API_EXTENDED_SUMMARY = (
-    "https://raw.githubusercontent.com/napari/npe2api/main/"
-    "public/extended_summary.json"
-)
+
+def _normalize_ver(v: str) -> str:
+    """Strip to major.minor: '3.11.0' -> '3.11', '3.10.*' -> '3.10'."""
+    parts = v.split(".")
+    return f"{parts[0]}.{parts[1]}"
 
 
-def download_extended_summary() -> list[dict]:
-    """Download extended_summary.json from npe2api.
+def _ver_as_tuple(v: str) -> tuple[int, ...]:
+    """Convert '3.10' -> (3, 10) for proper comparison. Handles patch versions too."""
+    parts = v.split(".")
+    return (int(parts[0]), int(parts[1]))
 
-    Falls back to local cached copy if download fails.
+
+def parse_requires_python(req: str | None) -> tuple[str | None, str | None]:
+    """Parse a requires_python string like '>=3.8' or '>=3.9,<3.13'.
+
+    Returns (min_version, max_version) as strings like ('3.8', None) or ('3.9', '3.12').
+    Both inclusive and normalized to major.minor.
     """
-    local_path = DATA_DIR / "extended_summary.json"
-    print("Downloading extended_summary.json ...", file=sys.stderr, flush=True)
-    try:
-        resp = requests.get(NPE2API_EXTENDED_SUMMARY, timeout=30)
-        resp.raise_for_status()
-        data = resp.json()
-        local_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
-        print(f"  Saved to {local_path}", file=sys.stderr, flush=True)
-        return data
-    except Exception as e:
-        print(f"  Download failed: {e}", file=sys.stderr)
-        if local_path.exists():
-            print(f"  Using cached {local_path}", file=sys.stderr)
-            return json.loads(local_path.read_text(encoding="utf-8"))
-        raise RuntimeError(
-            "Could not download extended_summary.json and no cache found."
-        ) from e
+    if not req:
+        return None, None
+    min_ver: str | None = None
+    max_ver: str | None = None
+    for part in req.split(","):
+        part = part.strip()
+        try:
+            if part.startswith(">="):
+                ver = _normalize_ver(part[2:].strip())
+                if min_ver is None or _ver_as_tuple(ver) > _ver_as_tuple(min_ver):
+                    min_ver = ver
+            elif part.startswith(">"):
+                # >3.9 means 3.10+, convert to >=
+                ver = _normalize_ver(part[1:].strip())
+                t = _ver_as_tuple(ver)
+                bumped = f"{t[0]}.{t[1] + 1}"
+                if min_ver is None or _ver_as_tuple(bumped) > _ver_as_tuple(min_ver):
+                    min_ver = bumped
+            elif part.startswith("<="):
+                ver = _normalize_ver(part[2:].strip())
+                if max_ver is None or _ver_as_tuple(ver) < _ver_as_tuple(max_ver):
+                    max_ver = ver
+            elif part.startswith("<"):
+                # <3.13 means <=3.12
+                ver = _normalize_ver(part[1:].strip())
+                t = _ver_as_tuple(ver)
+                lowered = f"{t[0]}.{t[1] - 1}"
+                if max_ver is None or _ver_as_tuple(lowered) < _ver_as_tuple(max_ver):
+                    max_ver = lowered
+            elif part.startswith("=="):
+                ver = _normalize_ver(part[2:].strip())
+                min_ver = ver
+                max_ver = ver
+        except (ValueError, IndexError):
+            pass
+    return min_ver, max_ver
 
 
-def fetch_pypi_versions(pypi_name: str) -> list[tuple[str, str]]:
-    """Fetch (version, upload_time) for every release from the PyPI JSON API.
-
-    The upload time is that of the release's first file, as an ISO 8601
-    string like "2020-03-15T10:30:00" (UTC). Sorted oldest first.
-    """
-    url = f"https://pypi.org/pypi/{pypi_name}/json"
-    try:
-        resp = requests.get(url, timeout=15)
-        if resp.status_code == 404:
-            return []
-        resp.raise_for_status()
-        data = resp.json()
-    except Exception as e:
-        print(f"    Warning: {pypi_name}: {e}", file=sys.stderr)
-        return []
-
-    releases = data.get("releases", {})
-    if not releases:
-        return []
-
-    # Filter out empty releases and get upload times
-    dated_versions: list[tuple[str, str]] = []
-    for version, files in releases.items():
-        if not files:
-            continue
-        for f in files:
-            upload_time = f.get("upload_time")
-            if upload_time:
-                dated_versions.append((version, upload_time))
-                break  # just need first upload for each version
-
-    dated_versions.sort(key=lambda x: x[1])
-    return dated_versions
+def _utc(times: pd.Series) -> pd.Series:
+    """ISO times as UTC datetimes, to the second (as PyPI's upload_time was)."""
+    return pd.to_datetime(times, utc=True, format="ISO8601").dt.floor("s")
 
 
-def load_github_repos_csv() -> dict[str, str]:
-    """Load github_repos.csv -> {plugin_name: github_url}."""
-    csv_path = DATA_DIR / "github_repos.csv"
-    if not csv_path.exists():
-        print(
-            "  github_repos.csv not found — run github_repos.py first.",
-            file=sys.stderr,
+def plugin_tables(records: list[dict]) -> dict[str, pd.DataFrame]:
+    """The four tables this script writes, from plugin-api records."""
+    plugins, versions, pythons = [], [], []
+    for record in records:
+        name = plugin_api.pypi_name(record)
+        releases = record.get("releases") or []
+        versions.extend(
+            {"name": name, "version": r["version"], "upload_time": r["uploaded"]}
+            for r in releases
         )
-        return {}
-    df = pd.read_csv(csv_path)
-    return dict(
-        zip(df["name"].str.lower(), df["github_url"].where(df["github_url"].notna(), None))
-    )
+        times = [r["uploaded"] for r in releases]
+        plugins.append(
+            {
+                "name": name,
+                "normalized_name": record["name"],
+                "first_release": min(times, default=None),
+                "latest_release": max(times, default=None),
+                "n_versions": len(releases),
+                "pypi_versions": len(record.get("pypi_versions") or []),
+                "conda_versions": len(record.get("conda_versions") or []),
+                "github_url": plugin_api.github_url(record),
+                "summary": record.get("summary", ""),
+                "author": ", ".join(record.get("authors") or []) or None,
+                "license": record.get("license"),
+            }
+        )
+        min_py, max_py = parse_requires_python(record.get("requires_python"))
+        pythons.append(
+            {
+                "name": name,
+                "requires_python": record.get("requires_python"),
+                # sorted as text, as before ("3.10,3.11,3.9")
+                "supported_versions": ",".join(sorted(record.get("python_versions") or [])),
+                # "v" prefix so pandas doesn't read 3.10 as the float 3.1
+                "min_python": f"v{min_py}" if min_py else None,
+                "max_python": f"v{max_py}" if max_py else None,
+            }
+        )
+
+    releases = pd.DataFrame(plugins).sort_values("name", key=lambda s: s.str.lower())
+    for column in ("first_release", "latest_release"):
+        releases[column] = _utc(releases[column])
+    table = pd.DataFrame(versions, columns=["name", "version", "upload_time"])
+    table["upload_time"] = _utc(table["upload_time"])
+    python = pd.DataFrame(pythons).merge(releases[["name", "first_release"]], on="name")
+    columns = ["name", "first_release", "requires_python", "supported_versions", "min_python", "max_python"]
+    return {
+        "plugin_releases.csv": releases,
+        "plugin_versions.csv": table.sort_values(["name", "upload_time"]),
+        "github_repos.csv": releases[["name", "github_url"]],
+        "python_versions.csv": python[columns].sort_values("name", key=lambda s: s.str.lower()),
+    }
 
 
 def main() -> int:
-    print("=== Phase 1.2: Fetching plugin release data ===", file=sys.stderr, flush=True)
+    print(f"=== Phase 1.2: Fetching plugin records from {plugin_api.base()} ===", file=sys.stderr, flush=True)
+    records = plugin_api.records(refresh=True)
+    print(f"  {len(records)} plugins", file=sys.stderr, flush=True)
 
-    # 1. Get plugin list
-    plugins = download_extended_summary()
-    print(f"  {len(plugins)} plugins in extended_summary", file=sys.stderr, flush=True)
+    for file_name, df in plugin_tables(records).items():
+        df.to_csv(DATA_DIR / file_name, index=False)
+        print(f"  Saved {len(df)} rows to data/{file_name}", file=sys.stderr)
 
-    # 2. Rebuild github_repos.csv from the summary just downloaded (otherwise
-    #    plugins new since the last run have no repo and skip template checks)
-    import runpy
-
-    runpy.run_path(str(Path(__file__).with_name("github_repos.py")))
-    github_map = load_github_repos_csv()
-    print(f"  {len(github_map)} plugins in github_repos.csv", file=sys.stderr, flush=True)
-
-    # 3. Fetch PyPI release dates for each plugin
-    rows: list[dict] = []
-    version_rows: list[dict] = []
-    total = len(plugins)
-    for i, plugin in enumerate(plugins, 1):
-        name = plugin.get("name", "")
-        if not name:
-            continue
-
-        if i % 50 == 0:
-            print(
-                f"  [{i}/{total}] Fetching release dates ...",
-                file=sys.stderr,
-                flush=True,
-            )
-
-        versions = fetch_pypi_versions(name)
-        version_rows.extend(
-            {"name": name, "version": v, "upload_time": t} for v, t in versions
-        )
-        first = versions[0][1] if versions else None
-        latest = versions[-1][1] if versions else None
-        n_vers = len(versions)
-
-        rows.append({
-            "name": name,
-            "normalized_name": plugin.get("normalized_name", ""),
-            "first_release": first,
-            "latest_release": latest,
-            "n_versions": n_vers,
-            "pypi_versions": len(plugin.get("pypi_versions", [])),
-            "conda_versions": len(plugin.get("conda_versions", [])),
-            "github_url": github_map.get(name.lower()),
-            "summary": plugin.get("summary", ""),
-            "author": plugin.get("author", ""),
-            "license": plugin.get("license", ""),
-        })
-
-        # Be kind to PyPI
-        time.sleep(0.1)
-
-    # 4. Save
-    df = pd.DataFrame(rows)
-    # Convert date strings to datetime
-    df["first_release"] = pd.to_datetime(df["first_release"], utc=True)
-    df["latest_release"] = pd.to_datetime(df["latest_release"], utc=True)
-
-    output_path = DATA_DIR / "plugin_releases.csv"
-    df.to_csv(output_path, index=False)
-    print(f"\nSaved {len(df)} plugins to {output_path}", file=sys.stderr)
-
-    versions_df = pd.DataFrame(version_rows, columns=["name", "version", "upload_time"])
-    versions_df["upload_time"] = pd.to_datetime(versions_df["upload_time"], utc=True)
-    versions_path = DATA_DIR / "plugin_versions.csv"
-    versions_df.sort_values(["name", "upload_time"]).to_csv(versions_path, index=False)
-    print(f"Saved {len(versions_df)} releases to {versions_path}", file=sys.stderr)
-
-    # Summary stats
-    with_dates = df["first_release"].notna().sum()
-    print(f"  {with_dates} plugins with known first-release date", file=sys.stderr)
-    if with_dates > 0:
-        print(
-            f"  Date range: {df['first_release'].min().date()} to {df['first_release'].max().date()}",
-            file=sys.stderr,
-        )
-
+    releases = pd.read_csv(DATA_DIR / "plugin_releases.csv")
+    print(f"  {releases['github_url'].notna().sum()} plugins with a GitHub repository", file=sys.stderr)
+    first = pd.to_datetime(releases["first_release"], utc=True)
+    print(f"  First releases from {first.min().date()} to {first.max().date()}", file=sys.stderr)
     return 0
 
 

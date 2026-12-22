@@ -53,16 +53,19 @@ pixi run preview      # quarto preview, site environment
 
 ## Data sources
 
-- **classifiers.json** — plugin categorization data (active/withdrawn/deleted) with version histories
-- **extended_summary.json** — detailed plugin metadata (PyPI/conda versions, license, authors, URLs, dependencies)
-- **GitHub API** — per-repo commit dumps (`data/commits_napari_*.json`, public repos only), contributor lists, release data
-- **PyPI JSON API** — upload time of every plugin release (`data/plugin_versions.csv`)
-- **conda-forge** — version, feedstock and recipe maintainers of each plugin (`data/plugin_conda_forge.csv`)
+- **plugin-api** (`src/nps/plugin_api.py`) — the one source for plugin facts: one v1
+  record per plugin with every PyPI and conda-forge release and its upload time,
+  repository, Python support, conda-forge feedstock and maintainers, README.
+  Base URL from `$NPS_PLUGIN_API` (default: plugin-api's preview deploy until
+  api.napari.org serves `/api/v1/`; a local folder works too). Records are
+  cached for a day in `.cache/plugin-api/`. nps never calls PyPI or anaconda.org.
+- **GitHub API** — per-repo commit dumps (`data/commits_napari_*.json`, public repos only),
+  contributor lists, release data, template scan, who submitted conda-forge recipes
+- **conda-forge** — feedstock and recipe maintainers, only until plugin-api's records
+  carry them (napari/plugin-api#11)
 - **ClickHouse public PyPI dataset** — napari monthly downloads (`data/pypi_downloads_monthly.csv`), no key
 
-Both JSON files are fetched from `napari/npe2api` into `data/` (there is no
-`public/` dir anymore). `data/` is committed as-is; treat it as regenerable
-pipeline output.
+`data/` is committed as-is; treat it as regenerable pipeline output.
 
 ## Key conventions
 
@@ -89,7 +92,7 @@ pipeline output.
 - **Data analysis approach**: start exploratory, identify outliers/edge cases,
   visualize trends, and end every analysis with actionable recommendations.
   Validate assumptions against the actual plugin data (field names come from
-  the npe2api JSON files).
+  plugin-api's record schema, `<base>/schema.json`).
 - **Working-group notes**: append to the single growing
   `community/working-group-meeting-notes.md`; `scripts/build_wg_notes_prefix.py`
   regenerates historical prefixes.

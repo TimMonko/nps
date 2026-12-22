@@ -1,9 +1,12 @@
 """Fetch which plugins are on conda-forge, how current they are and who maintains them.
 
-Compares every plugin listed on npe2api with its conda-forge package: versions
-and upload times from PyPI and anaconda.org, maintainers from the recipe as
-parsed by the conda-forge bot, and who submitted the recipe from the
-staged-recipes history (needs `gh` auth, only for feedstocks not in the last CSV).
+Compares every plugin with its conda-forge package, from plugin-api's records
+(see nps.plugin_api): PyPI and conda-forge releases with their upload times,
+the feedstock and its recipe maintainers. Until the records carry the
+feedstock (napari/plugin-api#11), it and the maintainers come from conda-forge's
+feedstock-outputs and the bot's parsed recipes. Who submitted the recipe comes
+from the staged-recipes history (needs `gh` auth, only for feedstocks not in
+the last CSV).
 
 Output: data/plugin_conda_forge.csv, one row per plugin
     name, first_release, pypi_version, pypi_release  (newest stable, non-yanked)
@@ -28,10 +31,11 @@ import pandas as pd
 import requests
 from packaging.version import InvalidVersion, Version
 
+from nps import plugin_api
+
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 RAW = "https://raw.githubusercontent.com"
-NPE2API = f"{RAW}/napari/npe2api/main/public"
 FEEDSTOCK_OUTPUTS = f"{RAW}/conda-forge/feedstock-outputs/single-file/feedstock-outputs.json"
 BOT_RECIPES = f"{RAW}/conda-forge/conda-forge-bot-data-node_attrs/main"
 
@@ -55,16 +59,12 @@ def _version(text: str) -> Version | None:
         return None
 
 
-def pypi_releases(name: str) -> dict[Version, dict]:
-    """Every release of ``name``: its first upload time and whether it is yanked."""
-    releases = _get(f"https://pypi.org/pypi/{name}/json")["releases"]
+def pypi_releases(record: dict) -> dict[Version, dict]:
+    """Every PyPI release: its first upload time and whether it is yanked."""
     return {
-        version: {
-            "time": min(f["upload_time_iso_8601"] for f in files),
-            "yanked": all(f["yanked"] for f in files),
-        }
-        for text, files in releases.items()
-        if files and (version := _version(text))
+        version: {"time": r["uploaded"], "yanked": r["yanked"]}
+        for r in record.get("releases") or []
+        if (version := _version(r["version"]))
     }
 
 
@@ -75,15 +75,13 @@ def stable_releases(releases: dict[Version, dict]) -> dict[Version, str]:
     return {v: t for v, t in kept.items() if not v.is_prerelease} or kept
 
 
-def conda_releases(info: dict) -> dict[Version, str]:
+def conda_releases(record: dict) -> dict[Version, str]:
     """Upload times of the versions that can be installed from conda-forge."""
-    times: dict[Version, str] = {}
-    for file in info["files"]:
-        version = _version(file["version"])
-        # `files` can also have files that are not in the channel; `versions` doesn't
-        if version and file["version"] in info["versions"] and "broken" not in file["labels"]:
-            times[version] = min(times.get(version, file["upload_time"]), file["upload_time"])
-    return times
+    return {
+        version: r["uploaded"]
+        for r in record.get("conda_releases") or []
+        if (version := _version(r["version"]))
+    }
 
 
 def recipe_maintainers(feedstock: str) -> list[str]:
@@ -112,10 +110,10 @@ def recipe_submitter(feedstock: str, plugin: str) -> str | None:
     return None
 
 
-def plugin_row(
-    name: str, conda_name: str | None, outputs: dict[str, list[str]], submitters: dict[str, str]
-) -> dict:
-    releases = pypi_releases(name)
+def plugin_row(record: dict, outputs: dict[str, list[str]], submitters: dict[str, str]) -> dict:
+    name = plugin_api.pypi_name(record)
+    conda_name = record.get("conda_name")
+    releases = pypi_releases(record)
     stable = stable_releases(releases)
     newest = max(stable)
     row = {
@@ -126,10 +124,15 @@ def plugin_row(
     }
     if conda_name is None:
         return row
-    feedstock = outputs[conda_name.split("/")[-1]][0]
-    conda = conda_releases(_get(f"https://api.anaconda.org/package/{conda_name}"))
+    conda = conda_releases(record)
+    if record.get("conda_feedstock"):
+        feedstock = record["conda_feedstock"]
+        listed = record.get("conda_maintainers", []) + record.get("conda_teams", [])
+    else:
+        feedstock = outputs[conda_name.split("/")[-1]][0]
+        listed = recipe_maintainers(feedstock)
+    listed = sorted(listed, key=str.lower)
     missed = [t for v, t in stable.items() if v > max(conda)]
-    listed = sorted(recipe_maintainers(feedstock), key=str.lower)
     return row | {
         "feedstock": feedstock,
         "conda_version": str(max(conda)),
@@ -144,22 +147,19 @@ def plugin_row(
 
 def main() -> int:
     print("=== Fetching conda-forge status of plugins ===", file=sys.stderr, flush=True)
-    names = [p["name"] for p in _get(f"{NPE2API}/extended_summary.json")]
-    conda_map = _get(f"{NPE2API}/conda.json")  # normalized name -> conda-forge/<package>
-    outputs = _get(FEEDSTOCK_OUTPUTS)
+    records = plugin_api.records()
+    outputs = {}
+    if any(r.get("conda_name") and not r.get("conda_feedstock") for r in records):
+        outputs = _get(FEEDSTOCK_OUTPUTS)
     path = DATA_DIR / "plugin_conda_forge.csv"
     submitters = {}  # these never change, so look up only new feedstocks
     if path.exists():
         last = pd.read_csv(path).dropna(subset=["submitted_by"])
         submitters = dict(zip(last["feedstock"], last["submitted_by"]))
 
-    def fetch(name: str) -> dict:
-        normalized = name.lower().replace("_", "-").replace(".", "-")
-        return plugin_row(name, conda_map.get(normalized), outputs, submitters)
-
     # any failure stops here, so a partial fetch never replaces good data
     with ThreadPoolExecutor(12) as pool:
-        df = pd.DataFrame(pool.map(fetch, names))
+        df = pd.DataFrame(pool.map(lambda r: plugin_row(r, outputs, submitters), records))
     df["releases_behind"] = df["releases_behind"].astype("Int64")
     df["as_of"] = f"{pd.Timestamp.now(tz='UTC'):%Y-%m-%d}"
     df.sort_values("name", key=lambda s: s.str.lower()).to_csv(path, index=False)

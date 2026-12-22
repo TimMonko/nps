@@ -79,7 +79,7 @@ def main() -> int:
                 file=sys.stderr,
             )
 
-        if not _run("fetch_plugin_data.py", "Phase 1.2: Fetch plugin release data"):
+        if not _run("fetch_plugin_data.py", "Phase 1.2: Fetch plugin records from plugin-api"):
             print(
                 "\nWARNING: fetch_plugin_data.py failed.\n",
                 file=sys.stderr,
@@ -91,7 +91,6 @@ def main() -> int:
                 file=sys.stderr,
             )
 
-        _run("fetch_python_versions.py", "Phase 1.4: Fetch Python version data")
         _run("fetch_pypi_downloads.py", "Phase 1.5: Fetch PyPI downloads")
         _run(
             "build_release_contributors.py",

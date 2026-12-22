@@ -4,8 +4,8 @@ title: Ecosystem
 
 {{< include _setup.qmd >}}
 
-Plugins listed on [npe2api](https://api.napari.org) (the data behind the
-[napari hub](https://napari-hub.org)), with every release from PyPI.
+Plugins listed by [plugin-api](https://github.com/napari/plugin-api) (the data
+behind the [napari hub](https://napari-hub.org)), with every release on PyPI.
 
 ## New plugins
 

@@ -116,7 +116,7 @@ def main() -> int:
     csv_path = DATA_DIR / "github_repos.csv"
     if not csv_path.exists():
         print(
-            "ERROR: github_repos.csv not found. Run github_repos.py first.",
+            "ERROR: github_repos.csv not found. Run fetch_plugin_data.py first.",
             file=sys.stderr,
         )
         return 1
