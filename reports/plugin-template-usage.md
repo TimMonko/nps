@@ -1,10 +1,10 @@
 # napari-plugin-template usage
 
-Generated 2026-12-22 from plugin-api's records (720 plugins), GitHub repo inspection, and READMEs. The napari-plugin-template used **cookiecutter** until 2024-06-13, then switched to **copier**.
+Generated 2026-12-22 from plugin-api's records (721 plugins), GitHub repo inspection, and READMEs. The napari-plugin-template used **cookiecutter** until 2024-06-13, then switched to **copier**.
 
 ## Summary
 
-**516 of 720 plugins (72%)** show evidence of having used the napari-plugin-template.
+**516 of 721 plugins (72%)** show evidence of having used the napari-plugin-template.
 
 | era | count |
 |---|---|
@@ -12,10 +12,10 @@ Generated 2026-12-22 from plugin-api's records (720 plugins), GitHub repo inspec
 | copier | 100 |
 | template | 129 |
 | no | 152 |
-| no_github | 44 |
+| no_github | 45 |
 | unavailable | 8 |
 
-New plugins since 2025-09-01: **184**, of which **82 (45%)** use the template.
+New plugins since 2025-09-01: **185**, of which **82 (44%)** use the template.
 
 ## Methodology
 
@@ -31,7 +31,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 
 ## New plugins since 2025-09-01 using the template
 
-**82** of 184 new plugins.
+**82** of 185 new plugins.
 
 | name | first_release | template_era | evidence |
 |---|---|---|---|
@@ -224,6 +224,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-scopeone | 2026-12-14 | no |
 | tabulatrack | 2026-12-15 | no_github |
 | napari-bananaseg | 2026-12-17 | no |
+| napari-raiw | 2026-12-21 | no_github |
 
 ## All plugins
 
@@ -800,6 +801,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-molecular-cartography-viewer | 2026-02-21 | no_github | nan |
 | napari-npifile | 2026-03-14 | no_github | nan |
 | napari-nucleation-analyzer | 2026-08-20 | no_github | nan |
+| napari-raiw | 2026-12-21 | no_github | nan |
 | napari-rosettasciio | 2026-01-19 | no_github | nan |
 | napari-training-assistant | 2026-05-03 | no_github | nan |
 | napari-volkcell | 2026-11-29 | no_github | nan |
