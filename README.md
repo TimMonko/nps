@@ -28,7 +28,7 @@ fellowship/              # Fellowship narrative: proposal, blogs, conferences, f
 community/               # Working-group announcement, meeting notes, one-pager
 scripts/                 # Active metrics pipeline (fetch → compute → plot)
 notebooks/               # marimo notebooks for exploring metrics
-data/                    # Cached input data (npe2api, GitHub commits) + data/metrics/
+data/                    # Cached input data (plugin-api, GitHub commits) + data/metrics/
 plots/                   # Generated plots (png + svg + interactive html)
 reports/                 # Generated ecosystem reports (canonical: latest_ecosystem_report.md)
 ```
@@ -63,4 +63,4 @@ The interactive plot needs Plotly, which is in the `plot` environment.
 - [The Island Dispatch announcement](https://napari.org/island-dispatch/blog/plugin-sustainability-initiative.html)
 - [Working group meeting schedule](https://napari.org/stable/community/meeting_schedule.html)
 - [napari hub](https://napari-hub.org)
-- [npe2api](https://api.napari.org)
+- [plugin-api](https://github.com/napari/plugin-api)

@@ -73,8 +73,8 @@ def main() -> int:
     lines.append("# napari-plugin-template usage")
     lines.append("")
     lines.append(
-        f"Generated {GENERATED} from npe2api `extended_summary.json` "
-        f"({n_total} plugins), GitHub repo inspection, and PyPI descriptions. "
+        f"Generated {GENERATED} from plugin-api's records "
+        f"({n_total} plugins), GitHub repo inspection, and READMEs. "
         "The napari-plugin-template used **cookiecutter** until 2024-06-13, then "
         "switched to **copier**."
     )

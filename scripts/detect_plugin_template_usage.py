@@ -30,6 +30,7 @@ raw.githubusercontent.com for file contents).
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import subprocess
@@ -39,6 +40,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import pandas as pd
+
+from nps import plugin_api
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
@@ -77,7 +80,7 @@ README_CANDIDATES = ("README.md", "README.rst", "readme.md", "Readme.md", "READM
 ANSWERS_CANDIDATES = (".copier-answers.yml", ".copier-answers.yaml")
 COOKIECUTTER_FILE = ".cookiecutter.json"
 
-# Eras that warrant a PyPI-description fallback check (no repo to inspect)
+# Eras that warrant a README fallback check (no repo to inspect)
 PYPI_CHECK_ERAS = {"no", "no_github", "unavailable", "error"}
 
 
@@ -268,33 +271,28 @@ def classify_repo(owner: str, repo: str) -> dict:
     return result
 
 
-def check_pypi_description(name: str) -> tuple[str, str] | None:
-    """Check a plugin's PyPI long description for template markers.
+def check_readme(record: dict) -> tuple[str, str] | None:
+    """Check a plugin's README, from its plugin-api record, for template markers.
 
     Falls back on this when the repo can't be inspected (no GitHub URL,
-    deleted/private repo, or no marker found in the repo).  Returns
+    deleted/private repo, or no marker found in the repo).  Uses the README
+    as written (``readme``) when the record has it; otherwise its rendered
+    HTML, which has lost what the template hides in comments and its
+    reference-style links, so fewer plugins are recognised.  Returns
     (template_era, evidence) or None.
     """
-    import requests  # noqa: PLC0415
-
-    url = f"https://pypi.org/pypi/{name}/json"
-    try:
-        resp = requests.get(url, timeout=20)
-        if resp.status_code != 200:
-            return None
-        desc = resp.json().get("info", {}).get("description") or ""
-    except Exception:
-        return None
-
+    desc = record.get("readme")
+    if desc is None:
+        return check_readme_html(record.get("readme_html") or "")
     lower = desc.lower()
     has_name = any(n.lower() in lower for n in NAPARI_TEMPLATE_NAMES)
     if COPIER_GEN_RE.search(lower) and has_name:
-        return "copier", "pypi description: generated with copier via napari-plugin-template"
+        return "copier", "readme: generated with copier via napari-plugin-template"
     if COOKIECUTTER_GEN_RE.search(lower) and has_name:
-        return "cookiecutter", "pypi description: generated with cookiecutter via cookiecutter-napari-plugin"
+        return "cookiecutter", "readme: generated with cookiecutter via cookiecutter-napari-plugin"
     badge_hits = [m for m in TEMPLATE_BADGE_MARKERS if m in lower]
     if len(badge_hits) >= 2:
-        return "template", "pypi description: template badge block"
+        return "template", "readme: template badge block"
     # classic template README *reference-style* link footer, e.g.
     #   [napari-plugin-template]: https://github.com/napari/napari-plugin-template
     # (a plain inline mention/link, e.g. "Try the napari plugin template",
@@ -304,7 +302,22 @@ def check_pypi_description(name: str) -> tuple[str, str] | None:
         re.I,
     )
     if footer_re.search(lower):
-        return "template", "pypi description: template README footer"
+        return "template", "readme: template README footer"
+    return None
+
+
+def check_readme_html(readme_html: str) -> tuple[str, str] | None:
+    """The README check on rendered HTML: phrases in its text, badge URLs in its HTML."""
+    lower = html.unescape(readme_html).lower()
+    text = " ".join(re.sub(r"<[^>]+>", " ", lower).split())
+    has_name = any(n.lower() in lower for n in NAPARI_TEMPLATE_NAMES)
+    if COPIER_GEN_RE.search(text) and has_name:
+        return "copier", "readme: generated with copier via napari-plugin-template"
+    if COOKIECUTTER_GEN_RE.search(text) and has_name:
+        return "cookiecutter", "readme: generated with cookiecutter via cookiecutter-napari-plugin"
+    badge_hits = [m for m in TEMPLATE_BADGE_MARKERS if m in lower]
+    if len(badge_hits) >= 2:
+        return "template", "readme: template badge block"
     return None
 
 
@@ -365,10 +378,11 @@ def main() -> int:
     out = out.sort_values("name").reset_index(drop=True)
     out["pypi_evidence"] = ""
 
-    # PyPI-description fallback for plugins we could not confirm from a repo
+    # README fallback for plugins we could not confirm from a repo
+    records = {plugin_api.pypi_name(r): r for r in plugin_api.records()}
     for idx in out.index[out["template_era"].isin(PYPI_CHECK_ERAS)]:
         name = out.at[idx, "name"]
-        hit = check_pypi_description(name)
+        hit = check_readme(records.get(name, {}))
         if hit:
             era, evidence = hit
             out.at[idx, "template_era"] = era
@@ -376,13 +390,12 @@ def main() -> int:
             out.at[idx, "evidence"] = (
                 f"{out.at[idx, 'evidence']}; {evidence}".lstrip("; ").strip()
             )
-        time.sleep(0.03)
 
     out.to_csv(OUT_CSV, index=False)
     print(f"\nSaved {len(out)} rows to {OUT_CSV}", file=sys.stderr)
 
     counts = out["template_era"].value_counts()
-    print("\n=== Template era counts (repo + PyPI description) ===", file=sys.stderr)
+    print("\n=== Template era counts (repo + README) ===", file=sys.stderr)
     for k, v in counts.items():
         print(f"  {k:14s} {v}", file=sys.stderr)
 

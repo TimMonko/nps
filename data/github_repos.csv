@@ -10,7 +10,7 @@ AppleT3,https://github.com/hereariim/appletree
 arcos-gui,https://github.com/bgraedel/arcos-gui
 arcosPx-napari,https://github.com/pertzlab/arcosPx-napari
 avidaq,
-AxonDeepSeg,https://github.com/neuropoly/axondeepseg
+AxonDeepSeg,https://github.com/axondeepseg/axondeepseg
 baclct,https://github.com/bmcv/baclct
 bbii-decon,https://github.com/gdellaire/bbii-decon
 beetlesafari,https://github.com/haesleinhuepf/beetlesafari
@@ -74,6 +74,7 @@ guanine-crystal-analysis,https://github.com/biapol/guanine-crystal-analysis
 HaemoLynx,https://github.com/physiomelinks/HaemoLynx
 hesperos,https://github.com/chgodard/hesperos
 hipocount-napari,https://github.com/wisstock/hipocount-napari
+hires-window-screenshot,https://github.com/ccp-volume-em/hires-window-screenshot
 iacs-ipac-reader,https://github.com/zcqwh/iacs_ipac_reader
 ilastik-napari,https://github.com/ilastik/ilastik-napari
 Image-Composer,https://github.com/MBPhys/Image-Composer
@@ -110,6 +111,7 @@ mousechd-napari,https://github.com/hnguyentt/mousechd-napari
 movement,https://github.com/neuroinformatics-unit/movement
 MSI-Explorer,https://github.com/MMV-Lab/MSI-Explorer
 multireg,
+muvis-align,https://github.com/ccp-volume-em/muvis-align
 myopari,
 nagini3d-napari,https://github.com/QuentinRapilly/nagini3d-napari
 napam,https://github.com/JB4Jaison/napam
@@ -120,14 +122,14 @@ napari-3d-ortho-viewer,https://github.com/gatoniel/napari-3d-ortho-viewer
 napari-3D-registration,https://github.com/GuignardLab/napari-3D-registration
 napari-3dtimereg,
 napari-accelerated-pixel-and-object-classification,https://github.com/haesleinhuepf/napari-accelerated-pixel-and-object-classification
+napari-activity-monitor,
 napari-affinities,https://github.com/pattonw/napari-affinities
 napari-afmreader,https://github.com/AFM-SPM/napari-afmreader
 napari-afmslicer,https://github.com/AFM-SPM/napari-afmslicer
+napari-aft,https://github.com/DBI-INFRA/napari-aft
 napari-ai-lab,https://github.com/True-North-Intelligent-Algorithms/napari-ai-lab
-napari-aibirthday,https://github.com/hanshs474/napari-aibirthday
 napari-aicsimageio,https://github.com/AllenCellModeling/napari-aicsimageio
 napari-aideveloper,https://github.com/zcqwh/napari-aideveloper
-napari-aigifmaker,https://github.com/hanshs474/napari-aigifmaker
 napari-align-annotator,https://github.com/spsalmon/napari-align-annotator
 napari-allencell-annotator,https://github.com/aics-int/napari-allencell-annotator
 napari-allencell-segmenter,https://github.com/AllenCell/napari-allencell-segmenter
@@ -150,6 +152,7 @@ napari-atlas-stitch,https://github.com/wulinteousa2-hash/napari-atlas-stitch
 napari-automatic-range,https://github.com/pacomito/napari-automatic-range
 napari-bacseg,https://github.com/piedrro/napari-bacseg
 napari-bacteria-density,https://github.com/MontpellierRessourcesImagerie/napari-bacteria-density
+napari-bananaseg,https://github.com/neurobiology-ut/napari-bananaseg
 napari-basicpy,https://github.com/peng-lab/napari-basicpy
 napari-bbox,https://github.com/bauerdavid/napari-bbox
 napari-bbox-fix,https://github.com/bauerdavid/napari-bbox
@@ -249,7 +252,6 @@ napari-ehooke,https://github.com/antmsbrito/napari-ehooke
 napari-elementary-numpy-operations,https://github.com/MBPhys/napari-elementary-numpy-operations
 napari-em-assistant,https://github.com/wulinteousa2-hash/napari-em-assistant
 napari-em-reader,https://github.com/brisvag/napari-em-reader
-napari-emaki,https://github.com/hanshs474/napari-emaki
 napari-EMD,https://github.com/NickiShaw/napari-EMD
 napari-epyseg,https://github.com/Image-Analysis-Hub/napari-epyseg
 napari-error-reporter,https://github.com/tlambert03/napari-error-reporter
@@ -279,7 +281,6 @@ napari-fluoresfm,https://github.com/qiqi-lu/napari-fluoresfm
 napari-foambryo,https://github.com/VirtualEmbryo/napari-foambryo
 napari-folder-browser,https://github.com/haesleinhuepf/napari-folder-browser
 napari-fractal-tasks,https://github.com/krentzd/napari-fractal-tasks
-napari-freeimagetovideo,https://github.com/hanshs474/napari-freeimagetovideo
 napari-ft,
 napari-fungiform,https://github.com/lxfhfut/Fungiform
 napari-geff,
@@ -324,7 +325,6 @@ napari-iss-tdflim-reader,https://github.com/DBP008/napari-iss-tdflim-reader
 napari-itk-io,https://github.com/InsightSoftwareConsortium/napari-itk-io
 napari-J,https://github.com/MontpellierRessourcesImagerie/napari-J
 napari-k2-WaveBreaker,
-napari-kavel,https://github.com/hanshs474/napari-kavel
 napari-kics,
 napari-kld,
 napari-kldeconv,https://github.com/qiqi-lu/napari-kldeconv
@@ -393,13 +393,12 @@ napari-molseeq,https://github.com/piedrro/napari-molseeq
 napari-moltrack,https://github.com/piedrro/napari-moltrack
 napari-morans-i,https://github.com/lukasjarzembowski/napari-morans-i
 napari-morphodynamics,https://github.com/guiwitz/napari-morphodynamics
-napari-mouse-controls,https://github.com/haesleinhuepf/napari-mouse-control
+napari-mouse-controls,https://github.com/haesleinhuepf/napari-mouse-controls
 napari-mouse-tumour-annotation,https://github.com/bastienchesaux/napari-mouse-tumour-annotation
-napari-movoa,https://github.com/hanshs474/napari-movoa
 napari-mrcfile-handler,https://github.com/Croxa/napari-mrcfile_handler
 napari-mrcfile-reader,https://github.com/alisterburt/napari-mrcfile-reader
 napari-multi-channel-surface,https://github.com/judithlutton/napari-multi-channel-surface
-napari-multitask,
+napari-multitask,https://github.com/hanjinliu/napari-multitask
 napari-musa,https://github.com/hyperpolimi/napari-musa
 napari-myelin-quantifier,https://github.com/wulinteousa2-hash/napari-myelin-quantifier
 napari-mzarr,
@@ -412,6 +411,7 @@ napari-nD-annotator,https://github.com/bauerdavid/napari-nD-annotator
 napari-nd-cropper,https://github.com/MBPhys/napari-nd-cropper
 napari-nd2,https://github.com/georgeoshardo/napari-nd2
 napari-nd2-folder-viewer,https://github.com/gatoniel/napari-nd2-folder-viewer
+napari-nd2-loader,https://github.com/N-Friederich/napari-nd2-loader
 napari-nd2-spectral-ome-zarr,https://github.com/wulinteousa2-hash/napari-nd2-spectral-ome-zarr
 napari-ndev,https://github.com/TimMonko/napari-ndev
 napari-ndtiffs,https://github.com/tlambert03/napari-ndtiffs
@@ -489,6 +489,7 @@ napari-qrcode-barcode-scanner,https://github.com/qrcode-ai-com/qrcode-barcode-sc
 napari-quantem,https://github.com/ArrojoDrigoLab/QuantEM
 napari-quoll,https://github.com/rosalindfranklininstitute/napari-quoll
 napari-racc,https://github.com/rensutheart/napari-racc
+napari-raiw,
 napari-reco-plugin,https://github.com/Clementcmoi/Reconstruction-napari-plugin
 napari-relax,https://github.com/guignardlab/napari-relax
 napari-rembg,https://github.com/EPFL-Center-for-Imaging/napari-rembg
@@ -509,6 +510,7 @@ napari-samv2,https://github.com/Krishvraman/napari-SAMV2
 napari-save-transformed,https://github.com/fmi-faim/napari-save-transformed
 napari-saveas-dtype,https://github.com/bauerdavid/napari-saveas-dtype
 napari-sc3D-viewer,https://github.com/GuignardLab/napari-sc3D-viewer
+napari-scopeone,https://github.com/Experimental-Microscopy-Lab/ScopeOne
 napari-script-editor,https://github.com/haesleinhuepf/napari-script-editor
 napari-sdeconv,https://github.com/sylvainprigent/napari-sdeconv
 napari-sediment,https://github.com/guiwitz/napari-sediment
@@ -570,7 +572,7 @@ napari-synaptogram,https://github.com/bburan/napari-synaptogram
 napari-tabu,https://github.com/haesleinhuepf/napari-tabu
 napari-tapenade-processing,https://github.com/jules-vanaret/napari-tapenade-processing
 napari-tardis-em,https://github.com/SMLC-NYSBC/napari-tardis_em
-napari-text-layer,
+napari-text-layer,https://github.com/hanjinliu/napari-text-layer
 napari-tiff,https://github.com/napari/napari-tiff
 napari-tiledb-bioimg,https://github.com/TileDB-Inc/napari-tiledb-bioimg
 napari-tiler,https://github.com/tdmorello/napari-tiler
@@ -610,15 +612,15 @@ napari-vascilia,https://github.com/ucsdmanorlab/Napari-VASCilia
 napari-vector-graphics,https://github.com/JoOkuma/napari-vector-graphics
 napari-vectorizer,https://github.com/tha-santacruz/napari-vectorizer
 napari-vedo-bridge,https://github.com/jo-mueller/napari-vedo-bridge
-napari-veida,https://github.com/hanshs474/napari-veida
 napari-vemseg,
 napari-vesicles-segmentation,https://github.com/alexisjapas/napari-vesicles-segmentation
-napari_video,https://github.com/janclemenslab/napari-video
+napari-video,https://github.com/janclemenslab/napari-video
 napari-video-cvdask,https://github.com/nickdelgrosso/napari-video-cvdask
 napari-vipp,https://github.com/rensutheart/napari-vipp
 napari-virtual-reader,https://github.com/sebi06/napari-virtual-reader
 napari-vizsla,
 napari-vodex,https://github.com/LemonJust/napari-vodex
+napari-volkcell,
 napari-volume-spin,https://github.com/Macl-I/napari-volume-spin
 napari-voxtell,https://github.com/MIC-DKFZ/napari-voxtell
 napari-workflow-inspector,https://github.com/haesleinhuepf/napari-workflow-inspector
@@ -698,6 +700,7 @@ snouty-viewer,https://github.com/aelefebv/snouty-viewer
 spatiato,https://github.com/vibspatial/spatiato
 spots-in-yeasts,https://github.com/MontpellierRessourcesImagerie/spots-in-yeasts
 stardist-napari,https://github.com/stardist/stardist-napari
+tabulatrack,
 test-detect-spots,
 the-segmentation-game,https://github.com/haesleinhuepf/the-segmentation-game
 tomopari,
