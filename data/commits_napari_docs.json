@@ -1,5 +1,50 @@
 [
   {
+    "login": "TimMonko",
+    "date": "2026-12-18T21:02:50Z",
+    "sha": "8ac9d049735f53b07946b3be8d2bfebbab4b4f05"
+  },
+  {
+    "login": "brisvag",
+    "date": "2026-12-17T22:17:23Z",
+    "sha": "c869cdfc319c5ceca14a3b8af01c8d0abeef0d1e"
+  },
+  {
+    "login": "brisvag",
+    "date": "2026-12-17T13:41:00Z",
+    "sha": "263c8c1a0428e0f45c8a27283f0d06973cc582a8"
+  },
+  {
+    "login": "brisvag",
+    "date": "2026-12-17T13:40:41Z",
+    "sha": "094856a8e5f8676b0ae21993c5fdd84aa5ee125d"
+  },
+  {
+    "login": "jni",
+    "date": "2026-12-17T09:36:08Z",
+    "sha": "797add99c1354ff11c0a20bfe5938de580268258"
+  },
+  {
+    "login": "brisvag",
+    "date": "2026-12-15T19:13:15Z",
+    "sha": "c534b2c1f54d4b55a3101fbd9ec8b15de206a0b2"
+  },
+  {
+    "login": "Czaki",
+    "date": "2026-12-07T11:43:55Z",
+    "sha": "1d347d56a38424c75ee5a73958a011852f5e9e0f"
+  },
+  {
+    "login": "ClementCaporal",
+    "date": "2026-12-02T18:58:52Z",
+    "sha": "63bb92051ed26d6a16aa3d85389eb04989f43e3e"
+  },
+  {
+    "login": "TimMonko",
+    "date": "2026-12-01T18:32:32Z",
+    "sha": "f4c0dfd959849f73437fea098051a875d1519569"
+  },
+  {
     "login": "brisvag",
     "date": "2026-11-23T22:21:15Z",
     "sha": "e9542b3dba0bf80c627d119fa9b7aef4a946d9dc"

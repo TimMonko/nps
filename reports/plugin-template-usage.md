@@ -1,21 +1,21 @@
 # napari-plugin-template usage
 
-Generated 2026-11-25 from npe2api `extended_summary.json` (718 plugins), GitHub repo inspection, and PyPI descriptions. The napari-plugin-template used **cookiecutter** until 2024-06-13, then switched to **copier**.
+Generated 2026-12-22 from plugin-api's records (720 plugins), GitHub repo inspection, and READMEs. The napari-plugin-template used **cookiecutter** until 2024-06-13, then switched to **copier**.
 
 ## Summary
 
-**513 of 718 plugins (71%)** show evidence of having used the napari-plugin-template.
+**516 of 720 plugins (72%)** show evidence of having used the napari-plugin-template.
 
 | era | count |
 |---|---|
-| cookiecutter | 288 |
-| copier | 98 |
-| template | 127 |
-| no | 146 |
+| cookiecutter | 287 |
+| copier | 100 |
+| template | 129 |
+| no | 152 |
 | no_github | 44 |
-| unavailable | 15 |
+| unavailable | 8 |
 
-New plugins since 2025-09-01: **182**, of which **79 (43%)** use the template.
+New plugins since 2025-09-01: **184**, of which **82 (45%)** use the template.
 
 ## Methodology
 
@@ -31,7 +31,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 
 ## New plugins since 2025-09-01 using the template
 
-**79** of 182 new plugins.
+**82** of 184 new plugins.
 
 | name | first_release | template_era | evidence |
 |---|---|---|---|
@@ -39,81 +39,84 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-omero-downloader-cci | 2025-09-04 | copier | .copier-answers.yml |
 | orchardseg | 2025-09-10 | template | README template badge block |
 | orseg | 2025-09-10 | copier | .copier-answers.yml; README template badge block |
-| cryovit-napari | 2025-09-23 | copier | pypi description: generated with copier via napari-plugin-template |
-| napari-orientation | 2025-10-10 | copier | pypi description: generated with copier via napari-plugin-template |
-| patchlabel | 2025-10-13 | copier | pypi description: generated with copier via napari-plugin-template |
+| cryovit-napari | 2025-09-23 | copier | readme: generated with copier via napari-plugin-template |
+| napari-orientation | 2025-10-10 | copier | readme: generated with copier via napari-plugin-template |
+| patchlabel | 2025-10-13 | copier | readme: generated with copier via napari-plugin-template |
 | ndevio | 2025-10-14 | template | README template badge block |
 | napari-orthogonal-views | 2025-10-15 | copier | README: generated with copier via napari-plugin-template |
 | secondharmonic | 2025-11-01 | copier | README: generated with copier via napari-plugin-template |
 | napari-synaptogram | 2025-11-06 | copier | .copier-answers.yml; README template badge block |
-| napari-musa | 2025-11-10 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-musa | 2025-11-10 | copier | readme: generated with copier via napari-plugin-template |
 | napari-multi-channel-surface | 2025-11-12 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-micromorph | 2025-11-19 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-micromorph | 2025-11-19 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-signal-classifier | 2025-11-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-piscis | 2025-11-28 | template | pypi description: template badge block |
-| napari-stream | 2025-12-02 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-piscis | 2025-11-28 | template | readme: template badge block |
+| napari-stream | 2025-12-02 | copier | readme: generated with copier via napari-plugin-template |
 | nagini3d-napari | 2025-12-08 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-3d-label-eraser | 2025-12-09 | template | pypi description: template badge block |
+| napari-3d-label-eraser | 2025-12-09 | template | readme: template badge block |
 | napari-segmentation-toolbox | 2025-12-12 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | ndev-workflows | 2025-12-22 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-plugin-test-ferrinm | 2025-12-23 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| pyphenix | 2026-01-02 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| gfap-segmenter | 2026-01-08 | template | pypi description: template badge block |
-| napari-ft | 2026-01-19 | copier | pypi description: generated with copier via napari-plugin-template |
+| pyphenix | 2026-01-02 | copier | .copier-answers.yml; README template badge block |
+| gfap-segmenter | 2026-01-08 | template | readme: template badge block |
+| napari-ft | 2026-01-19 | copier | readme: generated with copier via napari-plugin-template |
 | napari-metadata | 2026-01-20 | template | README template badge block |
 | napari-bbox-fix | 2026-02-03 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-myelin-quantifier | 2026-02-06 | copier | .copier-answers.yml |
 | deepphenotree | 2026-02-09 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-ortho | 2026-02-18 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-etminflux-data-viewer | 2026-02-20 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-yolopt | 2026-02-23 | copier | pypi description: generated with copier via napari-plugin-template |
-| napari-TopoStats | 2026-02-25 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-yolopt | 2026-02-23 | copier | readme: generated with copier via napari-plugin-template |
+| napari-TopoStats | 2026-02-25 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-resview | 2026-02-26 | copier | .copier-answers.yml; README template badge block |
-| napari-grid-curator | 2026-03-03 | template | none; pypi description: template README footer |
+| napari-grid-curator | 2026-03-03 | template | none; readme: template README footer |
 | ome-zarrpari | 2026-03-11 | template | README template badge block |
 | napari-mouse-tumour-annotation | 2026-03-17 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-layer-statistics | 2026-03-26 | copier | README: generated with copier via napari-plugin-template |
-| emcfsys | 2026-03-31 | template | pypi description: template README footer |
-| tomopari | 2026-04-03 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| emcfsys | 2026-03-31 | template | readme: template README footer |
+| tomopari | 2026-04-03 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-clipping-planes-controls | 2026-04-08 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-pyvertexmodel | 2026-04-09 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | ellipse-nuclei-segmentation | 2026-04-13 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-saveas-dtype | 2026-04-14 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-iss-tdflim-reader | 2026-04-26 | copier | .copier-answers.yml; README template badge block |
 | napari-colocalization | 2026-04-30 | copier | .copier-answers.yml; README template badge block |
-| napari-spam | 2026-05-08 | template | pypi description: template README footer |
+| napari-spam | 2026-05-08 | template | readme: template README footer |
 | napari-morans-i | 2026-05-09 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | microglia-analyzer | 2026-05-11 | template | .napari-hub/ + test_and_deploy.yml |
 | filament-toolbox | 2026-05-17 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-czi | 2026-05-19 | copier | pypi description: generated with copier via napari-plugin-template |
-| napari-cci-annotator2 | 2026-05-27 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-czi | 2026-05-19 | copier | readme: generated with copier via napari-plugin-template |
+| napari-cci-annotator2 | 2026-05-27 | copier | readme: generated with copier via napari-plugin-template |
 | napari-persistent-homology | 2026-06-01 | copier | .copier-answers.yml; README template badge block |
 | napari-isbem | 2026-06-09 | template | README template badge block |
 | napari-n5 | 2026-06-26 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-dm4topng | 2026-07-13 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-dm4topng | 2026-07-13 | copier | readme: generated with copier via napari-plugin-template |
 | napari-gribberish | 2026-07-14 | copier | .copier-answers.yml; README template badge block |
 | napari-microscopy-metrics | 2026-07-15 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-segmencolo | 2026-07-27 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-segmencolo | 2026-07-27 | copier | readme: generated with copier via napari-plugin-template |
 | napari-flopa | 2026-07-28 | copier | .copier-answers.yml |
 | napari-ai-lab | 2026-08-07 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-volume-spin | 2026-08-24 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | trackin | 2026-08-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-sigma | 2026-09-01 | template | .napari-hub/ + test_and_deploy.yml |
-| napari-vizsla | 2026-09-05 | template | pypi description: template badge block |
+| napari-vizsla | 2026-09-05 | template | readme: template badge block |
 | napari-align-annotator | 2026-09-24 | copier | README: generated with copier via napari-plugin-template |
 | napari-relax | 2026-09-24 | copier | README: generated with copier via napari-plugin-template |
 | carltonlab-napari-tools | 2026-09-28 | template | .napari-hub/ + test_and_deploy.yml |
-| napari-turbobox | 2026-10-01 | template | none; pypi description: template badge block |
 | napari-profilometry | 2026-10-13 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-meta-tiff | 2026-10-15 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-meta-tiff | 2026-10-15 | copier | readme: generated with copier via napari-plugin-template |
 | napari-lazystack | 2026-10-22 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-imaref | 2026-10-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-afmslicer | 2026-10-26 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-apply-transforms | 2026-10-27 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| phenome-gui | 2026-10-27 | copier | pypi description: generated with copier via napari-plugin-template |
+| phenome-gui | 2026-10-27 | copier | readme: generated with copier via napari-plugin-template |
 | napari-flicker | 2026-10-30 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-point-proofread | 2026-11-04 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-locpix2 | 2026-11-06 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-nd2-loader | 2026-11-26 | template | README template badge block |
+| muvis-align | 2026-12-01 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
+| napari-activity-monitor | 2026-12-07 | template | readme: template badge block |
+| hires-window-screenshot | 2026-12-16 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 
 ### New plugins NOT flagged
 
@@ -193,9 +196,9 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-track-edit | 2026-09-26 | no |
 | effusive | 2026-09-28 | no_github |
 | spatiato | 2026-10-01 | no |
+| napari-turbobox | 2026-10-01 | no |
 | napari-openreadout | 2026-10-03 | no |
 | napari-etsam | 2026-10-11 | no |
-| napari-kavel | 2026-10-15 | unavailable |
 | napari-cellposesam | 2026-10-15 | no |
 | napari-foambryo | 2026-10-17 | no |
 | napari-he-dapi | 2026-10-18 | no |
@@ -215,13 +218,12 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | deepblur-napari | 2026-11-18 | no |
 | napari-lumic-cci | 2026-11-19 | no |
 | napari-label-assistant | 2026-11-19 | no_github |
-| napari-movoa | 2026-11-20 | unavailable |
-| napari-emaki | 2026-11-20 | unavailable |
-| napari-veida | 2026-11-21 | unavailable |
 | napari-qrcode-barcode-scanner | 2026-11-22 | no |
-| napari-freeimagetovideo | 2026-11-22 | unavailable |
-| napari-aigifmaker | 2026-11-22 | unavailable |
-| napari-aibirthday | 2026-11-23 | unavailable |
+| napari-volkcell | 2026-11-29 | no_github |
+| napari-aft | 2026-11-30 | no |
+| napari-scopeone | 2026-12-14 | no |
+| tabulatrack | 2026-12-15 | no_github |
+| napari-bananaseg | 2026-12-17 | no |
 
 ## All plugins
 
@@ -234,30 +236,30 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | PlatyMatch | 2021-05-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | PoseR-napari | 2023-02-21 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | arcos-gui | 2022-02-24 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| avidaq | 2022-07-21 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| avidaq | 2022-07-21 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | bbii-decon | 2021-12-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | brainglobe-registration | 2025-01-27 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | brainglobe-stitch | 2024-10-16 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | brainrender-napari | 2023-10-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | cellpose-napari | 2021-04-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| cochlea-synapseg | 2024-11-07 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| cochlea-synapseg | 2024-11-07 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | cut-detector | 2023-10-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | disease-classifier | 2022-06-07 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| fish-scan | 2024-08-14 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
-| generate-dense-patches | 2023-09-12 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
-| grabber-ift | 2021-12-12 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| fish-scan | 2024-08-14 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
+| generate-dense-patches | 2023-09-12 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
+| grabber-ift | 2021-12-12 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | guanine-crystal-analysis | 2022-07-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | hesperos | 2022-05-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | iacs-ipac-reader | 2022-01-21 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | iterseg | 2023-12-01 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| koopa-viz | 2022-09-29 | cookiecutter | none; pypi description: generated with cookiecutter via cookiecutter-napari-plug |
-| lasso-3d | 2025-01-09 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| koopa-viz | 2022-09-29 | cookiecutter | none; readme: generated with cookiecutter via cookiecutter-napari-plugin |
+| lasso-3d | 2025-01-09 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | manini | 2023-11-04 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | mmv-h4cells | 2024-10-24 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | mmv-h4tracks | 2024-03-22 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | morphometrics | 2022-03-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | morphometrics-engine | 2022-10-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| multireg | 2023-06-09 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| multireg | 2023-06-09 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napam | 2024-04-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-3D-registration | 2025-07-08 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-3d-counter | 2023-10-18 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -268,9 +270,9 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-IP-workflow | 2022-05-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-J | 2022-01-07 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-PHILOW | 2022-05-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-PixSeq | 2024-02-29 | cookiecutter | none; pypi description: generated with cookiecutter via cookiecutter-napari-plug |
+| napari-PixSeq | 2024-02-29 | cookiecutter | none; readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-SAM4IS | 2023-04-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-TopoStats | 2026-02-25 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-TopoStats | 2026-02-25 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-accelerated-pixel-and-object-classification | 2021-10-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-affinities | 2022-06-12 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-aideveloper | 2022-05-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -281,7 +283,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-annotatorj | 2022-05-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-aphid | 2023-01-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-apple | 2022-06-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-apr-viewer | 2021-11-30 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-apr-viewer | 2021-11-30 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-bacseg | 2023-02-24 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-basicpy | 2022-01-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-bbox | 2023-03-24 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -293,19 +295,19 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-bio-sample-data | 2022-07-12 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-biomag-annotator | 2024-01-11 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-bleach-correct | 2022-09-22 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-blender | 2024-07-03 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-blender | 2024-07-03 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-blob-detection | 2022-04-22 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-blosc2 | 2024-07-11 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-blosc2 | 2024-07-11 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-blossom | 2022-06-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-boardgame-maker | 2023-08-13 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-boardgame-maker | 2023-08-13 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-boids | 2022-08-08 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-boxmanager | 2022-09-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-brainbow-diagnose | 2023-01-25 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-brightness-contrast | 2021-08-07 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-brushsettings | 2021-08-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-bud-cell-segmenter | 2022-11-14 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-bud-cell-segmenter | 2022-11-14 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-buds | 2022-08-16 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-calibration | 2022-08-23 | cookiecutter | none; pypi description: generated with cookiecutter via cookiecutter-napari-plug |
+| napari-calibration | 2022-08-23 | cookiecutter | none; readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-ccp4map | 2021-10-04 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-cell-centroid-annotator | 2023-03-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-cellseg3d | 2022-06-25 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -330,19 +332,19 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-deeplabcut | 2022-06-03 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-deepmeta | 2021-06-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-dexp | 2021-07-01 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-dmc-brainmap | 2025-02-18 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-dmc-brainmap | 2025-02-18 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-dvid | 2021-06-09 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-dzi-zarr | 2020-08-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-easy-augment-batch-dl | 2024-08-18 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-easy-augment-batch-dl | 2024-08-18 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-ehooke | 2023-03-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-em-reader | 2021-02-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-exodeepfinder | 2024-06-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-fast4dreg | 2024-07-03 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-fast4dreg | 2024-07-03 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-features-selector | 2023-03-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-figure | 2023-06-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-filament-annotator | 2022-10-04 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-filaments | 2022-07-01 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-file2folder | 2024-10-28 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-file2folder | 2024-10-28 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-folder-browser | 2021-10-03 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-generic-SIMulator | 2022-06-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-grid-cropping | 2024-10-08 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -355,22 +357,22 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-imaris-loader | 2021-10-21 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-imodmodel | 2024-04-16 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-imsmicrolink | 2021-12-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-indices | 2023-05-30 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-indices | 2023-05-30 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-input-visualizer | 2022-10-10 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-k2-WaveBreaker | 2024-12-02 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-kics | 2022-05-02 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-k2-WaveBreaker | 2024-12-02 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-kics | 2022-05-02 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-label-interpolator | 2022-09-08 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-labelimg4classification | 2021-12-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-labeling | 2022-05-09 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-labelling-assistant | 2022-01-19 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-labelprop | 2023-06-19 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-labelprop | 2023-06-19 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-labels-overlap | 2021-11-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-large-image-importer | 2023-02-21 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-layer-details-display | 2021-11-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-layer-table | 2022-04-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-lazy-openslide | 2020-07-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-listener | 2023-03-21 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-live-flim | 2022-11-09 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-live-flim | 2022-11-09 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-live-recording | 2021-10-05 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-locan | 2023-10-29 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-locpix | 2023-01-16 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -383,14 +385,14 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-merge-stardist-masks | 2022-08-31 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-meshio | 2023-03-07 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-metroid | 2022-03-24 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-micromorph | 2025-11-19 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-micromorph | 2025-11-19 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-microtubule-analyzer | 2023-10-03 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-mm3 | 2022-06-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-molecule-reader | 2021-12-21 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-mouse-controls | 2021-10-30 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-mouse-controls | 2021-10-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-mrcfile-handler | 2021-08-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-mrcfile-reader | 2020-10-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-mzarr | 2023-06-02 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-mzarr | 2023-06-02 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-nD-annotator | 2022-06-01 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-nanopyx | 2023-05-10 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-napari | 2023-04-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -398,14 +400,14 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-nd2-folder-viewer | 2022-08-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-ndev | 2023-01-31 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-ndtiffs | 2020-05-06 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-nibabel | 2023-02-10 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-nibabel | 2023-02-10 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-obj | 2023-04-05 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-omaas | 2022-08-09 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-ome-zarr | 2021-06-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-openfibsem | 2023-09-22 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-opt-handler | 2024-07-03 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-organoid-counter | 2022-04-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-parallel | 2023-09-20 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-parallel | 2023-09-20 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-patchcreator | 2022-08-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-pdr-reader | 2022-07-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-pixel-correction | 2022-09-19 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -416,7 +418,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-potential-field-navigation | 2024-02-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-power-spectrum | 2022-04-08 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-power-widgets | 2022-11-11 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-pram | 2022-04-29 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-pram | 2022-04-29 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-properties-plotter | 2021-05-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-properties-viewer | 2021-04-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-psf-analysis | 2022-03-30 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -449,7 +451,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-signal-classifier | 2025-11-26 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-sim-processor | 2022-05-04 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-simpleannotate | 2023-10-29 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-sketchpose | 2023-11-07 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-sketchpose | 2023-11-07 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-skimage | 2024-05-29 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-skimage-regionprops | 2021-06-07 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-solarized | 2023-01-23 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -465,7 +467,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-stl-exporter | 2021-10-06 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-stracking | 2021-08-11 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-superres | 2023-06-29 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-svetlana | 2022-11-22 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-svetlana | 2022-11-22 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-svg | 2020-04-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-tabu | 2021-10-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-tapenade-processing | 2024-08-13 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -481,7 +483,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-trait2d | 2022-07-09 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-turing | 2022-08-08 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-tyssue | 2022-10-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| napari-ufish | 2023-09-30 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| napari-ufish | 2023-09-30 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-ui-tracer | 2023-03-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-umap | 2022-11-01 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-unicell | 2022-11-12 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -500,15 +502,14 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-zelda | 2021-10-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | napari-zplane-depth-colorizer | 2024-10-14 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | natari | 2021-10-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| okapi-em | 2022-10-19 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| okapi-em | 2022-10-19 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | ortho-view-napari | 2021-06-15 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | palmari | 2022-05-06 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | platelet-unet-watershed | 2021-07-01 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | set-calibration | 2023-11-03 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | snouty-viewer | 2022-08-31 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| spots-in-yeasts | 2023-08-29 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
-| test-detect-spots | 2023-04-20 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
-| tomopari | 2026-04-03 | cookiecutter | pypi description: generated with cookiecutter via cookiecutter-napari-plugin |
+| test-detect-spots | 2023-04-20 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
+| tomopari | 2026-04-03 | cookiecutter | readme: generated with cookiecutter via cookiecutter-napari-plugin |
 | trackin | 2026-08-28 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | vollseg-napari-mtrack | 2022-12-20 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | vollseg-napari-trackmate | 2022-12-31 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
@@ -516,15 +517,17 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | yt-napari | 2022-05-02 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | zarpaint | 2021-06-17 | cookiecutter | README: generated with cookiecutter via cookiecutter-napari-plugin |
 | AppleT3 | 2025-04-19 | copier | README: generated with copier via napari-plugin-template |
-| brendan-beads | 2025-05-20 | copier | pypi description: generated with copier via napari-plugin-template |
-| cryovit-napari | 2025-09-23 | copier | pypi description: generated with copier via napari-plugin-template |
+| brendan-beads | 2025-05-20 | copier | readme: generated with copier via napari-plugin-template |
+| cryovit-napari | 2025-09-23 | copier | readme: generated with copier via napari-plugin-template |
 | deepphenotree | 2026-02-09 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | ellipse-nuclei-segmentation | 2026-04-13 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | filament-toolbox | 2026-05-17 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| frontveg | 2025-04-20 | copier | pypi description: generated with copier via napari-plugin-template |
+| frontveg | 2025-04-20 | copier | readme: generated with copier via napari-plugin-template |
 | fspi-analysis | 2025-05-18 | copier | README: generated with copier via napari-plugin-template |
+| hires-window-screenshot | 2026-12-16 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | mmv-regionseg | 2025-03-21 | copier | README: generated with copier via napari-plugin-template |
 | mobiofox | 2025-07-21 | copier | README: generated with copier via napari-plugin-template |
+| muvis-align | 2026-12-01 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | nagini3d-napari | 2025-12-08 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-afmslicer | 2026-10-26 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-ai-lab | 2026-08-07 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
@@ -536,49 +539,49 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-bioio-reader | 2025-07-04 | copier | README: generated with copier via napari-plugin-template |
 | napari-bluesky | 2024-11-29 | copier | README: generated with copier via napari-plugin-template |
 | napari-camera | 2025-03-26 | copier | README: generated with copier via napari-plugin-template |
-| napari-cci-annotator | 2025-05-26 | copier | pypi description: generated with copier via napari-plugin-template |
-| napari-cci-annotator2 | 2026-05-27 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-cci-annotator | 2025-05-26 | copier | readme: generated with copier via napari-plugin-template |
+| napari-cci-annotator2 | 2026-05-27 | copier | readme: generated with copier via napari-plugin-template |
 | napari-clipping-planes-controls | 2026-04-08 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-colocalization | 2026-04-30 | copier | .copier-answers.yml; README template badge block |
-| napari-czi | 2026-05-19 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-czi | 2026-05-19 | copier | readme: generated with copier via napari-plugin-template |
 | napari-czitools | 2025-08-20 | copier | README: generated with copier via napari-plugin-template |
 | napari-data-inspection | 2025-06-16 | copier | README: generated with copier via napari-plugin-template |
-| napari-dm4topng | 2026-07-13 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-dm4topng | 2026-07-13 | copier | readme: generated with copier via napari-plugin-template |
 | napari-etminflux-data-viewer | 2026-02-20 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-filter-labels-by-prop | 2025-01-24 | copier | README: generated with copier via napari-plugin-template |
 | napari-flopa | 2026-07-28 | copier | .copier-answers.yml |
 | napari-fluoresfm | 2025-07-22 | copier | README: generated with copier via napari-plugin-template |
-| napari-ft | 2026-01-19 | copier | pypi description: generated with copier via napari-plugin-template |
-| napari-geff | 2025-07-23 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-ft | 2026-01-19 | copier | readme: generated with copier via napari-plugin-template |
+| napari-geff | 2025-07-23 | copier | readme: generated with copier via napari-plugin-template |
 | napari-gribberish | 2026-07-14 | copier | .copier-answers.yml; README template badge block |
 | napari-gruvbox | 2022-12-14 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-himena | 2025-04-08 | copier | README: generated with copier via napari-plugin-template |
 | napari-hsi-analysis | 2025-03-12 | copier | README: generated with copier via napari-plugin-template |
 | napari-iss-tdflim-reader | 2026-04-26 | copier | .copier-answers.yml; README template badge block |
-| napari-kld | 2024-07-31 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-kld | 2024-07-31 | copier | readme: generated with copier via napari-plugin-template |
 | napari-kldeconv | 2025-08-04 | copier | README: generated with copier via napari-plugin-template |
-| napari-label-manager | 2025-07-10 | copier | none; pypi description: generated with copier via napari-plugin-template |
+| napari-label-manager | 2025-07-10 | copier | none; readme: generated with copier via napari-plugin-template |
 | napari-labels | 2025-03-26 | copier | README: generated with copier via napari-plugin-template |
-| napari-laber-manager | 2025-07-07 | copier | none; pypi description: generated with copier via napari-plugin-template |
-| napari-layer-divider | 2025-07-29 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-laber-manager | 2025-07-07 | copier | none; readme: generated with copier via napari-plugin-template |
+| napari-layer-divider | 2025-07-29 | copier | readme: generated with copier via napari-plugin-template |
 | napari-layer-statistics | 2026-03-26 | copier | README: generated with copier via napari-plugin-template |
 | napari-lazystack | 2026-10-22 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-mask-density | 2025-04-11 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-mask-density | 2025-04-11 | copier | readme: generated with copier via napari-plugin-template |
 | napari-mass | 2025-06-30 | copier | README: generated with copier via napari-plugin-template |
 | napari-memmap-tiff | 2025-06-10 | copier | README: generated with copier via napari-plugin-template |
-| napari-meta-tiff | 2026-10-15 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-meta-tiff | 2026-10-15 | copier | readme: generated with copier via napari-plugin-template |
 | napari-microscopy-metrics | 2026-07-15 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-morans-i | 2026-05-09 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-mouse-tumour-annotation | 2026-03-17 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-multi-channel-surface | 2025-11-12 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-musa | 2025-11-10 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-musa | 2025-11-10 | copier | readme: generated with copier via napari-plugin-template |
 | napari-myelin-quantifier | 2026-02-06 | copier | .copier-answers.yml |
 | napari-n5 | 2026-06-26 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-nninteractive | 2025-03-11 | copier | README: generated with copier via napari-plugin-template |
 | napari-noise2vst | 2025-08-03 | copier | README: generated with copier via napari-plugin-template |
 | napari-nuclephaser | 2025-04-02 | copier | README: generated with copier via napari-plugin-template |
 | napari-omero-downloader-cci | 2025-09-04 | copier | .copier-answers.yml |
-| napari-orientation | 2025-10-10 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-orientation | 2025-10-10 | copier | readme: generated with copier via napari-plugin-template |
 | napari-ortho | 2026-02-18 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | napari-orthogonal-views | 2025-10-15 | copier | README: generated with copier via napari-plugin-template |
 | napari-persistent-homology | 2026-06-01 | copier | .copier-answers.yml; README template badge block |
@@ -593,24 +596,24 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-roxas-ai | 2025-05-17 | copier | README: generated with copier via napari-plugin-template |
 | napari-sam2long | 2025-04-14 | copier | README: generated with copier via napari-plugin-template |
 | napari-saveas-dtype | 2026-04-14 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-segmencolo | 2026-07-27 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-segmencolo | 2026-07-27 | copier | readme: generated with copier via napari-plugin-template |
 | napari-segselect | 2025-01-31 | copier | README: generated with copier via napari-plugin-template |
-| napari-stream | 2025-12-02 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-stream | 2025-12-02 | copier | readme: generated with copier via napari-plugin-template |
 | napari-swc-editor | 2024-12-03 | copier | README: generated with copier via napari-plugin-template |
 | napari-swc-reader | 2024-11-14 | copier | README: generated with copier via napari-plugin-template |
 | napari-synaptogram | 2025-11-06 | copier | .copier-answers.yml; README template badge block |
-| napari-tree-rings | 2025-08-11 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-tree-rings | 2025-08-11 | copier | readme: generated with copier via napari-plugin-template |
 | napari-vector-graphics | 2025-01-02 | copier | README: generated with copier via napari-plugin-template |
 | napari-vectorizer | 2025-02-28 | copier | README: generated with copier via napari-plugin-template |
 | napari-volume-spin | 2026-08-24 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
-| napari-yolopt | 2026-02-23 | copier | pypi description: generated with copier via napari-plugin-template |
+| napari-yolopt | 2026-02-23 | copier | readme: generated with copier via napari-plugin-template |
 | ndev-settings | 2025-09-04 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | ndev-themes | 2025-08-29 | copier | README: generated with copier via napari-plugin-template |
 | ndev-workflows | 2025-12-22 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
 | orseg | 2025-09-10 | copier | .copier-answers.yml; README template badge block |
-| patchlabel | 2025-10-13 | copier | pypi description: generated with copier via napari-plugin-template |
-| phenome-gui | 2026-10-27 | copier | pypi description: generated with copier via napari-plugin-template |
-| pyphenix | 2026-01-02 | copier | .copier-answers.yml; README: generated with copier via napari-plugin-template |
+| patchlabel | 2025-10-13 | copier | readme: generated with copier via napari-plugin-template |
+| phenome-gui | 2026-10-27 | copier | readme: generated with copier via napari-plugin-template |
+| pyphenix | 2026-01-02 | copier | .copier-answers.yml; README template badge block |
 | secondharmonic | 2025-11-01 | copier | README: generated with copier via napari-plugin-template |
 | segment-embryo | 2024-11-27 | copier | README: generated with copier via napari-plugin-template |
 | AxonDeepSeg | 2017-12-09 | no | none |
@@ -655,9 +658,11 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari | 2018-07-30 | no | none |
 | napari-UniSPAC | 2025-02-07 | no | none |
 | napari-afmreader | 2025-06-07 | no | none |
+| napari-aft | 2026-11-30 | no | none |
 | napari-aicsimageio | 2020-03-26 | no | none |
 | napari-arboretum | 2021-05-11 | no | none |
 | napari-atlas-stitch | 2026-04-28 | no | none |
+| napari-bananaseg | 2026-12-17 | no | none |
 | napari-bioformats | 2021-06-25 | no | none |
 | napari-catppuccin | 2026-10-26 | no | none |
 | napari-cellposesam | 2026-10-15 | no | none |
@@ -698,6 +703,7 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-mcp | 2025-09-15 | no | none |
 | napari-micromanager | 2021-08-15 | no | none |
 | napari-microplate | 2026-07-17 | no | none |
+| napari-multitask | 2021-12-06 | no | none |
 | napari-nd2 | 2026-11-13 | no | none |
 | napari-nd2-spectral-ome-zarr | 2026-03-22 | no | none |
 | napari-nikon-nd2 | 2021-02-03 | no | none |
@@ -718,23 +724,26 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-roi | 2021-11-19 | no | none |
 | napari-sam3-assistant | 2026-04-18 | no | none |
 | napari-save-transformed | 2024-07-02 | no | none |
+| napari-scopeone | 2026-12-14 | no | none |
 | napari-simple-tracker | 2026-04-08 | no | none |
 | napari-skopkit | 2026-11-10 | no | none |
 | napari-spotiflow | 2024-02-02 | no | none |
 | napari-sprout | 2026-11-10 | no | none |
 | napari-storm | 2026-08-25 | no | none |
 | napari-tardis-em | 2024-07-22 | no | none |
+| napari-text-layer | 2021-10-30 | no | none |
 | napari-track-edit | 2026-09-26 | no | none |
+| napari-turbobox | 2026-10-01 | no | none |
 | napari-unet | 2025-10-09 | no | none |
 | napari-unet-assistant | 2026-05-03 | no | none |
 | napari-update-checker | 2024-12-23 | no | none |
+| napari-video | 2021-02-27 | no | none |
 | napari-vipp | 2026-06-25 | no | none |
 | napari-virtual-reader | 2026-11-05 | no | none |
 | napari-voxtell | 2025-12-27 | no | none |
 | napari-worm-neuron-annotator | 2026-07-30 | no | none |
 | napari-wsi | 2023-02-01 | no | none |
 | napari-zenapi-streaming | 2026-11-01 | no | none |
-| napari_video | 2021-02-27 | no | none |
 | napping | 2021-02-02 | no | none |
 | nellie | 2024-03-21 | no | none |
 | neuro-sam | 2026-02-02 | no | none |
@@ -789,29 +798,29 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-microscope | 2021-01-22 | no_github | nan |
 | napari-mlarray | 2026-01-30 | no_github | nan |
 | napari-molecular-cartography-viewer | 2026-02-21 | no_github | nan |
-| napari-multitask | 2021-12-06 | no_github | nan |
 | napari-npifile | 2026-03-14 | no_github | nan |
 | napari-nucleation-analyzer | 2026-08-20 | no_github | nan |
 | napari-rosettasciio | 2026-01-19 | no_github | nan |
-| napari-text-layer | 2021-10-30 | no_github | nan |
 | napari-training-assistant | 2026-05-03 | no_github | nan |
+| napari-volkcell | 2026-11-29 | no_github | nan |
 | napari-zarrnii | 2026-07-16 | no_github | nan |
 | napasserelle | 2026-07-15 | no_github | nan |
 | qhyccd-capture | 2024-10-23 | no_github | nan |
 | quai-workbench-napari | 2026-10-20 | no_github | nan |
 | quanti-fret | 2025-10-27 | no_github | nan |
 | simple-napari-cci-annotator | 2026-03-20 | no_github | nan |
+| tabulatrack | 2026-12-15 | no_github | nan |
 | ultrack | 2023-06-07 | no_github | nan |
 | w-seg-napari | 2026-07-07 | no_github | nan |
-| Image-Composer | 2022-01-10 | template | none; pypi description: template README footer |
-| Image-Part-Selecter | 2022-01-12 | template | none; pypi description: template README footer |
-| Label-Creator | 2022-01-12 | template | none; pypi description: template README footer |
-| Large-Image-Viewer | 2023-08-08 | template | pypi description: template badge block |
-| Layer-Data-Replace | 2022-01-13 | template | none; pypi description: template README footer |
+| Image-Composer | 2022-01-10 | template | none; readme: template README footer |
+| Image-Part-Selecter | 2022-01-12 | template | none; readme: template README footer |
+| Label-Creator | 2022-01-12 | template | none; readme: template README footer |
+| Large-Image-Viewer | 2023-08-08 | template | readme: template badge block |
+| Layer-Data-Replace | 2022-01-13 | template | none; readme: template README footer |
 | MSI-Explorer | 2023-07-20 | template | README template badge block |
-| Offset-Subtraction | 2022-01-13 | template | none; pypi description: template README footer |
-| Partial-Aligner | 2022-01-14 | template | none; pypi description: template README footer |
-| World2Data | 2022-01-14 | template | none; pypi description: template README footer |
+| Offset-Subtraction | 2022-01-13 | template | none; readme: template README footer |
+| Partial-Aligner | 2022-01-14 | template | none; readme: template README footer |
+| World2Data | 2022-01-14 | template | none; readme: template README footer |
 | arcosPx-napari | 2025-03-27 | template | .napari-hub/ + test_and_deploy.yml |
 | brainglobe-napari-io | 2021-03-12 | template | README template badge block |
 | brainglobe-segmentation | 2023-11-06 | template | README template badge block |
@@ -821,68 +830,70 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | careamics-napari | 2024-10-20 | template | .napari-hub/ + test_and_deploy.yml |
 | carltonlab-napari-tools | 2026-09-28 | template | .napari-hub/ + test_and_deploy.yml |
 | cellfinder | 2020-01-17 | template | README template badge block |
-| cylindra | 2024-05-01 | template | pypi description: template badge block |
+| cylindra | 2024-05-01 | template | readme: template badge block |
 | darth-d | 2023-10-26 | template | README template badge block |
 | devbio-napari | 2021-06-08 | template | README template badge block |
-| elastix-napari | 2021-03-24 | template | none; pypi description: template README footer |
-| emcfsys | 2026-03-31 | template | pypi description: template README footer |
+| elastix-napari | 2021-03-24 | template | none; readme: template README footer |
+| emcfsys | 2026-03-31 | template | readme: template README footer |
 | featureforest | 2024-10-10 | template | README template badge block |
-| fitellipsoid | 2025-04-08 | template | pypi description: template badge block |
-| gfap-segmenter | 2026-01-08 | template | pypi description: template badge block |
-| imaxt-multiscale-plugin | 2022-07-27 | template | pypi description: template README footer |
+| fitellipsoid | 2025-04-08 | template | readme: template badge block |
+| gfap-segmenter | 2026-01-08 | template | readme: template badge block |
+| imaxt-multiscale-plugin | 2022-07-27 | template | readme: template README footer |
 | in-silico-fate-mapping | 2023-02-27 | template | README template badge block |
 | microglia-analyzer | 2026-05-11 | template | .napari-hub/ + test_and_deploy.yml |
 | mitoclass | 2025-07-30 | template | .napari-hub/ + test_and_deploy.yml |
-| motile-plugin | 2024-05-23 | template | none; pypi description: template badge block |
-| napari-3d-label-eraser | 2025-12-09 | template | pypi description: template badge block |
-| napari-ISM | 2022-05-26 | template | none; pypi description: template README footer |
+| motile-plugin | 2024-05-23 | template | none; readme: template badge block |
+| napari-3d-label-eraser | 2025-12-09 | template | readme: template badge block |
+| napari-ISM | 2022-05-26 | template | none; readme: template README footer |
 | napari-LF | 2022-07-21 | template | README template badge block |
 | napari-PICASSO | 2022-06-01 | template | README template badge block |
+| napari-activity-monitor | 2026-12-07 | template | readme: template badge block |
 | napari-annotation-project | 2023-11-01 | template | README template badge block |
 | napari-argos-archive-reader | 2024-01-03 | template | README template badge block |
 | napari-assistant | 2022-03-05 | template | README template badge block |
 | napari-bee-annotator | 2024-01-09 | template | README template badge block |
-| napari-biopb | 2025-02-02 | template | none; pypi description: template badge block |
+| napari-biopb | 2025-02-02 | template | none; readme: template badge block |
 | napari-blender-bridge | 2023-04-07 | template | README template badge block |
 | napari-caphid | 2023-07-30 | template | README template badge block |
 | napari-cell-gater | 2025-07-14 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-clusters-plotter | 2021-11-15 | template | README template badge block |
-| napari-convpaint | 2023-11-01 | template | none; pypi description: template README footer |
+| napari-convpaint | 2023-11-01 | template | none; readme: template README footer |
 | napari-correct-drift | 2023-04-26 | template | README template badge block |
 | napari-ctc-io | 2024-06-04 | template | README template badge block |
 | napari-denoiseg | 2022-10-31 | template | README template badge block |
-| napari-elementary-numpy-operations | 2022-01-12 | template | none; pypi description: template README footer |
+| napari-elementary-numpy-operations | 2022-01-12 | template | none; readme: template README footer |
 | napari-feature-classifier | 2022-02-12 | template | README template badge block |
 | napari-feature-visualization | 2024-07-25 | template | README template badge block |
 | napari-flicker | 2026-10-30 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-flim-phasor-plotter | 2023-08-17 | template | README template badge block |
 | napari-geojson | 2021-12-27 | template | README template badge block |
-| napari-grid-curator | 2026-03-03 | template | none; pypi description: template README footer |
+| napari-grid-curator | 2026-03-03 | template | none; readme: template README footer |
 | napari-griottes | 2023-03-09 | template | README template badge block |
 | napari-imagegrains | 2025-06-26 | template | README template badge block |
-| napari-imagej | 2023-05-24 | template | none; pypi description: template badge block |
+| napari-imagej | 2023-05-24 | template | none; readme: template badge block |
 | napari-intensity-plotter | 2024-10-20 | template | README template badge block |
 | napari-isbem | 2026-06-09 | template | README template badge block |
 | napari-isolate-cell | 2025-08-06 | template | .napari-hub/ + test_and_deploy.yml |
-| napari-itk-io | 2021-04-28 | template | none; pypi description: template README footer |
+| napari-itk-io | 2021-04-28 | template | none; readme: template README footer |
 | napari-mAIcrobe | 2025-08-01 | template | .napari-hub/ + test_and_deploy.yml |
-| napari-manual-transforms | 2022-04-28 | template | none; pypi description: template README footer |
+| napari-manual-transforms | 2022-04-28 | template | none; readme: template README footer |
 | napari-matplotlib | 2022-05-02 | template | README template badge block |
-| napari-medical-image-formats | 2021-04-24 | template | none; pypi description: template README footer |
+| napari-medical-image-formats | 2021-04-24 | template | none; readme: template README footer |
 | napari-melt-pool-tracker | 2023-11-02 | template | README template badge block |
 | napari-metadata | 2026-01-20 | template | README template badge block |
-| napari-molseeq | 2024-07-25 | template | none; pypi description: template README footer |
+| napari-molseeq | 2024-07-25 | template | none; readme: template README footer |
 | napari-moltrack | 2024-05-30 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-morphodynamics | 2023-11-08 | template | README template badge block |
 | napari-n2v | 2022-10-24 | template | README template badge block |
-| napari-nd-cropper | 2022-01-12 | template | none; pypi description: template README footer |
+| napari-nd-cropper | 2022-01-12 | template | none; readme: template README footer |
+| napari-nd2-loader | 2026-11-26 | template | README template badge block |
 | napari-nifti | 2023-04-18 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-nlm | 2022-07-25 | template | README template badge block |
 | napari-ome-zarr-navigator | 2024-07-19 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-open-ctc | 2024-06-03 | template | README template badge block |
 | napari-owncloud | 2022-11-16 | template | README template badge block |
 | napari-phasors | 2024-11-22 | template | README template badge block |
-| napari-piscis | 2025-11-28 | template | pypi description: template badge block |
+| napari-piscis | 2025-11-28 | template | readme: template badge block |
 | napari-plot | 2022-01-09 | template | README template badge block |
 | napari-prism | 2024-11-14 | template | README template badge block |
 | napari-process-points-and-surfaces | 2022-02-05 | template | README template badge block |
@@ -896,26 +907,25 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | napari-signal-selector | 2023-10-17 | template | README template badge block |
 | napari-simple-orthoviewer | 2024-10-08 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-simpleitk-image-processing | 2021-11-28 | template | README template badge block |
-| napari-spam | 2026-05-08 | template | pypi description: template README footer |
+| napari-spam | 2026-05-08 | template | readme: template README footer |
 | napari-spatialdata | 2022-07-06 | template | README template badge block |
 | napari-steinpose | 2022-11-17 | template | README template badge block |
 | napari-stitcher | 2024-10-18 | template | README template badge block |
 | napari-stress | 2022-06-02 | template | README template badge block |
-| napari-subboxer | 2021-11-22 | template | none; pypi description: template README footer |
+| napari-subboxer | 2021-11-22 | template | none; readme: template README footer |
 | napari-tiledb-bioimg | 2023-05-12 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-timestamper | 2023-09-01 | template | README template badge block |
-| napari-tissuumaps | 2021-09-02 | template | pypi description: template badge block |
+| napari-tissuumaps | 2021-09-02 | template | readme: template badge block |
 | napari-tmidas | 2025-03-05 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-tomotwin | 2023-03-24 | template | .napari-hub/ + test_and_deploy.yml |
 | napari-tracing | 2023-04-23 | template | README template badge block |
 | napari-trackastra | 2024-05-30 | template | README template badge block |
 | napari-trackpy | 2023-11-07 | template | .napari-hub/ + test_and_deploy.yml |
-| napari-turbobox | 2026-10-01 | template | none; pypi description: template badge block |
 | napari-vascilia | 2024-06-28 | template | .napari-hub/ + test_and_deploy.yml |
-| napari-vemseg | 2023-03-14 | template | pypi description: template badge block |
-| napari-vizsla | 2026-09-05 | template | pypi description: template badge block |
+| napari-vemseg | 2023-03-14 | template | readme: template badge block |
+| napari-vizsla | 2026-09-05 | template | readme: template badge block |
 | napari-workflow-inspector | 2021-12-04 | template | README template badge block |
-| napari-wsireg | 2022-04-27 | template | none; pypi description: template README footer |
+| napari-wsireg | 2022-04-27 | template | none; readme: template README footer |
 | napari-xgboost | 2024-07-05 | template | README template badge block |
 | napari-zulip | 2023-04-22 | template | README template badge block |
 | ndev-sampledata | 2025-07-05 | template | .napari-hub/ + test_and_deploy.yml |
@@ -924,24 +934,18 @@ Eras: **cookiecutter** (pre-2024-06), **copier** (2024-06+), **template** (evide
 | orchardseg | 2025-09-10 | template | README template badge block |
 | organelle-segmenter-plugin | 2023-05-13 | template | README template badge block |
 | quantpunc | 2025-07-30 | template | .napari-hub/ + test_and_deploy.yml |
+| spots-in-yeasts | 2023-08-29 | template | .napari-hub/ + test_and_deploy.yml |
 | the-segmentation-game | 2022-05-27 | template | README template badge block |
 | tootapari | 2023-07-03 | template | README template badge block |
 | vessel-express-napari | 2022-05-17 | template | README template badge block |
 | vessqc | 2025-02-18 | template | README template badge block |
 | vollseg-napari | 2021-12-10 | template | README template badge block |
-| waver | 2021-05-15 | template | none; pypi description: template README footer |
+| waver | 2021-05-15 | template | none; readme: template README footer |
 | misic-napari | 2021-12-07 | unavailable | nan |
-| napari-aibirthday | 2026-11-23 | unavailable | nan |
-| napari-aigifmaker | 2026-11-22 | unavailable | nan |
 | napari-bacteria-density | 2026-03-04 | unavailable | nan |
 | napari-data-preview | 2023-02-17 | unavailable | nan |
-| napari-emaki | 2026-11-20 | unavailable | nan |
 | napari-fenestra | 2026-04-22 | unavailable | nan |
-| napari-freeimagetovideo | 2026-11-22 | unavailable | nan |
 | napari-fungiform | 2026-05-14 | unavailable | nan |
-| napari-kavel | 2026-10-15 | unavailable | nan |
-| napari-movoa | 2026-11-20 | unavailable | nan |
 | napari-nifti-viewer | 2025-06-28 | unavailable | nan |
 | napari-serverkit | 2025-01-07 | unavailable | nan |
-| napari-veida | 2026-11-21 | unavailable | nan |
 | pentachrome-plugin | 2026-06-26 | unavailable | nan |

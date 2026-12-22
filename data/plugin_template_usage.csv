@@ -1,27 +1,27 @@
 name,owner,repo,template_era,evidence,details,pypi_evidence
 AlveolEye,,,no_github,,no github url,
 AppleT3,hereariim,appletree,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
-AxonDeepSeg,neuropoly,axondeepseg,no,none,,
+AxonDeepSeg,axondeepseg,axondeepseg,no,none,,
 HaemoLynx,physiomelinks,HaemoLynx,no,none,,
-Image-Composer,MBPhys,Image-Composer,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
-Image-Part-Selecter,MBPhys,Image-Part-Selecter,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+Image-Composer,MBPhys,Image-Composer,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
+Image-Part-Selecter,MBPhys,Image-Part-Selecter,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 LSFM-destripe-napari,peng-lab,lsfm_destripe_napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 LSFM-fusion-napari,peng-lab,lsfm_fusion_napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-Label-Creator,MBPhys,Label-Creator,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
-Large-Image-Viewer,WyssCenter,Large-Image-Viewer,template,pypi description: template badge block,tree api failed: gh: Not Found (HTTP 404),pypi description: template badge block
-Layer-Data-Replace,MBPhys,Layer-Data-Replace,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+Label-Creator,MBPhys,Label-Creator,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
+Large-Image-Viewer,WyssCenter,Large-Image-Viewer,template,readme: template badge block,tree api failed: gh: Not Found (HTTP 404),readme: template badge block
+Layer-Data-Replace,MBPhys,Layer-Data-Replace,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 MMV-playground,MMV-Lab,MMV-playground,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 MSI-Explorer,MMV-Lab,MSI-Explorer,template,README template badge block,README template badge block,
 NuPatch3D,,,no_github,,no github url,
-Offset-Subtraction,MBPhys,Offset-Subtraction,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+Offset-Subtraction,MBPhys,Offset-Subtraction,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 PartSeg,4DNucleome,PartSeg,no,none,,
 PartSeg-smfish,4DNucleome,PartSeg-smfish,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-Partial-Aligner,DKFZ-TMTRR,Partial-Aligner,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+Partial-Aligner,DKFZ-TMTRR,Partial-Aligner,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 PlatyMatch,juglab,PlatyMatch,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 PoseR-napari,pnm4sfix,PoseR,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 RedLionfish,rosalindfranklininstitute,RedLionfish,no,none,,
 WellMapper,,,no_github,,no github url,
-World2Data,MBPhys,World2Data,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+World2Data,MBPhys,World2Data,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 acquifer-napari,Luxendo,acquifer-napari,no,none,,
 affinder,jni,affinder,no,none,supporting files present but no definitive marker,
 aiod-napari,FrancisCrickInstitute,aiod_napari,no,none,supporting files present but no definitive marker,
@@ -30,7 +30,7 @@ anchor-droplet-chip,BaroudLab,anchor-droplet-chip,no,none,,
 annotrack,abigailmcgovern,annotrack,no,none,,
 arcos-gui,bgraedel,arcos-gui,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 arcosPx-napari,pertzlab,arcosPx-napari,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
-avidaq,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+avidaq,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 baclct,bmcv,baclct,no,none,,
 bbii-decon,gdellaire,bbii-decon,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 beetlesafari,haesleinhuepf,beetlesafari,no,none,,
@@ -46,7 +46,7 @@ brainglobe-utils,brainglobe,brainglobe-utils,template,README template badge bloc
 brainreg,brainglobe,brainreg,template,README template badge block,README template badge block,
 brainrender-napari,brainglobe,brainrender-napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 brainways,bkntr,brainways,template,README template badge block,README template badge block,
-brendan-beads,xfolka,brendan-beads,copier,pypi description: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with copier via napari-plugin-template
+brendan-beads,xfolka,brendan-beads,copier,readme: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),readme: generated with copier via napari-plugin-template
 brillouin-imaging,brillouin-imaging,brillouin-imaging-napari,no,none,,
 btrack,quantumjot,btrack,no,none,supporting files present but no definitive marker,
 careamics-napari,CAREamics,careamics-napari,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
@@ -56,12 +56,12 @@ cellcanvas,cellcanvas,cellcanvas,no,none,,
 cellfinder,brainglobe,cellfinder,template,README template badge block,README template badge block,
 cellpose-counter,,,no_github,,no github url,
 cellpose-napari,Mouseland,cellpose-napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-cochlea-synapseg,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+cochlea-synapseg,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 confusius,,,no_github,,no github url,
 cryocanvas,kephale,cryocanvas,no,none,supporting files present but no definitive marker,
-cryovit-napari,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+cryovit-napari,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 cut-detector,15bonte,cut-detector,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-cylindra,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+cylindra,,,template,readme: template badge block,no github url,readme: template badge block
 darth-d,haesleinhuepf,darth-d,template,README template badge block,README template badge block,
 deepblur-napari,pierre-weiss,deepblur-napari,no,none,,
 deepphenotree,hereariim,deepphenotree,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
@@ -70,36 +70,37 @@ disease-classifier,zcqwh,disease-classifier,cookiecutter,README: generated with 
 divisualisation,bentaculum,divisualisation,no,none,,
 domb-napari,wisstock,domb-napari,no,none,,
 effusive,,,no_github,,no github url,
-elastix-napari,SuperElastix,elastix-napari,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+elastix-napari,SuperElastix,elastix-napari,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 ellipse-nuclei-segmentation,rmaguado,ellipse-nuclei-segmentation,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
-emcfsys,,,template,pypi description: template README footer,no github url,pypi description: template README footer
+emcfsys,,,template,readme: template README footer,no github url,readme: template README footer
 empanada-napari,volume-em,empanada-napari,no,none,,
 epicure,Image-Analysis-Hub,Epicure,no,none,,
 epitools,epitools,epitools,no,none,supporting files present but no definitive marker,
 faser,jhnnsrs,faser,no,none,supporting files present but no definitive marker,
 featureforest,juglab,featureforest,template,README template badge block,README template badge block,
 filament-toolbox,MontpellierRessourcesImagerie,filament-toolbox,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
-fish-scan,ariannaravera,fish-scan,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+fish-scan,ariannaravera,fish-scan,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
 fishfeats,gletort,FishFeats,no,none,,
-fitellipsoid,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+fitellipsoid,,,template,readme: template badge block,no github url,readme: template badge block
 flimkit-napari,FLIMKit,flimkit-napari,no,none,,
 focus-3d,,,no_github,,no github url,
-frontveg,hereariim,frontveg,copier,pypi description: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with copier via napari-plugin-template
+frontveg,hereariim,frontveg,copier,readme: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),readme: generated with copier via napari-plugin-template
 frontvegV2,djaliloh,FrontVegV2,no,none,,
 fspi-analysis,engpol,fspi_analysis,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
-generate-dense-patches,volume-em,generate-dense-patches,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
-gfap-segmenter,MMV-Lab,gfap-segmenter,template,pypi description: template badge block,tree api failed: gh: Not Found (HTTP 404),pypi description: template badge block
-grabber-ift,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+generate-dense-patches,volume-em,generate-dense-patches,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
+gfap-segmenter,MMV-Lab,gfap-segmenter,template,readme: template badge block,tree api failed: gh: Not Found (HTTP 404),readme: template badge block
+grabber-ift,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 guanine-crystal-analysis,biapol,guanine-crystal-analysis,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 hesperos,chgodard,hesperos,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 hipocount-napari,wisstock,hipocount-napari,no,none,,
+hires-window-screenshot,ccp-volume-em,hires-window-screenshot,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 iacs-ipac-reader,zcqwh,iacs_ipac_reader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 ilastik-napari,ilastik,ilastik-napari,no,none,,
-imaxt-multiscale-plugin,,,template,pypi description: template README footer,no github url,pypi description: template README footer
+imaxt-multiscale-plugin,,,template,readme: template README footer,no github url,readme: template README footer
 in-silico-fate-mapping,royerlab,in-silico-fate-mapping,template,README template badge block,README template badge block,
 iterseg,abigailmcgovern,iterseg,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-koopa-viz,bbquercus,koopa,cookiecutter,none; pypi description: generated with cookiecutter via cookiecutter-napari-plugin,,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
-lasso-3d,LorenzLamm,lasso-3d,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+koopa-viz,bbquercus,koopa,cookiecutter,none; readme: generated with cookiecutter via cookiecutter-napari-plugin,,readme: generated with cookiecutter via cookiecutter-napari-plugin
+lasso-3d,LorenzLamm,lasso-3d,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
 manini,hereariim,manini,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 micro-sam,computational-cell-analytics,micro-sam,no,none,,
 microglia-analyzer,MontpellierRessourcesImagerie,microglia-analyzer,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
@@ -115,42 +116,43 @@ mobiofox,OwlSurojit,mobiofox,copier,README: generated with copier via napari-plu
 morphodeep,,,no_github,,no github url,
 morphometrics,kevinyamauchi,morphometrics,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 morphometrics-engine,morphometrics,morphometrics-engine,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-motile-plugin,funkelab,motile-napari-plugin,template,none; pypi description: template badge block,,pypi description: template badge block
+motile-plugin,funkelab,motile-napari-plugin,template,none; readme: template badge block,,readme: template badge block
 motile-tracker,funkelab,motile_tracker,no,none,,
 mousechd-napari,hnguyentt,mousechd-napari,no,none,,
 movement,neuroinformatics-unit,movement,no,none,supporting files present but no definitive marker,
-multireg,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+multireg,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
+muvis-align,ccp-volume-em,muvis-align,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 myopari,,,no_github,,no github url,
 nagini3d-napari,QuentinRapilly,nagini3d-napari,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napam,JB4Jaison,napam,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari,napari,napari,no,none,,
 napari-3D-registration,GuignardLab,napari-3D-registration,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-3d-counter,pnewstein,napari-3d-counter,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-3d-label-eraser,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+napari-3d-label-eraser,,,template,readme: template badge block,no github url,readme: template badge block
 napari-3d-ortho-viewer,gatoniel,napari-3d-ortho-viewer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-3dtimereg,,,no_github,,no github url,
 napari-DeepSpot,ebouilhol,napari-DeepSpot,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-EMD,NickiShaw,napari-EMD,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-IDS,tcotte,napari-IDS,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-IP-workflow,jayunruh,napari-IP-workflow,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-ISM,VicidominiLab,napari-ism,template,none; pypi description: template README footer,,pypi description: template README footer
+napari-ISM,VicidominiLab,napari-ism,template,none; readme: template README footer,,readme: template README footer
 napari-J,MontpellierRessourcesImagerie,napari-J,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-LF,PolarizedLightFieldMicroscopy,napari-LF,template,README template badge block,README template badge block,
 napari-PHILOW,neurobiology-ut,PHILOW,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-PICASSO,nygctech,PICASSO,template,README template badge block,README template badge block,
-napari-PixSeq,piedrro,napari-PixSeq,cookiecutter,none; pypi description: generated with cookiecutter via cookiecutter-napari-plugin,,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-PixSeq,piedrro,napari-PixSeq,cookiecutter,none; readme: generated with cookiecutter via cookiecutter-napari-plugin,,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-SAM4IS,hiroalchem,napari-SAM4IS,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-TopoStats,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-TopoStats,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-UniSPAC,ddd9898,UniSPAC,no,none,,
 napari-accelerated-pixel-and-object-classification,haesleinhuepf,napari-accelerated-pixel-and-object-classification,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
+napari-activity-monitor,,,template,readme: template badge block,no github url,readme: template badge block
 napari-affinities,pattonw,napari-affinities,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-afmreader,AFM-SPM,napari-afmreader,no,none,,
 napari-afmslicer,AFM-SPM,napari-afmslicer,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
+napari-aft,DBI-INFRA,napari-aft,no,none,supporting files present but no definitive marker,
 napari-ai-lab,True-North-Intelligent-Algorithms,napari-ai-lab,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
-napari-aibirthday,hanshs474,napari-aibirthday,unavailable,,tree api failed: gh: Not Found (HTTP 404),
 napari-aicsimageio,AllenCellModeling,napari-aicsimageio,no,none,,
 napari-aideveloper,zcqwh,napari-aideveloper,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-aigifmaker,hanshs474,napari-aigifmaker,unavailable,,tree api failed: gh: Not Found (HTTP 404),
 napari-align-annotator,spsalmon,napari-align-annotator,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-allencell-annotator,aics-int,napari-allencell-annotator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-allencell-segmenter,AllenCell,napari-allencell-segmenter,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -164,7 +166,7 @@ napari-annotatorj,spreka,napari-annotatorj,cookiecutter,README: generated with c
 napari-aphid,hereariim,napari-aphid,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-apple,hereariim,napari-apple,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-apply-transforms,ClementCaporal,napari-apply-transforms,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
-napari-apr-viewer,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-apr-viewer,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-arboretum,lowe-lab-ucl,arboretum,no,none,supporting files present but no definitive marker,
 napari-argos-archive-reader,dioptic,napari-argos-archive-reader,template,README template badge block,README template badge block,
 napari-assistant,haesleinhuepf,napari-assistant,template,README template badge block,README template badge block,
@@ -173,6 +175,7 @@ napari-atlas-stitch,wulinteousa2-hash,napari-atlas-stitch,no,none,,
 napari-automatic-range,pacomito,napari-automatic-range,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-bacseg,piedrro,napari-bacseg,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-bacteria-density,MontpellierRessourcesImagerie,napari-bacteria-density,unavailable,,tree api failed: gh: Not Found (HTTP 404),
+napari-bananaseg,neurobiology-ut,napari-bananaseg,no,none,,
 napari-basicpy,peng-lab,napari-basicpy,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-bbox,bauerdavid,napari-bbox,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-bbox-fix,bauerdavid,napari-bbox,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -186,15 +189,15 @@ napari-bioformats,imaging-formats,napari-bioformats,no,none,,
 napari-bioimageio,,,no_github,,no github url,
 napari-bioio-reader,imcf,napari-bioio-reader,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-biomag-annotator,biomag-lab,napari-biomag-annotator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-biopb,jiyuuchc,napari-biopb,template,none; pypi description: template badge block,supporting files present but no definitive marker,pypi description: template badge block
+napari-biopb,jiyuuchc,napari-biopb,template,none; readme: template badge block,supporting files present but no definitive marker,readme: template badge block
 napari-bleach-correct,marx-alex,napari-bleach-correct,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-blender,Living-Technologies,napari-blender,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-blender,Living-Technologies,napari-blender,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-blender-bridge,haesleinhuepf,napari-blender-bridge,template,README template badge block,README template badge block,
 napari-blob-detection,andy-sweet,napari-blob-detection,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-blosc2,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-blosc2,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-blossom,hereariim,napari-blossom,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-bluesky,kephale,napari-bluesky,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
-napari-boardgame-maker,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-boardgame-maker,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-boids,leoguignard,napari-boids,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-bootstrapper,,,no_github,,no github url,
 napari-boxmanager,MPI-Dortmund,napari-boxmanager,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -202,14 +205,14 @@ napari-brainbow-diagnose,LaboratoryOpticsBiosciences,napari-brainbow-diagnose,co
 napari-brightness-contrast,haesleinhuepf,napari-brightness-contrast,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-bruce,,,no_github,,no github url,
 napari-brushsettings,Croxa,napari-brushsettings,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-bud-cell-segmenter,AurelienMaillot,napari-bud-cell-segmenter,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-bud-cell-segmenter,AurelienMaillot,napari-bud-cell-segmenter,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-buds,SanderSMFISH,napari-buds,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-calibration,tcotte,napari-calibration,cookiecutter,none; pypi description: generated with cookiecutter via cookiecutter-napari-plugin,,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-calibration,tcotte,napari-calibration,cookiecutter,none; readme: generated with cookiecutter via cookiecutter-napari-plugin,,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-camera,MIC-DKFZ,napari-camera,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-caphid,hereariim,napari-caphid,template,README template badge block,README template badge block,
 napari-catppuccin,domjurkschat,napari-catppuccin,no,none,supporting files present but no definitive marker,
-napari-cci-annotator,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
-napari-cci-annotator2,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-cci-annotator,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
+napari-cci-annotator2,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-ccp4map,biberger,napari-ccp4map,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-cell-centroid-annotator,tim-vdl,napari-cell-centroid-annotator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-cell-gater,CosciaLab,napari-cell-gater,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
@@ -229,7 +232,7 @@ napari-compressed-labels-io,DragaDoncila,napari-compressed-labels-io,cookiecutte
 napari-conference,kephale,napari-conference,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-conidie,hereariim,napari-conidie,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-console,napari,napari-console,no,none,supporting files present but no definitive marker,
-napari-convpaint,guiwitz,napari-convpaint,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-convpaint,guiwitz,napari-convpaint,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-cookiecut,seankmartin,napari-cookiecut,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-copick,kephale,napari-copick,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-correct-drift,sommerc,napari-correct-drift,template,README template badge block,README template badge block,
@@ -247,7 +250,7 @@ napari-cursor-tracker,faymanns,napari-cursor-tracker,cookiecutter,README: genera
 napari-curtain,haesleinhuepf,napari-curtain,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-curviewer,Rocsg,napari-curviewer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-czann-segment,sebi06,napari-czann-segment,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-czi,CCI-GU-Sweden,napari-czi,copier,pypi description: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with copier via napari-plugin-template
+napari-czi,CCI-GU-Sweden,napari-czi,copier,readme: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),readme: generated with copier via napari-plugin-template
 napari-czi-reader,MaxusTheOne,napari-czi-reader,no,none,,
 napari-czifile2,BodenmillerGroup,napari-czifile2,no,none,,
 napari-czitools,sebi06,napari-czitools,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
@@ -260,25 +263,24 @@ napari-demo-assistant,wulinteousa2-hash,napari-demo-assistant,no,none,,
 napari-denoiseg,juglab,napari_denoiseg,template,README template badge block,README template badge block,
 napari-dexp,royerlab,napari-dexp,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-dinosim,AAitorG,napari-DINOSim,no,none,supporting files present but no definitive marker,
-napari-dm4topng,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
-napari-dmc-brainmap,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-dm4topng,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
+napari-dmc-brainmap,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-dv,tlambert03,napari-dv,no,none,supporting files present but no definitive marker,
 napari-dvid,emmazhou,napari-dvid,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-dzi-zarr,manzt,napari-dzi-zarr,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-easy-augment-batch-dl,bnorthan,napari-easy-augment-batch-dl,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-easy-augment-batch-dl,bnorthan,napari-easy-augment-batch-dl,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-easytrack,,,no_github,,no github url,
 napari-ehooke,antmsbrito,napari-ehooke,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-elementary-numpy-operations,MBPhys,napari-elementary-numpy-operations,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-elementary-numpy-operations,MBPhys,napari-elementary-numpy-operations,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-em-assistant,wulinteousa2-hash,napari-em-assistant,no,none,,
 napari-em-reader,brisvag,napari-em-reader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-emaki,hanshs474,napari-emaki,unavailable,,tree api failed: gh: Not Found (HTTP 404),
 napari-epyseg,Image-Analysis-Hub,napari-epyseg,no,none,,
 napari-error-reporter,tlambert03,napari-error-reporter,no,none,,
 napari-etminflux-data-viewer,jonatanalvelid,napari-etminflux-data-viewer,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-etsam,jianlin-cheng,ETSAM,no,none,,
 napari-event-monitor,ian-coccimiglio,napari-event-monitor,no,none,supporting files present but no definitive marker,
 napari-exodeepfinder,deep-finder,napari-exodeepfinder,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-fast4dreg,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-fast4dreg,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-feature-classifier,fractal-napari-plugins-collection,napari-feature-classifier,template,README template badge block,README template badge block,
 napari-feature-visualization,fractal-napari-plugins-collection,napari-feature-visualization,template,README template badge block,README template badge block,
 napari-features,0x00b1,napari-features,no,none,supporting files present but no definitive marker,
@@ -288,7 +290,7 @@ napari-figure,BIOP,napari-figure,cookiecutter,README: generated with cookiecutte
 napari-filament-annotator,amedyukhina,napari-filament-annotator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-filaments,hanjinliu,napari-filaments,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-file-watcher,kasasxav,napari-file-watcher,no,none,,
-napari-file2folder,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-file2folder,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-filter-labels-by-prop,loicsauteur,napari-filter-labels-by-prop,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-findaureus,,,no_github,,no github url,
 napari-flicker,amano-takahisa,napari-flicker,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
@@ -300,16 +302,15 @@ napari-fluoresfm,qiqi-lu,napari-fluoresfm,copier,README: generated with copier v
 napari-foambryo,VirtualEmbryo,napari-foambryo,no,none,,
 napari-folder-browser,haesleinhuepf,napari-folder-browser,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-fractal-tasks,krentzd,napari-fractal-tasks,no,none,supporting files present but no definitive marker,
-napari-freeimagetovideo,hanshs474,napari-freeimagetovideo,unavailable,,tree api failed: gh: Not Found (HTTP 404),
-napari-ft,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-ft,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-fungiform,lxfhfut,Fungiform,unavailable,,tree api failed: gh: Not Found (HTTP 404),
-napari-geff,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-geff,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-gemspa,liamholtlab,napari-gemspa,no,none,supporting files present but no definitive marker,
 napari-generic-SIMulator,Meizhu-Liang,napari-generic-SIMulator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-geojson,napari,napari-geojson,template,README template badge block,README template badge block,
 napari-gribberish,ianhi,napari-gribberish,copier,.copier-answers.yml; README template badge block,.copier-answers.yml; README template badge block,
 napari-grid-cropping,gatoniel,napari-grid-cropping,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-grid-curator,jojofranz,napari-grid-curator,template,none; pypi description: template README footer,,pypi description: template README footer
+napari-grid-curator,jojofranz,napari-grid-curator,template,none; readme: template README footer,,readme: template README footer
 napari-griottes,aaristov,napari-griottes,template,README template badge block,README template badge block,
 napari-gruvbox,brisvag,napari-gruvbox,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-h5,rosalindfranklininstitute,napari-h5,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -327,44 +328,43 @@ napari-hsi-analysis,alessiadb,napari-hsi-analysis,copier,README: generated with 
 napari-hydra,plaque2,napari-hydra,no,none,,
 napari-image-stacker,RobAnKo,napari-image-stacker,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-imagegrains,guiwitz,napari-imagegrains,template,README template badge block,README template badge block,
-napari-imagej,imagej,napari-imagej,template,none; pypi description: template badge block,,pypi description: template badge block
+napari-imagej,imagej,napari-imagej,template,none; readme: template badge block,,readme: template badge block
 napari-imaref,koopa31,napari-imaref,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-imaris-loader,AlanMWatson,napari-imaris-loader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-imc,BodenmillerGroup,napari-imc,no,none,,
 napari-imodmodel,MoritzWM,napari-imodmodel,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-imsmicrolink,nhpatterson,napari-imsmicrolink,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-indices,Emmanulla0,napari-indices,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-indices,Emmanulla0,napari-indices,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-input-visualizer,bauerdavid,napari-input-visualizer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-intensity-plotter,Tbrn1103,napari-intensity-plotter,template,README template badge block,README template badge block,
 napari-isbem,FrancisCrickInstitute,napari-isbem,template,README template badge block,README template badge block,
 napari-isolate-cell,serg-bg,napari-isolate-cell,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
 napari-iss-tdflim-reader,DBP008,napari-iss-tdflim-reader,copier,.copier-answers.yml; README template badge block,.copier-answers.yml; README template badge block,
-napari-itk-io,InsightSoftwareConsortium,napari-itk-io,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
-napari-k2-WaveBreaker,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
-napari-kavel,hanshs474,napari-kavel,unavailable,,tree api failed: gh: Not Found (HTTP 404),
-napari-kics,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
-napari-kld,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-itk-io,InsightSoftwareConsortium,napari-itk-io,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
+napari-k2-WaveBreaker,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
+napari-kics,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
+napari-kld,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-kldeconv,qiqi-lu,napari-kldeconv,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-label-assistant,,,no_github,,no github url,
 napari-label-interpolator,brisvag,napari-label-interpolator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-label-manager,Wenlab,napari-label-manager,copier,none; pypi description: generated with copier via napari-plugin-template,supporting files present but no definitive marker,pypi description: generated with copier via napari-plugin-template
+napari-label-manager,Wenlab,napari-label-manager,copier,none; readme: generated with copier via napari-plugin-template,supporting files present but no definitive marker,readme: generated with copier via napari-plugin-template
 napari-labelimg4classification,hiroalchem,napari-labelimg4classification,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-labeling,Labelings,napari-labeling,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-labelling-assistant,pranjaldhole,napari-labelling-assistant,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-labelprop,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-labelprop,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-labels,MIC-DKFZ,napari-labels,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-labels-overlap,chili-chiu,napari-labels-overlap,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-laber-manager,Wenlab,napari-label-manager,copier,none; pypi description: generated with copier via napari-plugin-template,supporting files present but no definitive marker,pypi description: generated with copier via napari-plugin-template
+napari-laber-manager,Wenlab,napari-label-manager,copier,none; readme: generated with copier via napari-plugin-template,supporting files present but no definitive marker,readme: generated with copier via napari-plugin-template
 napari-large-image-importer,hiroalchem,napari-large-image-importer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-lattice,BioimageAnalysisCoreWEHI,napari_lattice,no,none,supporting files present but no definitive marker,
 napari-layer-details-display,haesleinhuepf,napari-layer-details-display,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-layer-divider,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-layer-divider,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-layer-statistics,MIC-DKFZ,napari-layer-statistics,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-layer-table,mapmanager,napari-layer-table,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-lazy-openslide,manzt,napari-lazy-openslide,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-lazystack,domjurkschat,napari-lazystack,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-listener,aganders3,napari-listener,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-live-flim,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-live-flim,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-live-recording,jacopoabramo,napari-live-recording,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-locan,super-resolution,napari-locan,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-locpix,AlistairCurd,napari-locpix,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -375,9 +375,9 @@ napari-macrokit,hanjinliu,napari-macrokit,cookiecutter,README: generated with co
 napari-macrophage,,,no_github,,no github url,
 napari-manual-labels-editor,,,no_github,,no github url,
 napari-manual-registration,jules-vanaret,napari-manual-registration,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-manual-transforms,tlambert03,napari-manual-transforms,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-manual-transforms,tlambert03,napari-manual-transforms,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-mask-curator,,,no_github,,no github url,
-napari-mask-density,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-mask-density,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-maskel,bionetslab,napari-maskel,no,none,,
 napari-maskel-ibex-preprocessing,uderhardtlab,napari-maskel-ibex-preprocessing,no,none,,
 napari-mass,FrancisCrickInstitute,napari-mass,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
@@ -387,16 +387,16 @@ napari-math,zacsimile,napari-math,cookiecutter,README: generated with cookiecutt
 napari-matplotlib,matplotlib,napari-matplotlib,template,README template badge block,README template badge block,
 napari-mclabel,,,no_github,,no github url,
 napari-mcp,royerlab,napari-mcp,no,none,,
-napari-medical-image-formats,MBPhys,napari-medical-image-formats,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-medical-image-formats,MBPhys,napari-medical-image-formats,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-melt-pool-tracker,EPFL-Center-for-Imaging,napari-melt-pool-tracker,template,README template badge block,README template badge block,
 napari-memmap-tiff,matham,napari-memmap-tiff,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-merge-stardist-masks,gatoniel,napari-merge-stardist-masks,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-meshio,GenevieveBuckley,napari-meshio,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-meta-tiff,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-meta-tiff,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-metadata,napari,napari-metadata,template,README template badge block,README template badge block,
 napari-metroid,zoccoler,napari-metroid,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-micromanager,pymmcore-plus,napari-micromanager,no,none,,
-napari-micromorph,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-micromorph,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-microplate,TienDoan274,napari-microplate,no,none,,
 napari-microscope,,,no_github,,no github url,
 napari-microscopy-metrics,MontpellierRessourcesImagerie,napari-microscopy-metrics,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
@@ -405,33 +405,33 @@ napari-mlarray,,,no_github,,no github url,
 napari-mm3,junlabucsd,napari-mm3,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-molecular-cartography-viewer,,,no_github,,no github url,
 napari-molecule-reader,brisvag,napari-molecule-reader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-molseeq,piedrro,napari-molseeq,template,none; pypi description: template README footer,,pypi description: template README footer
+napari-molseeq,piedrro,napari-molseeq,template,none; readme: template README footer,,readme: template README footer
 napari-moltrack,piedrro,napari-moltrack,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
 napari-morans-i,lukasjarzembowski,napari-morans-i,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-morphodynamics,guiwitz,napari-morphodynamics,template,README template badge block,README template badge block,
-napari-mouse-controls,haesleinhuepf,napari-mouse-control,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-mouse-controls,haesleinhuepf,napari-mouse-controls,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-mouse-tumour-annotation,bastienchesaux,napari-mouse-tumour-annotation,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
-napari-movoa,hanshs474,napari-movoa,unavailable,,tree api failed: gh: Not Found (HTTP 404),
 napari-mrcfile-handler,Croxa,napari-mrcfile_handler,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-mrcfile-reader,alisterburt,napari-mrcfile-reader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-multi-channel-surface,judithlutton,napari-multi-channel-surface,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
-napari-multitask,,,no_github,,no github url,
-napari-musa,hyperpolimi,napari-musa,copier,pypi description: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with copier via napari-plugin-template
+napari-multitask,hanjinliu,napari-multitask,no,none,,
+napari-musa,hyperpolimi,napari-musa,copier,readme: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),readme: generated with copier via napari-plugin-template
 napari-myelin-quantifier,wulinteousa2-hash,napari-myelin-quantifier,copier,.copier-answers.yml,.copier-answers.yml,
-napari-mzarr,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-mzarr,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-n2v,juglab,napari-n2v,template,README template badge block,README template badge block,
 napari-n5,clbarnes,napari-n5,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-nD-annotator,bauerdavid,napari-nD-annotator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-nanopyx,HenriquesLab,napari-NanoPyx,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-napari,jookuma,napari-napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-nasa-samples,royerloic,napari-nasa-samples,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-nd-cropper,MBPhys,napari-nd-cropper,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-nd-cropper,MBPhys,napari-nd-cropper,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-nd2,georgeoshardo,napari-nd2,no,none,,
 napari-nd2-folder-viewer,gatoniel,napari-nd2-folder-viewer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
+napari-nd2-loader,N-Friederich,napari-nd2-loader,template,README template badge block,README template badge block,
 napari-nd2-spectral-ome-zarr,wulinteousa2-hash,napari-nd2-spectral-ome-zarr,no,none,,
 napari-ndev,TimMonko,napari-ndev,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-ndtiffs,tlambert03,napari-ndtiffs,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-nibabel,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-nibabel,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-nifti,MIC-DKFZ,napari-nifti,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
 napari-nifti-viewer,yohanchiu,napari-nifti-viewer,unavailable,,tree api failed: gh: Not Found (HTTP 404),
 napari-nikon-nd2,cwood1967,napari-nikon-nd2,no,none,supporting files present but no definitive marker,
@@ -456,19 +456,19 @@ napari-openfibsem,DeMarcoLab,napari-openfibsem,cookiecutter,README: generated wi
 napari-openreadout,openreadout,openreadout,no,none,,
 napari-opt-handler,QBioImaging,napari-opt-handler,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-organoid-counter,HelmholtzAI-Consultants-Munich,napari-organoid-counter,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-orientation,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-orientation,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-ortho,Karol-G,napari-ortho,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-orthogonal-views,AnniekStok,napari-orthogonal-views,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-owncloud,haesleinhuepf,napari-owncloud,template,README template badge block,README template badge block,
 napari-padbound,uermel,napari-padbound,no,none,supporting files present but no definitive marker,
-napari-parallel,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-parallel,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-patchcreator,juglab,napari-patchcreator,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-pdf-reader,krentzd,napari-pdf-reader,no,none,,
 napari-pdr,MillionConcepts,napari-pdr,no,none,,
 napari-pdr-reader,AndrewAnnex,napari-pdr-reader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-persistent-homology,mertesdorfj,napari-persistent-homology,copier,.copier-answers.yml; README template badge block,.copier-answers.yml; README template badge block,
 napari-phasors,napari-phasors,napari-phasors,template,README template badge block,README template badge block,
-napari-piscis,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+napari-piscis,,,template,readme: template badge block,no github url,readme: template badge block
 napari-pitcount-cfim,MaxusTheOne,napari-pitcount-cfim,no,none,,
 napari-pixel-correction,hereariim,napari-pixel-correction,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-plot,lukasz-migas,napari-plot,template,README template badge block,README template badge block,
@@ -481,7 +481,7 @@ napari-pointslayer-projection,gatoniel,napari-pointslayer-projection,cookiecutte
 napari-potential-field-navigation,rcremese,napari-potential-field-navigation,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-power-spectrum,GiorgiaTortora,napari-power-spectrum,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-power-widgets,hanjinliu,napari-power-widgets,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-pram,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-pram,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-prism,clinicalomx,napari-prism,template,README template badge block,README template badge block,
 napari-process-points-and-surfaces,haesleinhuepf,napari-process-points-and-surfaces,template,README template badge block,README template badge block,
 napari-profilometry,paolomaran,napari-profilometry,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
@@ -521,11 +521,12 @@ napari-samv2,Krishvraman,napari-SAMV2,template,.napari-hub/ + test_and_deploy.ym
 napari-save-transformed,fmi-faim,napari-save-transformed,no,none,,
 napari-saveas-dtype,bauerdavid,napari-saveas-dtype,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-sc3D-viewer,GuignardLab,napari-sc3D-viewer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
+napari-scopeone,Experimental-Microscopy-Lab,ScopeOne,no,none,,
 napari-script-editor,haesleinhuepf,napari-script-editor,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-sdeconv,sylvainprigent,napari-sdeconv,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-sediment,guiwitz,napari-sediment,template,README template badge block,README template badge block,
 napari-seedseg,rezaakb,napari-seedseg,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-segmencolo,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-segmencolo,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-segment,aaristov,napari-segment,template,README template badge block,README template badge block,
 napari-segment-anything,jookuma,napari-segment-anything,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-segment-anything-2,JoOkuma,napari-segment-anything-2,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -547,13 +548,13 @@ napari-simple-orthoviewer,Krishvraman,napari-simple-orthoviewer,template,.napari
 napari-simple-tracker,Aohirovet,Napari_Simple_Tracker,no,none,,
 napari-simpleannotate,hiroalchem,napari-simpleannotate,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-simpleitk-image-processing,haesleinhuepf,napari-simpleitk-image-processing,template,README template badge block,README template badge block,
-napari-sketchpose,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-sketchpose,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-skimage,guiwitz,napari-skimage,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-skimage-regionprops,haesleinhuepf,napari-skimage-regionprops,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-skopkit,apposed,napari-skopkit,no,none,,
 napari-solarized,aganders3,napari-solarized,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-spacetx-explorer,sebgoti,napari-spacetx-explorer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-spam,,,template,pypi description: template README footer,no github url,pypi description: template README footer
+napari-spam,,,template,readme: template README footer,no github url,readme: template README footer
 napari-spatial-correlation-plotter,jules-vanaret,napari-spatial-correlation-plotter,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-spatial-omics,sebgoti,napari-spatial-omics,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-spatialdata,scverse,napari-spatialdata,template,README template badge block,README template badge block,
@@ -570,11 +571,11 @@ napari-stitcher,multiview-stitcher,napari-stitcher,template,README template badg
 napari-stl-exporter,jo-mueller,napari-stl-exporter,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-storm,napari-storm,napari-storm,no,none,,
 napari-stracking,sylvainprigent,napari-stracking,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-stream,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+napari-stream,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 napari-stress,campaslab,napari-stress,template,README template badge block,README template badge block,
-napari-subboxer,alisterburt,napari-subboxer,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-subboxer,alisterburt,napari-subboxer,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-superres,RoccoDAnt,napari-superres,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-svetlana,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-svetlana,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-svg,napari,napari-svg,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-swc-editor,LaboratoryOpticsBiosciences,napari-swc-editor,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-swc-reader,LaboratoryOpticsBiosciences,napari-swc-reader,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
@@ -582,7 +583,7 @@ napari-synaptogram,bburan,napari-synaptogram,copier,.copier-answers.yml; README 
 napari-tabu,haesleinhuepf,napari-tabu,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-tapenade-processing,jules-vanaret,napari-tapenade-processing,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-tardis-em,SMLC-NYSBC,napari-tardis_em,no,none,,
-napari-text-layer,,,no_github,,no github url,
+napari-text-layer,hanjinliu,napari-text-layer,no,none,,
 napari-tiff,napari,napari-tiff,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-tiledb-bioimg,TileDB-Inc,napari-tiledb-bioimg,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
 napari-tiler,tdmorello,napari-tiler,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -591,7 +592,7 @@ napari-time-slicer,haesleinhuepf,napari-time-slicer,cookiecutter,README: generat
 napari-timelapse-processor,jo-mueller,napari-timelapse-processor,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-timeseries-opener-plugin,gatoniel,napari-timeseries-opener-plugin,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-timestamper,bgraedel,napari-timestamper,template,README template badge block,README template badge block,
-napari-tissuumaps,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+napari-tissuumaps,,,template,readme: template badge block,no github url,readme: template badge block
 napari-tmidas,macromeer,napari-tmidas,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
 napari-tomocube-data-viewer,ehgus,napari-tomocube-data-viewer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-tomotwin,MPI-Dortmund,napari-tomotwin,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
@@ -603,11 +604,11 @@ napari-trackpy,rhoitink,napari-trackpy,template,.napari-hub/ + test_and_deploy.y
 napari-tracks-reader,sylvainprigent,napari-tracks-reader,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-training-assistant,,,no_github,,no github url,
 napari-trait2d,jacopoabramo,napari-trait2d,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-tree-rings,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
-napari-turbobox,N-Friederich,napari-turbobox,template,none; pypi description: template badge block,,pypi description: template badge block
+napari-tree-rings,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
+napari-turbobox,N-Friederich,napari-turbobox,no,none,,
 napari-turing,leoguignard,napari-turing,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-tyssue,kephale,napari-tyssue,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-ufish,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+napari-ufish,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 napari-ui-tracer,dalthviz,napari-ui-tracer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-umap,royerlab,napari-umap,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-unet,MontpellierRessourcesImagerie,napari-unet,no,none,,
@@ -620,14 +621,15 @@ napari-vascilia,ucsdmanorlab,Napari-VASCilia,template,.napari-hub/ + test_and_de
 napari-vector-graphics,JoOkuma,napari-vector-graphics,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-vectorizer,tha-santacruz,napari-vectorizer,copier,README: generated with copier via napari-plugin-template,README: generated with copier via napari-plugin-template,
 napari-vedo-bridge,jo-mueller,napari-vedo-bridge,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-veida,hanshs474,napari-veida,unavailable,,tree api failed: gh: Not Found (HTTP 404),
-napari-vemseg,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+napari-vemseg,,,template,readme: template badge block,no github url,readme: template badge block
 napari-vesicles-segmentation,alexisjapas,napari-vesicles-segmentation,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
+napari-video,janclemenslab,napari-video,no,none,,
 napari-video-cvdask,nickdelgrosso,napari-video-cvdask,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-vipp,rensutheart,napari-vipp,no,none,,
 napari-virtual-reader,sebi06,napari-virtual-reader,no,none,,
-napari-vizsla,,,template,pypi description: template badge block,no github url,pypi description: template badge block
+napari-vizsla,,,template,readme: template badge block,no github url,readme: template badge block
 napari-vodex,LemonJust,napari-vodex,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
+napari-volkcell,,,no_github,,no github url,
 napari-volume-spin,Macl-I,napari-volume-spin,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
 napari-voxtell,MIC-DKFZ,napari-voxtell,no,none,supporting files present but no definitive marker,
 napari-workflow-inspector,haesleinhuepf,napari-workflow-inspector,template,README template badge block,README template badge block,
@@ -636,18 +638,17 @@ napari-workshop-browser,kephale,napari-workshop-browser,cookiecutter,README: gen
 napari-workshop-plugin,seankmartin,napari-software-development-workshop,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-worm-neuron-annotator,Wenlab,napari-worm-neuron-annotator,no,none,supporting files present but no definitive marker,
 napari-wsi,AstraZeneca,napari-wsi,no,none,supporting files present but no definitive marker,
-napari-wsireg,nhpatterson,napari-wsireg,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+napari-wsireg,nhpatterson,napari-wsireg,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 napari-xgboost,haesleinhuepf,napari-xgboost,template,README template badge block,README template badge block,
 napari-yapic-prediction,yapic,napari-yapic-prediction,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-yolo5-mitosis-detector,TPoquillon,napari-yolo5-mitosis-detector,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-napari-yolopt,jules-vanaret,napari-yolopt,copier,pypi description: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with copier via napari-plugin-template
+napari-yolopt,jules-vanaret,napari-yolopt,copier,readme: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),readme: generated with copier via napari-plugin-template
 napari-yolov5,rdemets,napari-yolov5,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-zarrnii,,,no_github,,no github url,
 napari-zelda,RoccoDAnt,napari-zelda,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-zenapi-streaming,sebi06,napari-zenapi-streaming,no,none,,
 napari-zplane-depth-colorizer,maihanhoang,napari-zplane-depth-colorizer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 napari-zulip,kephale,napari-zulip,template,README template badge block,README template badge block,
-napari_video,janclemenslab,napari-video,no,none,,
 napasserelle,,,no_github,,no github url,
 napping,BodenmillerGroup,napping,no,none,,
 natari,haesleinhuepf,natari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
@@ -661,7 +662,7 @@ neuro-sam,nipunarora8,Neuro-SAM,no,none,,
 neurofly,beanli161514,neurofly,no,none,,
 neurogenesis-napari,tum-ai,neurogenesis_napari,no,none,supporting files present but no definitive marker,
 nfinder,santi-rodriguez,nfinder,no,none,,
-okapi-em,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+okapi-em,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 ome-zarrpari,ome-zarr-models,ome-zarrpari,template,README template badge block,README template badge block,
 omero-annotate-ai,Leiden-Cell-Observatory,omero_annotate_ai,no,none,,
 openuc2-processor,openUC2,napari-openuc2-processor,no,none,,
@@ -670,10 +671,10 @@ organelle-segmenter-plugin,SCohenLab,organelle-segmenter-plugin,template,README 
 orseg,hereariim,orseg,copier,.copier-answers.yml; README template badge block,.copier-answers.yml; README template badge block,
 ortho-view-napari,JoOkuma,ortho-view-napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 palmari,hippover,palmari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
-patchlabel,hereariim,patchlabel,copier,pypi description: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),pypi description: generated with copier via napari-plugin-template
+patchlabel,hereariim,patchlabel,copier,readme: generated with copier via napari-plugin-template,tree api failed: gh: Not Found (HTTP 404),readme: generated with copier via napari-plugin-template
 pentachrome-plugin,dtsilis7,Pentrachrome-Pipeline,unavailable,,tree api failed: gh: Not Found (HTTP 404),
 phenolapseuav,Rocsg,phenolapseUAV,no,none,,
-phenome-gui,,,copier,pypi description: generated with copier via napari-plugin-template,no github url,pypi description: generated with copier via napari-plugin-template
+phenome-gui,,,copier,readme: generated with copier via napari-plugin-template,no github url,readme: generated with copier via napari-plugin-template
 platelet-unet-watershed,jni,platelet-unet-watershed,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 platetrack,abigailmcgovern,platelet-tracking,no,none,,
 psf-analysis-CFIM,MaxusTheOne,napari-psf-analysis-CFIM-edition,no,none,,
@@ -681,7 +682,7 @@ psfmodels,tlambert03,psfmodels,no,none,,
 pssr,ucsdmanorlab,PSSR2,no,none,supporting files present but no definitive marker,
 pycudadecon,tlambert03,pycudadecon,no,none,supporting files present but no definitive marker,
 pydoug-napari,LarsN-hub,PyDoug2,no,none,,
-pyphenix,ferrinm,pyphenix,copier,.copier-answers.yml; README: generated with copier via napari-plugin-template,.copier-answers.yml; README: generated with copier via napari-plugin-template,
+pyphenix,ferrinm,pyphenix,copier,.copier-answers.yml; README template badge block,.copier-answers.yml; README template badge block,
 qhyccd-capture,,,no_github,,no github url,
 quai-workbench-napari,,,no_github,,no github url,
 quanti-fret,,,no_github,,no github url,
@@ -698,11 +699,12 @@ skan,jni,skan,no,none,,
 smo,maurosilber,smo,no,none,,
 snouty-viewer,aelefebv,snouty-viewer,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 spatiato,vibspatial,spatiato,no,none,,
-spots-in-yeasts,MontpellierRessourcesImagerie,spots-in-yeasts,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
+spots-in-yeasts,MontpellierRessourcesImagerie,spots-in-yeasts,template,.napari-hub/ + test_and_deploy.yml,.napari-hub/ + test_and_deploy.yml,
 stardist-napari,stardist,stardist-napari,no,none,,
-test-detect-spots,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+tabulatrack,,,no_github,,no github url,
+test-detect-spots,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 the-segmentation-game,haesleinhuepf,the-segmentation-game,template,README template badge block,README template badge block,
-tomopari,,,cookiecutter,pypi description: generated with cookiecutter via cookiecutter-napari-plugin,no github url,pypi description: generated with cookiecutter via cookiecutter-napari-plugin
+tomopari,,,cookiecutter,readme: generated with cookiecutter via cookiecutter-napari-plugin,no github url,readme: generated with cookiecutter via cookiecutter-napari-plugin
 tootapari,kephale,tootapari,template,README template badge block,README template badge block,
 trackin,mihaela-mihaylova,trackin,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 ultrack,,,no_github,,no github url,
@@ -713,7 +715,7 @@ vollseg-napari,kapoorlab,vollseg-napari,template,README template badge block,REA
 vollseg-napari-mtrack,Kapoorlabs-CAPED,vollseg-napari-mtrack,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 vollseg-napari-trackmate,Kapoorlabs-CAPED,vollseg-napari-trackmate,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 w-seg-napari,,,no_github,,no github url,
-waver,sofroniewn,waver,template,none; pypi description: template README footer,supporting files present but no definitive marker,pypi description: template README footer
+waver,sofroniewn,waver,template,none; readme: template README footer,supporting files present but no definitive marker,readme: template README footer
 workshop-demo,DragaDoncila,workshop-demo,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 yt-napari,data-exp-lab,yt-napari,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
 zarpaint,jni,zarpaint,cookiecutter,README: generated with cookiecutter via cookiecutter-napari-plugin,README: generated with cookiecutter via cookiecutter-napari-plugin,
