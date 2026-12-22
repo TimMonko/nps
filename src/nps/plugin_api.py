@@ -82,9 +82,9 @@ def records(refresh: bool = False) -> list[dict]:
 
 
 def pypi_name(record: dict) -> str:
-    """The name as the package spells it on PyPI ("AlveolEye"); nps's tables
+    """The name as PyPI spells it ("AlveolEye", "micro-sam"); nps's tables
     are keyed on it. The record's ``name`` is the normalized form."""
-    return (record.get("metadata") or {}).get("name") or record["name"]
+    return record.get("pypi_name") or record["name"]
 
 
 def github_url(record: dict) -> str | None:

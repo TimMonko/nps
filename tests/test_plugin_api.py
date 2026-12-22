@@ -17,7 +17,8 @@ import fetch_plugin_data
 
 RECORD = {
     "name": "napari-foo",
-    "metadata": {"name": "Napari_Foo"},
+    "pypi_name": "Napari_Foo",
+    "metadata": {"name": "napari_foo"},  # a wheel's own spelling: not used
     "summary": "Foo for napari",
     "authors": ["Ada Lovelace", "Bob B"],
     "license": "MIT",
